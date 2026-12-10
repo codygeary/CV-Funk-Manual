@@ -29,7 +29,7 @@ Controls
 - IN and OUT: mono. The output has a DC blocker and a soft limiter.
 
 Context menu
-- Oversampling: Off (1x), 2x, 4x (the default) or 8x.""",
+- Oversampling: Off (1x), 2x (the default), 4x or 8x. Higher settings alias less on high notes and cost more CPU. On MetaModule the choice is Off or 2x, and KAIJU and HORNET always run at 1x.""",
 "basicUse": """1. Patch a sound into IN and take OUT to your mixer.
 2. Pick a MODEL. ROUNDHOUSE is a good place to start.
 3. Set FUZZ for the amount of grind.
