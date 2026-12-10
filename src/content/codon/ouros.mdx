@@ -1,0 +1,39 @@
+---
+title: Ouros
+group: Instruments
+order: 310
+summary: A stereo phase-feedback oscillator that feeds on its own tail, from a sine to metallic, buzzing tones.
+hue: ouros
+figures:
+  - name: inst-ouros
+    caption: Ouros on MODEL, its left and right phases drawn round a circle, as on the original's display.
+---
+
+Each Ouros voice is three oscillators: a left and a right placed by a node map, and a feedback oscillator that swings the node map itself.
+With **Feedback** at the bottom every voice is a sine, and turning it up bends the wave and adds harmonics.
+
+<Figure name="inst-ouros" />
+
+## The picture
+
+The picture traces one cycle of the newest voice round a circle, the left oscillator orange and the right blue, so **Spread** turns them apart.
+A plain sine draws a heart shape, and **Feedback** puts ripples in it.
+
+## Modes
+
+The mode sets the shape of each note's envelope, whose times are the **Attack** and **Release** sliders, and every note starts the oscillators' phases afresh.
+
+| Mode | What a note does |
+|---|---|
+| **Hold** (the default) | rises and stays up while the gate is held |
+| **Pluck** | rises, then falls straight into its release, held or not |
+| **Loop** | rises and falls over and over while the gate is held |
+
+
+## Sliders
+
+<SliderTable instrument="ouros" />
+
+- **Multiply** sets the feedback oscillator at a multiple of the note, so whole numbers give in-tune, metallic tones.
+- **Node dist.** and **Fb position** change where and how often the feedback lands in each cycle.
+- **Spread** separates the left and right phases, and **Rotate** turns the node map, for stereo width and motion.

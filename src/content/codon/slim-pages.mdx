@@ -1,0 +1,128 @@
+---
+title: The Slim's pages
+group: Codon Slim
+order: 720
+module: slim
+summary: "Each of the Slim's pages, its views and its rows: VOICES, MODEL, ENV, LFO, HARMONY, QUANT, FX, MIXER and MEMORY."
+hue: copper
+figures:
+  - name: slim-voices
+    caption: "VOICES on Voices: each channel's instrument, mode, transpose and glide, and what plays each over the pictures."
+  - name: slim-voices-tuning
+    caption: "VOICES on Tuning: each channel's octave, semitone, fine tune and glide."
+  - name: slim-model-with-card
+    caption: "MODEL with Ouros on Pluck, the instrument's eight sliders on the rows, each with its modulator."
+  - name: slim-env-shape
+    caption: "ENV's Shape view, envelope 1 on the first four rows and envelope 2 on the last four."
+  - name: slim-env-route
+    caption: "ENV's Route view, the instrument's sliders each with its envelope and how far it moves them."
+  - name: slim-lfo
+    caption: "LFO: its depth, rate, five harmonics and drift rate, the harmonics' toggles letting them drift."
+  - name: slim-lfo-route
+    caption: "LFO's Route view, each of the instrument's sliders with its modulator."
+  - name: slim-harmony
+    caption: "HARMONY's Lines view, channel II harmonizing channel I."
+  - name: slim-harmony-lines
+    caption: "HARMONY's Keys view, the notes on a keyboard."
+  - name: slim-quantizer
+    caption: "QUANT: the channel's Notes, Octaves and Hold, and the chord's root and form."
+  - name: slim-quantizer-scale-preset
+    caption: "QUANT with Notes on the Minor scale, its keyboard showing the notes let through."
+  - name: slim-fx-chain-with-effects
+    caption: "FX's Chain, channel I through Fuzzy and then HotPot, the load at the top right."
+  - name: slim-fx-effect
+    caption: "Fuzzy's page, its settings on the rows, its circuit on the last, and its sends to I, II and EXT, channel I's on."
+  - name: slim-mixer-mix
+    caption: "MIXER's Mix view, each channel's level, pan, wet and filter, with their toggles."
+  - name: slim-mixer-ext
+    caption: "MIXER's EXT view: where EXT and FM go, and how much."
+  - name: slim-view-ripple-rows
+    caption: "MIXER's View view on Ripple, its settings on the rows."
+  - name: slim-memory
+    caption: "MEMORY, bank A, its slots on the rows."
+  - name: slim-memory-preview
+    caption: "CODER pushed once: slot A1's sheet over the rows, with its instrument, what plays it, its effects and its key."
+---
+
+The Slim's pages are Codon's, arranged for its rows, so each section here says what the page holds on the Slim and points to the full page for the details.
+
+## VOICES
+
+VOICES has two views: **Voices**, with each channel's instrument, mode, transpose and glide, and **Tuning**, with each channel's octave, semitone, fine tune and glide.
+The chips over the two pictures say what plays each channel: its V/OCT jack, or a harmony of the other channel.
+
+<Figure name="slim-voices" />
+
+<Figure name="slim-voices-tuning" />
+
+## MODEL
+
+MODEL holds the instrument's eight sliders on its rows, each row's toggle stepping its modulator, as on [MODEL](../model/).
+Pressing **MODEL** again steps the instrument's modes, and CODER on the page sets the channel's level.
+
+<Figure name="slim-model-with-card" />
+
+## ENV and LFO
+
+ENV has its Shape and Route views, with the envelopes' mode on CODER, and LFO has the LFO and its Route, as [ENV](../env/) and [LFO](../lfo/) describe.
+On LFO, holding a harmonic's row lets that harmonic drift.
+
+<Figure name="slim-env-shape" />
+
+<Figure name="slim-env-route" />
+
+<Figure name="slim-lfo" />
+
+<Figure name="slim-lfo-route" />
+
+## HARMONY
+
+HARMONY holds the eight settings of the channel's Harmony, from **Line** to **Passing**, and its Lines and Keys views, as on [MELODY](../melody/).
+On the Slim, Harmony plays a channel whose V/OCT jack is empty, so the page also says what each channel is playing.
+
+<Figure name="slim-harmony" />
+
+<Figure name="slim-harmony-lines" />
+
+## QUANT
+
+QUANT sets the channel's Quantizer, **Notes**, **Octaves** and **Hold**, and the chord both channels follow, **Chord root** and **Chord form**, because the Slim has no progression of its own.
+**Notes** lists the chord's choices first (Off, Roots, Triad, Chord tones, Chord pentatonic and Chord scale), then the 16 scales from Major to Chromatic, each on the chord's root.
+Codon's own [QUANT](../quant/) page explains what each of these choices lets through.
+
+<Figure name="slim-quantizer" />
+
+<Figure name="slim-quantizer-scale-preset" />
+
+## FX
+
+FX opens the Chain, with each stage of channel I's, channel II's and EXT's rails on a row, and CODER browses the effects.
+Pressing **FX** again steps through each effect in use, its settings on the rows, as on [the Chain](../chain/) and each effect's page.
+On an effect's page, holding one of the last three rows puts the effect into channel I's, channel II's or EXT's rail, or takes it out, as its toggle shows.
+The count at the top right is what the instruments and effects cost the processor against the hardware's budget, and it turns vermilion past it.
+
+<Figure name="slim-fx-chain-with-effects" />
+
+<Figure name="slim-fx-effect" />
+
+## MIXER
+
+MIXER has three views: **Mix**, with each channel's level, pan, wet and filter, **EXT**, with where EXT and FM go and how much, and **View**, the visualizer.
+On the Slim the visualizer lives here rather than on a page of its own, with the same pictures as [VIEW](../view/), apart from FX's.
+
+<Figure name="slim-mixer-mix" />
+
+<Figure name="slim-mixer-ext" />
+
+<Figure name="slim-view-ripple-rows" />
+
+## MEMORY
+
+MEMORY keeps the same 64 slots as Codon's, eight banks of eight, with CODER picking the bank and the row buttons being the bank's slots: a tap loads a slot, and holding it saves there.
+A slot holds the whole patch, as on Codon, and the Slim loads it at once because it has no song to wait for.
+
+<Figure name="slim-memory" />
+
+So that you can see what a slot holds before loading it, each push of CODER opens the next slot's sheet, from the bank's first, its row outlined, and turning CODER to another bank closes it.
+
+<Figure name="slim-memory-preview" />

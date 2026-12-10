@@ -1,0 +1,32 @@
+---
+title: LFO
+group: Sound
+order: 240
+summary: Each channel's LFO, its wave built from five harmonics that can drift, and the sliders it moves.
+hue: lfo
+figures:
+  - name: lfo
+    caption: The LFO view, its wave drawn from its harmonics.
+  - name: lfo-2
+    caption: The Route view, the instrument's sliders each with its modulator.
+---
+
+Each channel has one LFO, and **LFO** has two views of it, stepped by pressing **LFO** again: the LFO itself and its Route.
+
+## The LFO
+
+<Figure name="lfo" />
+
+**Depth** sets how far the LFO moves the sliders it reaches, and **Rate** how fast it runs.
+Its wave is the sum of five harmonics, each with its own slider, so the first harmonic alone is a sine and the others add shape.
+The button over a harmonic lets it drift against the others, at a speed **Drift rate** sets from x0.25 to x4, so the wave slowly changes shape.
+CODER steps through **Bus speed** and **Bus depth**, the same as Rate and Depth, then **Drift rate** and **Drift spread**, how far each drifting harmonic wanders out of line, up to a whole cycle.
+The LFO runs free rather than restarting on a note or a bar.
+
+## Route
+
+<Figure name="lfo-2" />
+
+The Route view shows the instrument's sliders, and the button over each picks its modulator, as on MODEL: none, the LFO, envelope 1 or envelope 2.
+
+<Note>A cable in **MOD1** or **MOD2** takes the place of the LFO: see [EXT MOD](../ext-mod/).</Note>

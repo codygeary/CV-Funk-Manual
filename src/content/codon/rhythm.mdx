@@ -1,0 +1,79 @@
+---
+title: RHYTHM
+group: Sequence
+order: 530
+summary: "The gates the channel in focus plays: Picus I with its Feel, Picus II, the Pulse gate sequencer, or the GATE jack."
+hue: rhythm
+figures:
+  - name: rhythm
+    caption: Picus I, its four stages each reading 1 in 1, with stage B playing.
+  - name: feel-late
+    caption: Feel's Late view, with three steps landing late and step 6 muted.
+  - name: feel-vel
+    caption: Feel's velocity view, a different velocity on each step.
+  - name: rhythm-pulse-2
+    caption: Pulse at rest, the two lanes' steps on the grid and channel I's first eight on the columns.
+  - name: rhythm-pulse
+    caption: Pulse with a step touched, the grid filling the screen and channel I's steps 9 to 16 outlined.
+---
+
+**RHYTHM** shows whatever plays the gates of the channel in focus, chosen on [SOURCE](../source/), and pressing **RHYTHM** again steps through that source's views.
+The sources are Picus I, Picus II, Pulse, the GATE jack and the clock.
+
+## Picus I and Picus II
+
+Picus plays a rhythm in four stages a page, each stage a pair of sliders: **Hits** played over so many **Beats**, read as 3 in 4.
+A stage with 0 beats is off, and one with 0 hits is a rest.
+Every hit steps through the pattern on the eight buttons, each a hit, an accent or off.
+Picus has eight pages, A to H, and **SONG** sets the order the pages play in.
+
+<Figure name="rhythm" />
+
+CODER sets **Edit page**, **Hit gate** and **Accent gate**, how long each gate stays open.
+Hold CODER and turn it to set when the melody moves to its next note.
+
+| Mode | The melody moves on |
+|---|---|
+| **Each stage** (the default) | once a stage, the note repeated through its hits |
+| **Each hit** | on every hit |
+| **Each accent** | on every accent |
+| **Each beat** | on the first hit of each beat |
+
+Picus II is a second Picus with its own pages, so the two channels can play different rhythms.
+
+## Feel
+
+Feel shapes Picus I's hits, so a channel on Picus I always plays through it, and settings at rest leave the hits as they are.
+Feel has eight steps a page, and each of Picus I's hits takes the next step.
+Pressing **RHYTHM** again steps through Feel's three views after Picus I's own: Late, Probability and Vel.
+
+| View | Each step sets |
+|---|---|
+| **Late** | how late its hits land, up to 90% of a beat |
+| **Probability** | the chance each of its hits plays |
+| **Vel** | its velocity, down to a 2 V gate at the bottom |
+
+The button over a step mutes it, and CODER sets **Edit page** and **Steps on this page**.
+
+<Figure name="feel-late" />
+
+<Figure name="feel-vel" />
+
+## Pulse
+
+Pulse is a gate sequencer with two lanes of 16 steps, channel I's and channel II's.
+Each step is on or off, and its slider sets how long its gate stays open, from a short tick to tied into the next step.
+A fresh page plays four on the floor for channel I, and channel II's lane plays the offbeats.
+
+<Figure name="rhythm-pulse-2" />
+
+The grid shows both lanes at once, and the columns edit eight steps of the lane of the channel in focus.
+Pressing **RHYTHM** again steps between steps 1 to 8 and steps 9 to 16.
+CODER sets **Page**, from A to H, the length of the channel's lane, and **Rate**, how fast the steps run against the clock, x2 in a fresh patch.
+
+<Figure name="rhythm-pulse" />
+
+## The GATE jack and the clock
+
+On the jack, the channel plays the gates on its GATE jack, and CODER sets **Straight**, as they come, or **Quantized**, each gate held until the next clock step.
+On the clock, the channel plays a gate on every step.

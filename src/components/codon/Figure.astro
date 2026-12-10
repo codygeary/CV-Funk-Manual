@@ -1,0 +1,45 @@
+---
+// A screen capture by slot name. A slot is a shot name from Codon's shot scripts (bench/wide_shots.cpp,
+// bench/slim_shots.cpp), written unnumbered as <name>.png by their manual mode. The screen is always dark, so one image
+// serves both themes. scripts/codon-images.py makes public/codon/captures-web/<name>.webp at full size, with its size in
+// src/data/codon/image-ratios.json.
+// The caption comes from the page's front matter (`figures:`), else the capture manifest. Until a capture exists the
+// slot is a placeholder naming the file expected. Each image links to itself, at full size.
+import { getCollection } from 'astro:content';
+import ratios from '../../data/codon/image-ratios.json';
+import manifest from '../../data/codon/captures.json';
+
+interface Props { name: string; wide?: boolean }
+const { name, wide = false } = Astro.props;
+
+type Img = { file: string; w: number; h: number };
+const R = ratios as Record<string, Img>;
+const M = manifest as Record<string, { caption?: string }>;
+const PX_PER_SHOWN = 2;   // the shots are drawn at twice the screen's resolution: shown at half their pixels, capped at the column
+
+let base = import.meta.env.BASE_URL;
+if (!base.endsWith('/')) base += '/';
+
+const pages = await getCollection('codon');
+const declared = pages.flatMap((p) => p.data.figures).find((f) => f.name === name);
+const caption = declared?.caption ?? M[name]?.caption ?? '';
+const img = R[name];
+const src = img ? `${base}codon/captures-web/${img.file}` : '';
+const full = src;
+---
+<figure class:list={['cx-shot', { wide }]} id={`fig-${name}`} data-slot={name}>
+  {img ? (
+    <a href={full} target="_blank" rel="noopener">
+      <img src={src} width={Math.round(img.w / PX_PER_SHOWN)} height={Math.round(img.h / PX_PER_SHOWN)} alt={caption} loading="lazy" decoding="async" />
+    </a>
+  ) : (
+    <div class="cx-slot" role="img" aria-label={`Screen capture to come: ${caption}`}>
+      <span class="cx-slot-name">{name}</span>
+      <span class="cx-slot-note">capture pending: {name}.png</span>
+    </div>
+  )}
+  <figcaption>
+    <span class="cx-fig-n"></span>{caption}
+    {!declared && <strong class="cx-slot-error"> [slot "{name}" is not listed in this page's figures]</strong>}
+  </figcaption>
+</figure>

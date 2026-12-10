@@ -1,0 +1,36 @@
+---
+title: Mala
+group: Instruments
+order: 340
+summary: A spicy stereo voice that grafts harmonics onto the crests of a shaped sine.
+hue: mala
+figures:
+  - name: inst-mala
+    caption: Mala on MODEL, its wave glowing where B is grafted onto the crests.
+---
+
+Mala is a complex oscillator: a shaped sine, A, with an eight-partial additive voice, B, grafted onto its crests.
+With **Heat** at the bottom you hear the sine alone, and turning **Heat** up opens the graft while the fundamental holds.
+
+<Figure name="inst-mala" />
+
+## The picture
+
+The picture is one cycle of oscillator A, the left side gold and the right blue, with an orange glow where the graft heats the crests as **Heat** rises.
+
+## Modes
+
+The mode sets how B's ratio to the note behaves.
+
+| Mode | B's ratio |
+|---|---|
+| **Free** | free, and not synced to A |
+| **Ratio** | locked to clean intervals, and synced |
+| **Sync** (the default) | free, and synced, so sweeping **Ratio** moves a formant |
+
+## Sliders
+
+<SliderTable instrument="mala" />
+
+- **Morph** chooses B's spectrum, and **Shape** thins or rounds the sine.
+- **Spread**, **Detune** and **B phase** pull the left and right sides apart, and a second core runs for each voice only while they differ.

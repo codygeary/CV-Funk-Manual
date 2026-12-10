@@ -1,0 +1,141 @@
+---
+// The Codon manual's front page, at /codon/: the two modules large, then what makes Codon worth playing, each feature
+// with its own screens and a way in. The contents stay in the side rail.
+import CodonDoc from '../../layouts/CodonDoc.astro';
+import hues from '../../data/codon/hues.json';
+
+let base = import.meta.env.BASE_URL;
+if (!base.endsWith('/')) base += '/';
+const H = hues as Record<string, string>;
+const page = (slug: string) => `${base}codon/${slug}/`;
+const shot = (name: string) => `${base}codon/captures-web/${name}.webp`;
+const hero = (name: string) => `${base}codon/hero/${name}.webp`;
+const land = (name: string) => `${base}codon/landing/${name}.webp`;
+
+// The three big features: each a few screens and a way in.
+const big = [
+  {
+    hue: H.glass, layout: 'stack', kicker: 'Instruments', title: 'Eight instruments, each drawn as it plays', link: 'instruments', more: 'The instruments',
+    text: [
+      'Each channel plays one of eight instruments: Ouros, Vega, Zephyr, Mala, Flute, Twang, Glass and Alloy, every one a CVfunk design rebuilt as a voice, with its eight best controls on the sliders.',
+      'Each one draws itself on the screen as it sounds, from Glass lighting its 37 bowls to Flute flaring its pipes with the bore and Ouros tracing its wave round a circle.',
+    ],
+    tiles: [['inst-ouros', 'Ouros'], ['inst-vega', 'Vega'], ['inst-zephyr', 'Zephyr'], ['inst-mala', 'Mala'], ['inst-flute', 'Flute'], ['inst-twang', 'Twang'], ['inst-glass', 'Glass'], ['inst-alloy', 'Alloy']],
+  },
+  {
+    hue: H.tridelay, kicker: 'Effects', title: 'Five effects, five small worlds', link: 'chain', more: 'The effects',
+    text: [
+      'HotPot places the sound round a listener as a hotpot at a night market, Tri-Delay grows each echo as kelp under water, Haze orbits its chorus voices across the sky, and Tatami folds the wave over a paper floor.',
+      'Every part of each scene means something, so an effect reads at a glance: the kelp stand where the echoes land, and the beams of light are the beats.',
+      'Fuzzy simulates eight classic fuzz circuits from their schematics, each with its own pedal, and each channel and EXT run their own rail of effects.',
+    ],
+    tiles: [['fx-tridelay', 'Tri-Delay'], ['fx-hotpot', 'HotPot'], ['fx-haze', 'Haze'], ['fx-tatami', 'Tatami']],
+    pedals: ['splutter', 'rasp', 'sustainer', 'kaleido', 'roundhouse', 'buzzsaw', 'kaiju', 'hornet'],
+  },
+  {
+    hue: H.chord, layout: 'flip', kicker: 'Harmony', title: 'A sequencer that writes its own harmony', link: 'generate', more: 'Generate',
+    text: [
+      'Generate writes chord progressions from music theory, 74 of them in seven families from Diatonic to Cinematic, each with its colors and variations, and loops them so you hear one before you keep it.',
+      'Every note then fits the chords through each channel\'s Quantizer, and a channel on Harmony follows the other channel\'s melody, walks its chords or plays against it.',
+    ],
+    shots: [['chord-generate-pages', 'Generate, a Jazz progression over seven pages'], ['melody-ch2-view', 'Harmony following channel I']],
+  },
+];
+
+// The smaller features: one screen each.
+const small = [
+  { hue: H.rhythm, title: 'Rhythm with feel', link: 'rhythm', img: 'feel-late', text: 'Picus spreads hits over beats in four stages a page, and Feel pushes each step late, gives it a chance to play and sets its velocity.' },
+  { hue: H.song, title: 'A song in sections', link: 'song', img: 'song', text: 'SONG chains up to 16 sections, each a page of chords with its repeats and transpose, and each can hand the channels a new melody.' },
+  { hue: H.view, title: 'Six visualizers', link: 'view', img: 'view-ridges', text: 'VIEW fills the screen with the sound as rings, a spectrum waterfall, a scope for every signal, stacked ridges or a flower for each note.' },
+  { hue: H.env, title: 'Modulation on every slider', link: 'model', img: 'model-modulators', text: 'Each channel has two envelopes and an LFO built from five drifting harmonics, and any instrument slider takes one at a press.' },
+  { hue: H.mixer, title: 'A mixer you can see', link: 'mixer', img: 'mixer', text: 'MIXER draws each channel\'s level, pan, wet and filter as pictures of what you hear, with a live meter beside each fader.' },
+  { hue: H.memory, title: '64 patch memories', link: 'memory', img: 'memory-sheet', text: 'MEMORY keeps 64 whole patches, and moving a slot\'s slider opens a sheet of what it holds before you load it.' },
+];
+---
+<CodonDoc title="Codon" description="Codon, a CVfunk instrument and sequencer for Eurorack: two channels, eight instruments, five effects and a sequencer that writes its own harmony.">
+  <section class="cx-stage">
+    <div class="cx-stage-text">
+      <p class="cx-stage-eyebrow">CVfunk · Eurorack instrument and sequencer</p>
+      <h1>CODON</h1>
+      <p class="cx-stage-lede">Two channels of sound, eight instruments, five living effects and a sequencer that writes its own harmony, all played from one panel with a screen.</p>
+      <div class="cx-stage-ctas">
+        <a class="cx-cta" href={page('quick-start')}>Start playing</a>
+        <a class="cx-cta ghost" href={page('the-panel')}>Tour the panel</a>
+      </div>
+    </div>
+    <div class="cx-stage-modules">
+      <figure class="cx-stage-mod wide">
+        <img class="cx-only-dark" src={hero('codon-dark')} width="1920" height="1520" alt="Codon's panel, its screen showing Tri-Delay's echoes as kelp under water" />
+        <img class="cx-only-light" src={hero('codon-light')} width="1920" height="1520" alt="Codon's panel, its screen showing Tri-Delay's echoes as kelp under water" />
+        <figcaption><b>Codon</b> 32 HP</figcaption>
+      </figure>
+      <figure class="cx-stage-mod">
+        <img class="cx-only-dark" src={hero('codon-slim-dark')} width="960" height="1520" alt="Codon Slim's panel, its upright screen showing the Ridges visualizer" />
+        <img class="cx-only-light" src={hero('codon-slim-light')} width="960" height="1520" alt="Codon Slim's panel, its upright screen showing the Ridges visualizer" />
+        <figcaption><b>Codon Slim</b> 16 HP</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="cx-pair">
+    <div class="cx-pair-card">
+      <h2>Codon</h2>
+      <p>The whole instrument in 32 HP of Eurorack, with eight sliders, thirteen keys and the sequencer, the chords and the song on board.</p>
+    </div>
+    <div class="cx-pair-card">
+      <h2>Codon Slim</h2>
+      <p>The same instruments and effects in 16 HP of Eurorack, played from its jacks, with one encoder and an upright screen.</p>
+    </div>
+  </section>
+
+  {big.map((f, i) => (
+    <section class:list={['cx-feat', f.layout]} style={`--hue:${f.hue}`}>
+      <div class="cx-feat-text">
+        <p class="cx-feat-kicker">{f.kicker}</p>
+        <h2>{f.title}</h2>
+        {f.text.map((t) => <p>{t}</p>)}
+        <a class="cx-feat-more" href={page(f.link)}>{f.more} →</a>
+      </div>
+      <div class="cx-feat-media">
+        {f.tiles && (
+          <div class:list={['cx-feat-tiles', `n${f.tiles.length}`]}>
+            {f.tiles.map(([s, name]) => <figure><img src={land(s)} alt={name} loading="lazy" /><figcaption>{name}</figcaption></figure>)}
+          </div>
+        )}
+        {f.shots && (
+          <div class="cx-feat-shots">
+            {f.shots.map(([s, alt]) => <img src={shot(s)} alt={alt} loading="lazy" />)}
+          </div>
+        )}
+      </div>
+      {f.pedals && (
+        <div class="cx-feat-strip cx-pedals">
+          {f.pedals.map((p) => <a href={`${page('fuzzy')}#circuits`}><img src={shot(`fx-fuzzy-pedal-${p}`)} alt={`Fuzzy's ${p} pedal`} loading="lazy" /><span>{p}</span></a>)}
+        </div>
+      )}
+    </section>
+  ))}
+
+  <section class="cx-more">
+    <h2>And there is more on the panel</h2>
+    <div class="cx-more-grid">
+      {small.map((f) => (
+        <a class="cx-more-card" href={page(f.link)} style={`--hue:${f.hue}`}>
+          <img src={shot(f.img)} alt="" loading="lazy" />
+          <b>{f.title}</b>
+          <span>{f.text}</span>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section class="cx-begin">
+    <h2>Where to begin</h2>
+    <div class="cx-begin-row">
+      <a href={page('quick-start')}><b>Quick start</b><span>Patch it, play it and save it in six steps.</span></a>
+      <a href={page('the-panel')}><b>The panel</b><span>Every control on the panel, on a map you can point at.</span></a>
+      <a href={page('page-map')}><b>The page map</b><span>Every page and view, reached a button at a time from the panel.</span></a>
+    </div>
+    <p class="cx-begin-note">Every page of the manual is in the contents at the side, grouped from Start to Keep.</p>
+  </section>
+</CodonDoc>

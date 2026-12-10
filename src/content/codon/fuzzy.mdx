@@ -1,0 +1,54 @@
+---
+title: Fuzzy
+group: Effects
+order: 440
+summary: Eight classic fuzz and overdrive circuits, each simulated from its schematic, with a guitar's volume knob in front.
+hue: fuzzy
+figures:
+  - name: fx-fuzzy
+    caption: Fuzzy's page, the circuit's pedal with its pattern and its screen.
+  - name: fx-fuzzy-pedal-splutter
+    caption: "Splutter: two germanium transistors, the second biased near cutoff, after an Italian fuzz from 1966."
+  - name: fx-fuzzy-pedal-rasp
+    caption: "Rasp: three germanium transistors, a follower into two gain stages, after a British fuzz from 1965."
+  - name: fx-fuzzy-pedal-sustainer
+    caption: "Sustainer: three germanium transistors, a boost stage into a feedback pair, after a British fuzz from 1966."
+  - name: fx-fuzzy-pedal-kaleido
+    caption: "Kaleido, the default: three silicon transistors on 18 V, a feedback pair into an active bass and treble stage, after a British boost from 1970."
+  - name: fx-fuzzy-pedal-roundhouse
+    caption: "Roundhouse: two germanium transistors with shunt feedback, after a British fuzz from 1966."
+  - name: fx-fuzzy-pedal-buzzsaw
+    caption: "Buzzsaw: three germanium transistors on a 3 V cell, the second running on its own leakage, after an American fuzz from 1962."
+  - name: fx-fuzzy-pedal-kaiju
+    caption: "Kaiju: an octave fuzz of five silicon transistors and two germanium diodes, its tone scooped, after a Japanese fuzz from 1968."
+  - name: fx-fuzzy-pedal-hornet
+    caption: "Hornet: a JFET input into a silicon octave fuzz with germanium diodes, its tone flat, after a Japanese fuzz from the 1970s."
+---
+
+Fuzzy holds eight classic fuzz and overdrive circuits, each simulated from its schematic and run at twice the sample rate.
+**Guitar level** is the guitar's volume knob in front of the circuit, which is half of how these pedals are played: roll it back to clean the fuzz up, and back up for the full grind.
+
+<Figure name="fx-fuzzy" />
+
+## Circuits
+
+Slider 8 chooses the circuit, and each circuit is level-matched, so switching changes the character more than the level.
+Each circuit has a pedal of its own, its transistors and diodes glowing as they work, and the screen beside it draws the input dim and the output bold.
+
+<div class="cx-grid2">
+<Figure name="fx-fuzzy-pedal-splutter" />
+<Figure name="fx-fuzzy-pedal-rasp" />
+<Figure name="fx-fuzzy-pedal-sustainer" />
+<Figure name="fx-fuzzy-pedal-kaleido" />
+<Figure name="fx-fuzzy-pedal-roundhouse" />
+<Figure name="fx-fuzzy-pedal-buzzsaw" />
+<Figure name="fx-fuzzy-pedal-kaiju" />
+<Figure name="fx-fuzzy-pedal-hornet" />
+</div>
+
+## Sliders
+
+<SliderTable effect="fuzzy" />
+
+- **Fuzz** is each circuit's own gain or bias control, mapped over its sweet spot.
+- **Battery** drains the pedal's battery, down to a dying sputter.

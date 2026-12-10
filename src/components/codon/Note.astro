@@ -1,0 +1,6 @@
+---
+// A short aside where it applies: a caveat, a tip.
+interface Props { title?: string }
+const { title } = Astro.props;
+---
+<aside class="cx-note">{title && <strong class="cx-note-title">{title}</strong>}<slot /></aside>

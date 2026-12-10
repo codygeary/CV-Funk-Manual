@@ -1,0 +1,54 @@
+---
+title: MEMORY
+group: Keep
+order: 600
+summary: "Eight banks of eight slots, each keeping a whole patch: load, save, copy, move, delete, and Codon's fresh start."
+hue: memory
+figures:
+  - name: memory
+    caption: MEMORY on Load, bank A, with A1 loaded and A4 saved, and the loaded slot's summary under the cards.
+  - name: memory-sheet
+    caption: The sheet for slot A1, opened by moving slider 1, with its instruments, chords, melody, rhythm and effects.
+  - name: memory-copy
+    caption: MEMORY on Copy, ready to pick up a saved slot.
+  - name: memory-default
+    caption: MEMORY on Default, every slot's button loading Codon's fresh start.
+---
+
+**MEMORY** keeps patches in 64 slots, eight banks of eight, and each slot holds the whole patch apart from the slots themselves.
+The slots are saved in the Rack patch with Codon, so saving the Rack patch keeps them.
+
+<Figure name="memory" />
+
+## The page
+
+The eight cards across the top are the bank's eight slots, each showing the two channels' instruments, and the line under them sums up the loaded slot: its melody, its effect, its key and its tempo.
+CODER picks the bank, from A to H, and the eight buttons are the bank's eight slots, each reading now, saved or empty.
+Pressing **MEMORY** again steps through what a slot's button does: Load, Copy, Move, Delete and Default.
+
+## Load and save
+
+On Load, a tap on a saved slot loads it, and holding a slot's button for 1 second saves the patch there.
+While the song runs, a tapped slot waits for the next section to start, so the change lands in time, and a second tap brings it in at once.
+
+Moving a slot's slider opens a sheet of what that slot holds, so you can see a patch before loading it.
+The slider scrolls the sheet, and the sheet closes 3 seconds after the slider stops or when a button is pressed.
+
+<Figure name="memory-sheet" />
+
+## Copy, Move and Delete
+
+On Copy and Move, tap a saved slot to pick it up, and it blinks until you tap where it goes, in this bank or another one CODER turns to.
+Tapping the picked slot again lets it go without copying or moving anything.
+A copy onto a saved slot asks first, with a second tap within 2 seconds, and a move onto a saved slot swaps the two.
+
+<Figure name="memory-copy" />
+
+On Delete, the first tap marks the slot by blinking, and a second tap within 2 seconds deletes it for good.
+
+## Default
+
+On Default, any slot's button loads Codon's fresh start, the patch a new Codon begins with, and leaves every slot as it was.
+After that load, the buttons go back to Load, so the next press is an ordinary one.
+
+<Figure name="memory-default" />

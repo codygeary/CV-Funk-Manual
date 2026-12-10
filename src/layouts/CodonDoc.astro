@@ -1,0 +1,92 @@
+---
+// The Codon manual's pages (after the RNAtwine manual's Doc layout): a rail of the manual's groups on the left, each page
+// a dot in its own hue (its panel button's, an instrument's gem, an effect's color), the page on the right. Under 900 px
+// the rail becomes a drawer. The CVfunk site's tokens, fonts and theme (site.css, the "cvfunk-theme" key) carry over;
+// codon.css lays out the manual, every class prefixed cx- so none meets the main page's.
+import { getCollection } from 'astro:content';
+import siteCss from '../styles/site.css?raw';
+import codonCss from '../styles/codon.css?raw';
+import codonJs from '../scripts/codon.js?raw';
+import hues from '../data/codon/hues.json';
+
+interface Heading { depth: number; slug: string; text: string }
+interface Props { title: string; description?: string; current?: string; headings?: Heading[]; hue?: string }
+const { title, description = 'User manual for Codon, the CVfunk instrument and sequencer.', current = '', headings = [], hue = 'copper' } = Astro.props;
+
+let base = import.meta.env.BASE_URL;
+if (!base.endsWith('/')) base += '/';
+const css = (siteCss + '\n' + codonCss).replaceAll('__BASE__', base);
+const H = hues as Record<string, string>;
+const hueOf = (h: string) => H[h] ?? H.copper;
+
+const GROUPS = ['Start', 'Sound', 'Instruments', 'Effects', 'Sequence', 'Keep', 'Codon Slim', 'Reference'];
+const pages = (await getCollection('codon')).sort((a, b) => a.data.order - b.data.order);
+const groups = GROUPS.map((g) => ({ name: g, pages: pages.filter((p) => p.data.group === g) })).filter((g) => g.pages.length);
+const sub = headings.filter((h) => h.depth === 2);
+const year = new Date().getFullYear();
+const noindex = import.meta.env.PUBLIC_INDEX !== '1';
+const fullTitle = current ? `${title} · Codon manual` : 'Codon manual';
+const home = `${base}codon/`;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex, nofollow" />}
+    <script is:inline>
+      try { const t = localStorage.getItem('cvfunk-theme'); if (t) document.documentElement.dataset.theme = t; } catch {}
+    </script>
+    <style is:inline set:html={css}></style>
+  </head>
+  <body class="cx" style={`--hue:${hueOf(hue)}`}>
+    <a class="cx-skip" href="#main">Skip to the text</a>
+    <header class="cx-mbar">
+      <button class="cx-pill cx-navbtn" type="button" aria-controls="cx-rail" aria-expanded="false">Contents</button>
+      <a class="cx-mmark" href={home}>CODON <span>manual</span></a>
+      <button class="cx-pill" type="button" data-theme-toggle>Theme</button>
+    </header>
+    <div class="cx-shell">
+      <nav id="cx-rail" class="cx-rail" aria-label="Manual sections">
+        <a class="cx-brand" href={home} aria-current={current ? undefined : 'page'}>
+          <b>CODON</b><small>CVfunk · user manual</small>
+        </a>
+        {groups.map((g) => (
+          <section class="cx-group">
+            <h2 class="cx-group-name">{g.name}</h2>
+            <ol class="cx-toc">
+              {g.pages.map((p) => {
+                const on = p.slug === current;
+                return (
+                  <li class:list={['cx-toc-item', { on }]} style={`--dot:${hueOf(p.data.hue)}`}>
+                    <a href={`${base}codon/${p.slug}/`} aria-current={on ? 'page' : undefined}>
+                      <span class="cx-dot" /><span class="cx-toc-title">{p.data.title}</span>
+                    </a>
+                    {on && sub.length > 0 && (
+                      <ol class="cx-subtoc">
+                        {sub.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
+                      </ol>
+                    )}
+                  </li>
+                );
+              })}
+            </ol>
+          </section>
+        ))}
+        <div class="cx-rail-foot">
+          <button class="cx-pill" type="button" data-theme-toggle>Theme</button>
+        </div>
+      </nav>
+      <div class="cx-scrim" hidden></div>
+      <main id="main" class="cx-main">
+        <slot />
+        <footer class="cx-foot">
+          <span>Codon user manual · © {year} Cody Geary · CVfunk</span>
+        </footer>
+      </main>
+    </div>
+    <script is:inline set:html={codonJs}></script>
+  </body>
+</html>

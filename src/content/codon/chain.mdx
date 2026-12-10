@@ -1,0 +1,45 @@
+---
+title: The Chain
+group: Effects
+order: 400
+summary: "FX's main page: each channel's effects in order, how to reach an effect's own page, and what the effects cost."
+hue: fx
+figures:
+  - name: fx-chain-lanes
+    caption: The Chain, with Fuzzy and Tri-Delay on channel I, Tatami and HotPot on II, and Haze on EXT, the third stage of I skipped.
+  - name: fx-chain-merged
+    caption: "Channel II merged onto channel I's rail at Fuzzy, so its later stages read \"on I\"."
+---
+
+**FX** opens the Chain, the map of every effect in use: a rail for channel I, one for channel II and one for **EXT**, each running through its effects in order.
+Codon has five effects (HotPot, Tri-Delay, Haze, Fuzzy and Tatami), with two copies of each, so both channels can run the same effect with their own settings.
+Like the instruments, every effect is a CVfunk design, rebuilt from its CVfunk module.
+
+<Figure name="fx-chain-lanes" />
+
+## Setting the stages
+
+The eight columns are the stages: three for each channel (I·1 to I·3, II·1 to II·3) and two for EXT.
+A stage's slider picks its effect, and the button over it skips the stage, so you can hear the chain without it.
+Each effect keeps its own color, on its block in the map, on its column and on its own page.
+
+## Sharing an effect
+
+When both channels choose the same effect at the same stage, they share one copy of it: channel II joins channel I's rail there, and its later stages read "on I".
+A shared effect runs once and costs once, and the rest of the rail after it is channel I's.
+
+<Figure name="fx-chain-merged" />
+
+## An effect's own page
+
+CODER moves round the effects on the Chain, and pushing it opens the one it is on.
+On an effect's page, the picture fills the screen at rest and zooms out to the columns when you touch a control.
+Turning or pushing CODER on an effect's page, or pressing **FX**, goes back to the Chain on that effect.
+The buttons over an effect's sliders route its modulators, as on MODEL: none, the LFO, envelope 1 or envelope 2.
+
+## The budget
+
+The bar beside the map is the load of the instruments and effects, in points against a budget of 80.
+A choice that would go past the budget turns the bar vermilion, and Codon still allows it.
+
+<Note>How much of each effect you hear against the dry sound is each channel's **Wet** on MIXER, all wet on a fresh patch.</Note>

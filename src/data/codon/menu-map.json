@@ -1,0 +1,96 @@
+{
+  "_note": "The page map (MenuMap.astro): each page button's screens, by slot (a shot name from Codon's shot scripts), with a caption. scripts/codon-images.py imports these slots too. `page` is the manual page the button opens, when it exists.",
+  "buttons": {
+    "VOICES": { "hue": "voices", "page": "voices", "screens": [
+      ["start", "Both channels: each one's instrument, mode, octave and glide"],
+      ["voices-melody", "A melody playing, its notes trailing across the picture"],
+      ["voices", "VOICES with the info box naming CODER's setting"]
+    ]},
+    "MODEL": { "hue": "model", "page": "model", "screens": [
+      ["model", "The instrument's own eight sliders"],
+      ["model-modulators", "Each slider's modulator, chosen with the button over it"],
+      ["model-vega", "Vega on its Bass preset, the sliders the preset fixes grayed"],
+      ["wave-zephyr", "Zephyr's picture: its drawn cycle"],
+      ["wave-twang-bow", "Twang's picture: its string, bow and pick"],
+      ["wave-alloy", "Alloy's picture: its ring of eight nodes"]
+    ]},
+    "ENV": { "hue": "env", "page": "env", "screens": [
+      ["env", "Envelope 1's shape"],
+      ["env-2", "Envelope 2"],
+      ["env-coder-pushed", "CODER on the envelope's next setting"]
+    ]},
+    "LFO": { "hue": "lfo", "page": "lfo", "screens": [
+      ["lfo", "The LFO's wave, drawn from its harmonics"],
+      ["lfo-2", "The LFO with its rate and depth changed"]
+    ]},
+    "EXT MOD": { "hue": "extmod", "page": "ext-mod", "screens": [
+      ["extmod", "EXT, FM, MOD1 and MOD2, each with its lane"]
+    ]},
+    "FX": { "hue": "fx", "page": "fx", "screens": [
+      ["fx-chain-lanes", "The Chain: each channel's effects in order"],
+      ["fx-chain-pick-1", "CODER picking an effect on the Chain"],
+      ["fx-hotpot", "HotPot"],
+      ["fx-delay-underwater", "Tri-Delay"],
+      ["fx-haze", "Haze"],
+      ["fx-fuzzy", "Fuzzy and its circuit"],
+      ["fx-tatami", "Tatami"]
+    ]},
+    "MIXER": { "hue": "mixer", "page": "mixer", "screens": [
+      ["mixer", "Each channel's level, pan, wet and filter"]
+    ]},
+    "VIEW": { "hue": "view", "page": "view", "screens": [
+      ["view-ripple", "Ripple"],
+      ["view-waterfall", "Waterfall"],
+      ["view-lanes", "Lanes"],
+      ["view-ridges", "Ridges"],
+      ["view-flower", "Flower"],
+      ["view-fx-1", "FX: an effect's picture in its bezel"]
+    ]},
+    "SOURCE": { "hue": "source", "page": "source", "screens": [
+      ["source", "What plays each channel: its melody and its gates"],
+      ["source-range", "Each channel's octave range"]
+    ]},
+    "MELODY": { "hue": "melody", "page": "melody", "screens": [
+      ["melody-rest", "Notes at rest: each step's note and its degree over the chord"],
+      ["melody", "Notes while a step is set: the steps full screen"],
+      ["melody-slide", "Notes' Slide layer"],
+      ["melody-interval", "Interval"],
+      ["melody-both-seqs", "Both channels' sequencers, the one in focus bright"],
+      ["melody-ch2-view", "Channel II on Harmony"]
+    ]},
+    "QUANT": { "hue": "quant", "page": "quant", "screens": [
+      ["quant", "Each channel's Quantizer"],
+      ["quant-2", "The Quantizer with its scale changed"]
+    ]},
+    "RHYTHM": { "hue": "rhythm", "page": "rhythm", "screens": [
+      ["rhythm", "Picus I: its hits"],
+      ["rhythm-2", "Picus I's Late layer"],
+      ["feel-prob", "Feel's probability"],
+      ["rhythm-pulse-2", "Pulse: each channel's sixteen steps"]
+    ]},
+    "RUN": { "hue": "copper", "page": "clock", "screens": [] },
+    "CLOCK": { "hue": "clock", "page": "clock", "screens": [
+      ["clock", "The tempo, or the CLK jack"],
+      ["clock-coder-pushed", "CODER on the clock's next setting"]
+    ]},
+    "CHORD": { "hue": "chord", "page": "chord", "screens": [
+      ["chord-generate-pages", "Generate: a progression from a family"],
+      ["chord-generate-loop", "Generate looping the block under CODER"],
+      ["chord", "Progression: each chord's root and form"],
+      ["chord-long-edit", "Edit: a long progression"]
+    ]},
+    "SONG": { "hue": "song", "page": "song", "screens": [
+      ["song", "The song's arrangement"],
+      ["song-2", "The arrangement's next view"],
+      ["song-3", "The arrangement's third view"]
+    ]},
+    "I/II": { "hue": "copper", "page": "two-channels", "screens": [
+      ["melody-ch2", "MELODY with Channel II in focus"]
+    ]},
+    "MEMORY": { "hue": "memory", "page": "memory", "screens": [
+      ["memory", "The patch slots, by bank"],
+      ["memory-sheet", "A slot's sheet: what it holds"],
+      ["memory-copy", "Copy: tap a slot to pick it up, another to copy it there"]
+    ]}
+  }
+}

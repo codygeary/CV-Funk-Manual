@@ -1,0 +1,53 @@
+---
+title: Jacks and voltages
+group: Reference
+order: 800
+summary: "Every jack on both modules: what it takes or sends, and the voltages it expects."
+hue: copper
+figures: []
+---
+
+Both modules share their jacks' meanings, and Codon adds CLK and RESET for its sequencer.
+A gate counts as high above 1 V and as low again below 0.5 V, on every jack that takes one.
+
+## The notes
+
+| Jack | Takes |
+|---|---|
+| **V/OCT I** | channel I's pitch, 1 V an octave, with 0 V at C4 |
+| **V/OCT II** | channel II's pitch, the same way |
+| **GATE I** | channel I's gate |
+| **GATE II** | channel II's gate |
+
+A channel on its jacks plays its own V/OCT and GATE, or channel I's while its own are empty, so one pair of cables plays both channels together.
+On Codon, a gate and a pitch patched into GATE I and V/OCT I take channel I over at once, its notes played as sent with its Quantizer off.
+Pulling them out gives channel I back its sequence and its Quantizer.
+On the Slim, a channel with nothing in its V/OCT plays Harmony instead.
+
+## Sound and modulation in
+
+| Jack | Takes |
+|---|---|
+| **EXT** | audio, which EXT MOD sends to the mix or into an instrument |
+| **FM** | a modulator for the pitch of the channels EXT MOD sends it to, at the depth it sets |
+| **MOD1** | a modulator in place of channel I's LFO, and of channel II's too while MOD2 is empty |
+| **MOD2** | a modulator in place of channel II's LFO |
+
+FM's scale is each instrument's own: Alloy, Flute, Glass and Twang move a semitone a volt at full depth, Mala and Zephyr take it as linear FM, and Ouros and Vega through their own circuits.
+On MOD1 and MOD2, ±5 V moves a routed slider half its travel at full amount, and ±10 V its whole travel.
+With a MOD jack patched, the LFO page's sliders become each slider's amount from that jack, from inverted at the bottom through off in the middle to full at the top.
+
+## The clock (Codon)
+
+| Jack | Takes |
+|---|---|
+| **CLK** | a clock: each pulse is one step, and the time between pulses sets the tempo while CLOCK's **Follow CLK** is on Yes |
+| **RESET** | a trigger or a gate, as CLOCK's **RESET jack** says: Reset, Run (gate) or Run/Stop |
+
+On **Reset**, a trigger sends the song back to step 1, on **Run (gate)** the song runs while the jack is high, and on **Run/Stop** each trigger starts or stops it.
+
+## Out
+
+| Jack | Sends |
+|---|---|
+| **L** and **R** | the mix in stereo: audio, AC-coupled, held to 10 V by a limiter |

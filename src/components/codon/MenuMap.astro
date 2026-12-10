@@ -1,0 +1,90 @@
+---
+// The page map: the panel's page buttons, laid out as on the panel, each opening a strip of the screens its page shows
+// (src/data/codon/menu-map.json); a screen opens full size. Without script, every strip is shown in turn.
+import { getCollection } from 'astro:content';
+import map from '../../data/codon/menu-map.json';
+import hues from '../../data/codon/hues.json';
+import ratios from '../../data/codon/image-ratios.json';
+
+let base = import.meta.env.BASE_URL;
+if (!base.endsWith('/')) base += '/';
+type Button = { hue: string; page?: string; screens: [string, string][] };
+const B = (map as { buttons: Record<string, Button> }).buttons;
+const HU = hues as Record<string, string>;
+const RT = ratios as Record<string, { file: string; w: number; h: number }>;
+const pages = new Map((await getCollection('codon')).map((p) => [p.slug, p.data.title]));
+// The panel's two groups, as printed: the sound, then the sequence; I/II and MEMORY by CODER
+const GROUPS = [
+  { name: 'The sound', rows: [['VOICES', 'MODEL', 'ENV', 'LFO'], ['EXT MOD', 'FX', 'MIXER', 'VIEW']] },
+  { name: 'The sequence', rows: [['SOURCE', 'MELODY', 'QUANT', 'RHYTHM'], ['RUN', 'CLOCK', 'CHORD', 'SONG']] },
+  { name: 'By CODER', rows: [['I/II', 'MEMORY']] },
+];
+const id = (b: string) => `mm-${b.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`;
+const first = 'VOICES';
+---
+<div class="cx-menumap" data-menumap>
+  <div class="cx-mm-panel" role="tablist" aria-label="Page buttons">
+    {GROUPS.map((g) => (
+      <div class="cx-mm-group">
+        <span class="cx-mm-group-name">{g.name}</span>
+        {g.rows.map((row) => (
+          <div class="cx-mm-row">
+            {row.map((b) => (
+              <button type="button" role="tab" class="cx-mm-btn" data-target={id(b)} aria-selected={b === first ? 'true' : 'false'} style={`--hue:${HU[B[b]?.hue] ?? HU.copper}`}>
+                <span class="cx-mm-cap"></span><span class="cx-mm-label">{b}</span>
+              </button>
+            ))}
+          </div>
+        ))}
+      </div>
+    ))}
+  </div>
+  {Object.entries(B).map(([b, info]) => {
+    const page = info.page && pages.has(info.page) ? info.page : null;
+    return (
+      <section class="cx-mm-strip" id={id(b)} role="tabpanel" style={`--hue:${HU[info.hue] ?? HU.copper}`} data-shown={b === first ? 'true' : 'false'}>
+        <h3><span class="cx-mm-dot"></span>{b}{page && <a href={`${base}codon/${page}/`}>{pages.get(page)} →</a>}</h3>
+        {info.screens.length === 0 ? <p class="cx-mm-none">{b === 'RUN' ? 'RUN starts and stops the song: it has no page of its own.' : 'Screens to come.'}</p> : (
+          <div class="cx-mm-shots">
+            {info.screens.map(([slot, caption]) => {
+              const im = RT[slot];
+              return im ? (
+                <a class="cx-mm-shot" href={`${base}codon/captures-web/${im.file}`} data-caption={caption}>
+                  <img src={`${base}codon/captures-web/${im.file}`} width={Math.round(im.w / 4)} height={Math.round(im.h / 4)} alt={caption} loading="lazy" decoding="async" />
+                  <span>{caption}</span>
+                </a>
+              ) : <span class="cx-slot-error">[{slot}: run manual_capture.sh]</span>;
+            })}
+          </div>
+        )}
+      </section>
+    );
+  })}
+  <dialog class="cx-mm-big" aria-label="Screen, full size">
+    <img alt="" /><p></p>
+    <button type="button" class="cx-pill" value="close">Close</button>
+  </dialog>
+</div>
+<script is:inline>
+  (() => {
+    document.querySelectorAll('[data-menumap]').forEach((map) => {
+      map.classList.add('js');
+      const btns = map.querySelectorAll('.cx-mm-btn');
+      const pick = (t) => {
+        btns.forEach((b) => b.setAttribute('aria-selected', String(b.dataset.target === t)));
+        map.querySelectorAll('.cx-mm-strip').forEach((s) => (s.dataset.shown = String(s.id === t)));
+      };
+      btns.forEach((b) => b.addEventListener('click', () => pick(b.dataset.target)));
+      const dlg = map.querySelector('dialog');
+      if (!dlg || !dlg.showModal) return;
+      map.querySelectorAll('.cx-mm-shot').forEach((a) => a.addEventListener('click', (e) => {
+        e.preventDefault();
+        dlg.querySelector('img').src = a.href; dlg.querySelector('img').alt = a.dataset.caption;
+        dlg.querySelector('p').textContent = a.dataset.caption;
+        dlg.showModal();
+      }));
+      dlg.querySelector('button').addEventListener('click', () => dlg.close());
+      dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+    });
+  })();
+</script>

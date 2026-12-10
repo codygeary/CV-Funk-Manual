@@ -1,0 +1,761 @@
+{
+ "note": "Written by `npm run codon:slots` from the Codon pages' front matter. Each slot expects <name>.png in public/codon/captures/.",
+ "slots": [
+  {
+   "name": "start",
+   "page": "quick-start",
+   "section": "1. Patch the outputs",
+   "caption": "A fresh Codon on VOICES, both channels and what each plays.",
+   "file": "start.png"
+  },
+  {
+   "name": "voices",
+   "page": "the-panel",
+   "section": "The screen and CODER",
+   "caption": "The screen on VOICES, with the info box at the right naming the page, its view and what CODER turns.",
+   "file": "voices.png"
+  },
+  {
+   "name": "pickup",
+   "page": "controls",
+   "section": "Picking up",
+   "caption": "A slider waiting to pick up its setting.",
+   "file": "pickup.png"
+  },
+  {
+   "name": "pickup-caught",
+   "page": "controls",
+   "section": "Picking up",
+   "caption": "Caught: the slider has reached the setting and now moves it.",
+   "file": "pickup-caught.png"
+  },
+  {
+   "name": "melody-both-seqs",
+   "page": "two-channels",
+   "section": "The channel in focus",
+   "caption": "MELODY with channel I on Notes and channel II on Interval, channel II in focus, bright and outlined.",
+   "file": "melody-both-seqs.png"
+  },
+  {
+   "name": "voices-melody",
+   "page": "voices",
+   "section": "VOICES",
+   "caption": "VOICES with both channels playing: each picture names the channel's instrument, melody and rhythm, and draws its notes.",
+   "file": "voices-melody.png"
+  },
+  {
+   "name": "model",
+   "page": "model",
+   "section": "MODEL",
+   "caption": "MODEL with Ouros, its eight sliders on the columns under its picture.",
+   "file": "model.png"
+  },
+  {
+   "name": "model-modulators",
+   "page": "model",
+   "section": "Modulators",
+   "caption": "The LFO on slider 1, envelope 1 on slider 2 and envelope 2 on slider 3, the other buttons reading mod.",
+   "file": "model-modulators.png"
+  },
+  {
+   "name": "env",
+   "page": "env",
+   "section": "Shape",
+   "caption": "ENV's Shape view, envelope 1 on the first four columns and envelope 2 on the last four.",
+   "file": "env.png"
+  },
+  {
+   "name": "env-2",
+   "page": "env",
+   "section": "Route",
+   "caption": "ENV's Route view, each of the instrument's sliders with the envelope that moves it and how far.",
+   "file": "env-2.png"
+  },
+  {
+   "name": "lfo",
+   "page": "lfo",
+   "section": "The LFO",
+   "caption": "The LFO view, its wave drawn from its harmonics.",
+   "file": "lfo.png"
+  },
+  {
+   "name": "lfo-2",
+   "page": "lfo",
+   "section": "Route",
+   "caption": "The Route view, the instrument's sliders each with its modulator.",
+   "file": "lfo-2.png"
+  },
+  {
+   "name": "extmod",
+   "page": "ext-mod",
+   "section": "EXT MOD",
+   "caption": "EXT MOD with nothing patched: EXT's meter and scope on the left, a lane each for FM, MOD1 and MOD2 on the right.",
+   "file": "extmod.png"
+  },
+  {
+   "name": "mixer",
+   "page": "mixer",
+   "section": "MIXER",
+   "caption": "MIXER, channel I on the first four columns and channel II on the last four.",
+   "file": "mixer.png"
+  },
+  {
+   "name": "view-ripple",
+   "page": "view",
+   "section": "Ripple",
+   "caption": "Ripple.",
+   "file": "view-ripple.png"
+  },
+  {
+   "name": "view-waterfall",
+   "page": "view",
+   "section": "Waterfall",
+   "caption": "Waterfall.",
+   "file": "view-waterfall.png"
+  },
+  {
+   "name": "view-lanes",
+   "page": "view",
+   "section": "Lanes",
+   "caption": "Lanes, a scope for each channel, EXT, the envelope, the LFO and the mix.",
+   "file": "view-lanes.png"
+  },
+  {
+   "name": "view-ridges",
+   "page": "view",
+   "section": "Ridges",
+   "caption": "Ridges, a stack of the wave's slices, locked to its pitch.",
+   "file": "view-ridges.png"
+  },
+  {
+   "name": "view-flower",
+   "page": "view",
+   "section": "Flower",
+   "caption": "Flower.",
+   "file": "view-flower.png"
+  },
+  {
+   "name": "view-fx-1",
+   "page": "view",
+   "section": "FX",
+   "caption": "FX, an effect's own picture in an inset bezel.",
+   "file": "view-fx-1.png"
+  },
+  {
+   "name": "model-coder",
+   "page": "instruments",
+   "section": "The instruments",
+   "caption": "MODEL with CODER on the instrument, the eight instruments on CODER's ring.",
+   "file": "model-coder.png"
+  },
+  {
+   "name": "inst-ouros",
+   "page": "ouros",
+   "section": "Ouros",
+   "caption": "Ouros on MODEL, its left and right phases drawn round a circle, as on the original's display.",
+   "file": "inst-ouros.png"
+  },
+  {
+   "name": "inst-vega",
+   "page": "vega",
+   "section": "Vega",
+   "caption": "Vega on MODEL, its picture drawn from its circuit.",
+   "file": "inst-vega.png"
+  },
+  {
+   "name": "model-vega",
+   "page": "vega",
+   "section": "Modes",
+   "caption": "Vega on its Tuba preset, the sliders the preset fixes grayed with its name over them.",
+   "file": "model-vega.png"
+  },
+  {
+   "name": "inst-zephyr",
+   "page": "zephyr",
+   "section": "Zephyr",
+   "caption": "Zephyr on MODEL, its drawn cycle.",
+   "file": "inst-zephyr.png"
+  },
+  {
+   "name": "inst-mala",
+   "page": "mala",
+   "section": "Mala",
+   "caption": "Mala on MODEL, its wave glowing where B is grafted onto the crests.",
+   "file": "inst-mala.png"
+  },
+  {
+   "name": "inst-flute-bore-low",
+   "page": "flute",
+   "section": "The picture",
+   "caption": "Bore at the bottom, each pipe a plain cylinder.",
+   "file": "inst-flute-bore-low.png"
+  },
+  {
+   "name": "inst-flute-bore-high",
+   "page": "flute",
+   "section": "The picture",
+   "caption": "Bore at the top, each pipe flaring into a bell.",
+   "file": "inst-flute-bore-high.png"
+  },
+  {
+   "name": "inst-flute",
+   "page": "flute",
+   "section": "Flute",
+   "caption": "Flute on MODEL.",
+   "file": "inst-flute.png"
+  },
+  {
+   "name": "inst-twang",
+   "page": "twang",
+   "section": "Twang",
+   "caption": "Twang on MODEL, its string and the pick.",
+   "file": "inst-twang.png"
+  },
+  {
+   "name": "wave-twang-bow",
+   "page": "twang",
+   "section": "Sliders",
+   "caption": "Twang bowing a drone, the bow drawn on the string.",
+   "file": "wave-twang-bow.png"
+  },
+  {
+   "name": "inst-glass",
+   "page": "glass",
+   "section": "Glass",
+   "caption": "Glass on MODEL, its bowls lit as they ring.",
+   "file": "inst-glass.png"
+  },
+  {
+   "name": "inst-alloy",
+   "page": "alloy",
+   "section": "Alloy",
+   "caption": "Alloy on MODEL, its ring of eight delay nodes.",
+   "file": "inst-alloy.png"
+  },
+  {
+   "name": "fx-chain-lanes",
+   "page": "chain",
+   "section": "The Chain",
+   "caption": "The Chain, with Fuzzy and Tri-Delay on channel I, Tatami and HotPot on II, and Haze on EXT, the third stage of I skipped.",
+   "file": "fx-chain-lanes.png"
+  },
+  {
+   "name": "fx-chain-merged",
+   "page": "chain",
+   "section": "Sharing an effect",
+   "caption": "Channel II merged onto channel I's rail at Fuzzy, so its later stages read \"on I\".",
+   "file": "fx-chain-merged.png"
+  },
+  {
+   "name": "fx-hotpot",
+   "page": "hotpot",
+   "section": "HotPot",
+   "caption": "HotPot's page, its picture a hotpot over its fire.",
+   "file": "fx-hotpot.png"
+  },
+  {
+   "name": "fx-delay-underwater",
+   "page": "tri-delay",
+   "section": "Tri-Delay",
+   "caption": "Tri-Delay's page, each echo a kelp rooted where it lands, as tall as it is loud.",
+   "file": "fx-delay-underwater.png"
+  },
+  {
+   "name": "fx-haze",
+   "page": "haze",
+   "section": "Haze",
+   "caption": "Haze's page, its three voices swaying in their haze.",
+   "file": "fx-haze.png"
+  },
+  {
+   "name": "fx-fuzzy",
+   "page": "fuzzy",
+   "section": "Fuzzy",
+   "caption": "Fuzzy's page, the circuit's pedal with its pattern and its screen.",
+   "file": "fx-fuzzy.png"
+  },
+  {
+   "name": "fx-fuzzy-pedal-splutter",
+   "page": "fuzzy",
+   "section": "Circuits",
+   "caption": "Splutter: two germanium transistors, the second biased near cutoff, after an Italian fuzz from 1966.",
+   "file": "fx-fuzzy-pedal-splutter.png"
+  },
+  {
+   "name": "fx-fuzzy-pedal-rasp",
+   "page": "fuzzy",
+   "section": "Circuits",
+   "caption": "Rasp: three germanium transistors, a follower into two gain stages, after a British fuzz from 1965.",
+   "file": "fx-fuzzy-pedal-rasp.png"
+  },
+  {
+   "name": "fx-fuzzy-pedal-sustainer",
+   "page": "fuzzy",
+   "section": "Circuits",
+   "caption": "Sustainer: three germanium transistors, a boost stage into a feedback pair, after a British fuzz from 1966.",
+   "file": "fx-fuzzy-pedal-sustainer.png"
+  },
+  {
+   "name": "fx-fuzzy-pedal-kaleido",
+   "page": "fuzzy",
+   "section": "Circuits",
+   "caption": "Kaleido, the default: three silicon transistors on 18 V, a feedback pair into an active bass and treble stage, after a British boost from 1970.",
+   "file": "fx-fuzzy-pedal-kaleido.png"
+  },
+  {
+   "name": "fx-fuzzy-pedal-roundhouse",
+   "page": "fuzzy",
+   "section": "Circuits",
+   "caption": "Roundhouse: two germanium transistors with shunt feedback, after a British fuzz from 1966.",
+   "file": "fx-fuzzy-pedal-roundhouse.png"
+  },
+  {
+   "name": "fx-fuzzy-pedal-buzzsaw",
+   "page": "fuzzy",
+   "section": "Circuits",
+   "caption": "Buzzsaw: three germanium transistors on a 3 V cell, the second running on its own leakage, after an American fuzz from 1962.",
+   "file": "fx-fuzzy-pedal-buzzsaw.png"
+  },
+  {
+   "name": "fx-fuzzy-pedal-kaiju",
+   "page": "fuzzy",
+   "section": "Circuits",
+   "caption": "Kaiju: an octave fuzz of five silicon transistors and two germanium diodes, its tone scooped, after a Japanese fuzz from 1968.",
+   "file": "fx-fuzzy-pedal-kaiju.png"
+  },
+  {
+   "name": "fx-fuzzy-pedal-hornet",
+   "page": "fuzzy",
+   "section": "Circuits",
+   "caption": "Hornet: a JFET input into a silicon octave fuzz with germanium diodes, its tone flat, after a Japanese fuzz from the 1970s.",
+   "file": "fx-fuzzy-pedal-hornet.png"
+  },
+  {
+   "name": "fx-tatami",
+   "page": "tatami",
+   "section": "Tatami",
+   "caption": "Tatami's page, a stomp box plugged into an X-Y scope, the floor folding with the drive.",
+   "file": "fx-tatami.png"
+  },
+  {
+   "name": "source",
+   "page": "source",
+   "section": "SOURCE",
+   "caption": "SOURCE with channel I on the V/Oct and GATE jacks, and channel II on Interval and Picus II.",
+   "file": "source.png"
+  },
+  {
+   "name": "source-range",
+   "page": "source",
+   "section": "The columns",
+   "caption": "Channel I's Notes over 3 octaves, and channel II on Harmony, which has no range.",
+   "file": "source-range.png"
+  },
+  {
+   "name": "melody-rest",
+   "page": "melody",
+   "section": "Notes",
+   "caption": "Notes at rest, each column reading its step's degree over the chord and the note it plays, with step 6 muted.",
+   "file": "melody-rest.png"
+  },
+  {
+   "name": "melody",
+   "page": "melody",
+   "section": "Notes",
+   "caption": "Notes with a step touched, the page's eight steps filling the screen, each with its semitones as written.",
+   "file": "melody.png"
+  },
+  {
+   "name": "melody-slide",
+   "page": "melody",
+   "section": "Slide and Ratchet",
+   "caption": "The Slide view, with step 3 sliding 60% of its length and step 7 30%.",
+   "file": "melody-slide.png"
+  },
+  {
+   "name": "melody-ratchet",
+   "page": "melody",
+   "section": "Slide and Ratchet",
+   "caption": "The Ratchet view, with step 4 played three times and step 8 twice.",
+   "file": "melody-ratchet.png"
+  },
+  {
+   "name": "melody-interval",
+   "page": "melody",
+   "section": "Interval",
+   "caption": "Interval, seven steps of a phrase and the shift on slider 8.",
+   "file": "melody-interval.png"
+  },
+  {
+   "name": "melody-mode-held",
+   "page": "melody",
+   "section": "Interval",
+   "caption": "CODER held on Interval, its three modes round the ring.",
+   "file": "melody-mode-held.png"
+  },
+  {
+   "name": "melody-ch2",
+   "page": "melody",
+   "section": "Harmony",
+   "caption": "Harmony's Lines view, its sliders grouped as LINE, PITCH and CHANCE.",
+   "file": "melody-ch2.png"
+  },
+  {
+   "name": "melody-ch2-view",
+   "page": "melody",
+   "section": "Harmony",
+   "caption": "Harmony's Keys view, the notes it plays on a keyboard.",
+   "file": "melody-ch2-view.png"
+  },
+  {
+   "name": "melody-ch2-jack",
+   "page": "melody",
+   "section": "V/Oct In",
+   "caption": "V/Oct In, the note on the jack and the note it plays.",
+   "file": "melody-ch2-jack.png"
+  },
+  {
+   "name": "quant",
+   "page": "quant",
+   "section": "Quantizer",
+   "caption": "The Quantizer view, channel I on Off and channel II on Chord tones, each with its keyboard of the notes let through.",
+   "file": "quant.png"
+  },
+  {
+   "name": "quant-2",
+   "page": "quant",
+   "section": "Scale",
+   "caption": "The Scale view, the scale on its keyboard and its preset, slot and save.",
+   "file": "quant-2.png"
+  },
+  {
+   "name": "rhythm",
+   "page": "rhythm",
+   "section": "Picus I and Picus II",
+   "caption": "Picus I, its four stages each reading 1 in 1, with stage B playing.",
+   "file": "rhythm.png"
+  },
+  {
+   "name": "feel-late",
+   "page": "rhythm",
+   "section": "Feel",
+   "caption": "Feel's Late view, with three steps landing late and step 6 muted.",
+   "file": "feel-late.png"
+  },
+  {
+   "name": "feel-vel",
+   "page": "rhythm",
+   "section": "Feel",
+   "caption": "Feel's velocity view, a different velocity on each step.",
+   "file": "feel-vel.png"
+  },
+  {
+   "name": "rhythm-pulse-2",
+   "page": "rhythm",
+   "section": "Pulse",
+   "caption": "Pulse at rest, the two lanes' steps on the grid and channel I's first eight on the columns.",
+   "file": "rhythm-pulse-2.png"
+  },
+  {
+   "name": "rhythm-pulse",
+   "page": "rhythm",
+   "section": "Pulse",
+   "caption": "Pulse with a step touched, the grid filling the screen and channel I's steps 9 to 16 outlined.",
+   "file": "rhythm-pulse.png"
+  },
+  {
+   "name": "clock",
+   "page": "clock",
+   "section": "RUN and CLOCK",
+   "caption": "CLOCK at 120 BPM, its beat lit on the bar under the tempo.",
+   "file": "clock.png"
+  },
+  {
+   "name": "chord",
+   "page": "chord",
+   "section": "Generate",
+   "caption": "Generate on Manual, where the family writes nothing and the chords are set by hand.",
+   "file": "chord.png"
+  },
+  {
+   "name": "chord-states",
+   "page": "chord",
+   "section": "Progression",
+   "caption": "The Progression view, the second chord skipped and the third long.",
+   "file": "chord-states.png"
+  },
+  {
+   "name": "chord-progression-pages",
+   "page": "chord",
+   "section": "Progression",
+   "caption": "Page I, the start of a Lydian progression, named with its numerals and its feel.",
+   "file": "chord-progression-pages.png"
+  },
+  {
+   "name": "chord-generate-pages",
+   "page": "generate",
+   "section": "Generate",
+   "caption": "Generate on Jazz, pages A to G written, page B in hand.",
+   "file": "chord-generate-pages.png"
+  },
+  {
+   "name": "chord-generate-var6",
+   "page": "generate",
+   "section": "Variation",
+   "caption": "Lydian Glow on page I with Tritone turnaround: its last chord a half step above the first.",
+   "file": "chord-generate-var6.png"
+  },
+  {
+   "name": "chord-generate-var7",
+   "page": "generate",
+   "section": "Variation",
+   "caption": "The same with Approach the end: the next to last chord leading into the last.",
+   "file": "chord-generate-var7.png"
+  },
+  {
+   "name": "chord-generate-var9",
+   "page": "generate",
+   "section": "Variation",
+   "caption": "The same with Borrow bVII / V: the chord borrowed from the parallel minor.",
+   "file": "chord-generate-var9.png"
+  },
+  {
+   "name": "chord-generate-loop",
+   "page": "generate",
+   "section": "Hearing a progression",
+   "caption": "A loop on the block E to G, the message saying a second press plays it in double time.",
+   "file": "chord-generate-loop.png"
+  },
+  {
+   "name": "chord-generate-loop-double",
+   "page": "generate",
+   "section": "Hearing a progression",
+   "caption": "The same loop in double time, its button white.",
+   "file": "chord-generate-loop-double.png"
+  },
+  {
+   "name": "chord-generate-clip",
+   "page": "generate",
+   "section": "Moving pages",
+   "caption": "A cut page held, the band showing it faded where PASTE will put it.",
+   "file": "chord-generate-clip.png"
+  },
+  {
+   "name": "chord-generate-delete",
+   "page": "generate",
+   "section": "Moving pages",
+   "caption": "Delete on CUT's slider, page A marked red and asking for a second press.",
+   "file": "chord-generate-delete.png"
+  },
+  {
+   "name": "song",
+   "page": "song",
+   "section": "The Song",
+   "caption": "The Song view, slots 1 to 8 with each slot's rows, Section in hand.",
+   "file": "song.png"
+  },
+  {
+   "name": "song-3",
+   "page": "song",
+   "section": "The Notes, Picus and Pulse orders",
+   "caption": "The Notes order, its eight slots each playing a page.",
+   "file": "song-3.png"
+  },
+  {
+   "name": "memory",
+   "page": "memory",
+   "section": "MEMORY",
+   "caption": "MEMORY on Load, bank A, with A1 loaded and A4 saved, and the loaded slot's summary under the cards.",
+   "file": "memory.png"
+  },
+  {
+   "name": "memory-sheet",
+   "page": "memory",
+   "section": "Load and save",
+   "caption": "The sheet for slot A1, opened by moving slider 1, with its instruments, chords, melody, rhythm and effects.",
+   "file": "memory-sheet.png"
+  },
+  {
+   "name": "memory-copy",
+   "page": "memory",
+   "section": "Copy, Move and Delete",
+   "caption": "MEMORY on Copy, ready to pick up a saved slot.",
+   "file": "memory-copy.png"
+  },
+  {
+   "name": "memory-default",
+   "page": "memory",
+   "section": "Default",
+   "caption": "MEMORY on Default, every slot's button loading Codon's fresh start.",
+   "file": "memory-default.png"
+  },
+  {
+   "name": "slim-start",
+   "page": "slim",
+   "section": "The panel",
+   "caption": "The Slim at its start on VOICES: channel I's Ouros plays V/OCT I, and channel II's Vega plays a harmony of channel I.",
+   "file": "slim-start.png"
+  },
+  {
+   "name": "slim-voices-none-patched",
+   "page": "slim",
+   "section": "Playing it from the jacks",
+   "caption": "No V/OCT patched: each channel plays a harmony of the other, as the chips over the pictures say.",
+   "file": "slim-voices-none-patched.png"
+  },
+  {
+   "name": "slim-harmony-both-patched",
+   "page": "slim",
+   "section": "Playing it from the jacks",
+   "caption": "Both V/OCT jacks patched: Harmony has nothing to play, and its page says so until one is unpatched.",
+   "file": "slim-harmony-both-patched.png"
+  },
+  {
+   "name": "slim-voices-browsing",
+   "page": "slim-playing",
+   "section": "Rows and CODER",
+   "caption": "VOICES with CODER on the page's own setting, the instrument of the channel in focus, its row outlined.",
+   "file": "slim-voices-browsing.png"
+  },
+  {
+   "name": "slim-model-level-turned",
+   "page": "slim-playing",
+   "section": "Rows and CODER",
+   "caption": "MODEL with CODER on the page's own setting, the channel's level, shown in a tab at the picture's top.",
+   "file": "slim-model-level-turned.png"
+  },
+  {
+   "name": "slim-env-mode-by-coder",
+   "page": "slim-playing",
+   "section": "Rows and CODER",
+   "caption": "ENV with CODER on its mode, Sustain named in the bubble at the top left.",
+   "file": "slim-env-mode-by-coder.png"
+  },
+  {
+   "name": "slim-voices",
+   "page": "slim-pages",
+   "section": "VOICES",
+   "caption": "VOICES on Voices: each channel's instrument, mode, transpose and glide, and what plays each over the pictures.",
+   "file": "slim-voices.png"
+  },
+  {
+   "name": "slim-voices-tuning",
+   "page": "slim-pages",
+   "section": "VOICES",
+   "caption": "VOICES on Tuning: each channel's octave, semitone, fine tune and glide.",
+   "file": "slim-voices-tuning.png"
+  },
+  {
+   "name": "slim-model-with-card",
+   "page": "slim-pages",
+   "section": "MODEL",
+   "caption": "MODEL with Ouros on Pluck, the instrument's eight sliders on the rows, each with its modulator.",
+   "file": "slim-model-with-card.png"
+  },
+  {
+   "name": "slim-env-shape",
+   "page": "slim-pages",
+   "section": "ENV and LFO",
+   "caption": "ENV's Shape view, envelope 1 on the first four rows and envelope 2 on the last four.",
+   "file": "slim-env-shape.png"
+  },
+  {
+   "name": "slim-env-route",
+   "page": "slim-pages",
+   "section": "ENV and LFO",
+   "caption": "ENV's Route view, the instrument's sliders each with its envelope and how far it moves them.",
+   "file": "slim-env-route.png"
+  },
+  {
+   "name": "slim-lfo",
+   "page": "slim-pages",
+   "section": "ENV and LFO",
+   "caption": "LFO: its depth, rate, five harmonics and drift rate, the harmonics' toggles letting them drift.",
+   "file": "slim-lfo.png"
+  },
+  {
+   "name": "slim-lfo-route",
+   "page": "slim-pages",
+   "section": "ENV and LFO",
+   "caption": "LFO's Route view, each of the instrument's sliders with its modulator.",
+   "file": "slim-lfo-route.png"
+  },
+  {
+   "name": "slim-harmony",
+   "page": "slim-pages",
+   "section": "HARMONY",
+   "caption": "HARMONY's Lines view, channel II harmonizing channel I.",
+   "file": "slim-harmony.png"
+  },
+  {
+   "name": "slim-harmony-lines",
+   "page": "slim-pages",
+   "section": "HARMONY",
+   "caption": "HARMONY's Keys view, the notes on a keyboard.",
+   "file": "slim-harmony-lines.png"
+  },
+  {
+   "name": "slim-quantizer",
+   "page": "slim-pages",
+   "section": "QUANT",
+   "caption": "QUANT: the channel's Notes, Octaves and Hold, and the chord's root and form.",
+   "file": "slim-quantizer.png"
+  },
+  {
+   "name": "slim-quantizer-scale-preset",
+   "page": "slim-pages",
+   "section": "QUANT",
+   "caption": "QUANT with Notes on the Minor scale, its keyboard showing the notes let through.",
+   "file": "slim-quantizer-scale-preset.png"
+  },
+  {
+   "name": "slim-fx-chain-with-effects",
+   "page": "slim-pages",
+   "section": "FX",
+   "caption": "FX's Chain, channel I through Fuzzy and then HotPot, the load at the top right.",
+   "file": "slim-fx-chain-with-effects.png"
+  },
+  {
+   "name": "slim-fx-effect",
+   "page": "slim-pages",
+   "section": "FX",
+   "caption": "Fuzzy's page, its settings on the rows, its circuit on the last, and its sends to I, II and EXT, channel I's on.",
+   "file": "slim-fx-effect.png"
+  },
+  {
+   "name": "slim-mixer-mix",
+   "page": "slim-pages",
+   "section": "MIXER",
+   "caption": "MIXER's Mix view, each channel's level, pan, wet and filter, with their toggles.",
+   "file": "slim-mixer-mix.png"
+  },
+  {
+   "name": "slim-mixer-ext",
+   "page": "slim-pages",
+   "section": "MIXER",
+   "caption": "MIXER's EXT view: where EXT and FM go, and how much.",
+   "file": "slim-mixer-ext.png"
+  },
+  {
+   "name": "slim-view-ripple-rows",
+   "page": "slim-pages",
+   "section": "MIXER",
+   "caption": "MIXER's View view on Ripple, its settings on the rows.",
+   "file": "slim-view-ripple-rows.png"
+  },
+  {
+   "name": "slim-memory",
+   "page": "slim-pages",
+   "section": "MEMORY",
+   "caption": "MEMORY, bank A, its slots on the rows.",
+   "file": "slim-memory.png"
+  },
+  {
+   "name": "slim-memory-preview",
+   "page": "slim-pages",
+   "section": "MEMORY",
+   "caption": "CODER pushed once: slot A1's sheet over the rows, with its instrument, what plays it, its effects and its key.",
+   "file": "slim-memory-preview.png"
+  }
+ ]
+}

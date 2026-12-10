@@ -1,0 +1,269 @@
+---
+title: Generate
+group: Sequence
+order: 555
+summary: "CHORD's generator: families of progressions written from music theory, their colors and variations, the song's key, loops to hear them, and moving pages around."
+hue: chord
+figures:
+  - name: chord-generate-pages
+    caption: Generate on Jazz, pages A to G written, page B in hand.
+  - name: chord-generate-var6
+    caption: "Lydian Glow on page I with Tritone turnaround: its last chord a half step above the first."
+  - name: chord-generate-var7
+    caption: "The same with Approach the end: the next to last chord leading into the last."
+  - name: chord-generate-var9
+    caption: "The same with Borrow bVII / V: the chord borrowed from the parallel minor."
+  - name: chord-generate-loop
+    caption: A loop on the block E to G, the message saying a second press plays it in double time.
+  - name: chord-generate-loop-double
+    caption: The same loop in double time, its button white.
+  - name: chord-generate-clip
+    caption: A cut page held, the band showing it faded where PASTE will put it.
+  - name: chord-generate-delete
+    caption: Delete on CUT's slider, page A marked red and asking for a second press.
+---
+
+**Generate** is CHORD's first view, where chords go in: a family writes a whole progression from music theory onto the pages, and you choose among its progressions, colors and variations by ear.
+Pressing **CHORD** again goes to the Progression view, where each chord can be set by hand, as [CHORD](../chord/) describes.
+
+<Figure name="chord-generate-pages" />
+
+## How a progression is written
+
+A progression is a whole form, from 4 to 16 chords, written four chords a page from the page CODER is on, over as many pages as it needs, so a 12-bar blues fills three pages.
+The pages a progression fills form a block, marked by a line over their cards, and a block moves as one when you cut or paste it.
+The pages are written only when **Family**, **Prog**, **Color** or **Var** turns, never otherwise, so chords you change by hand afterward stay as you set them.
+
+Every chord comes from the scale it lives in, so a family never writes a wrong interval.
+A chord's color, such as a seventh or a ninth, is used only when all its notes are in that chord's scale, and the next plainer form is taken when they are not.
+A chord in the key has the key's scale, a chord borrowed from the parallel key has that key's scale, and a secondary dominant has the dominant scale of the chord it leads to.
+
+## The page band
+
+The band across the top shows eight of the sixteen pages around the one CODER is on, each card listing its four chords, and a skipped chord is drawn dim.
+The page or block CODER is on is outlined, the orange line under a page's letter marks the page playing now, and a line along the top of the cards joins the pages of one block.
+While a loop plays, an orange bar runs along the foot of its pages, filling as each page plays.
+The message line above the band says what the buttons do now, such as "CODER: the page. 1-4: loop it", and what the last press did.
+
+## The columns
+
+| Column | Sets |
+|---|---|
+| **Family** | Manual, or one of the seven families of progressions |
+| **Prog** | the family's progression |
+| **Color** | the chords' color: Triads, Sevenths, Ninths, Sixths, Sus or Power |
+| **Var** | a variation on the progression |
+| **Key** | the song's key: Auto, or C to B |
+| **Steps** | how many steps each chord of the page CODER is on lasts, from 1 to 16 |
+| **CUT** and **PASTE** | moving pages, on columns 7 and 8 |
+
+On **Manual**, Generate writes nothing and its **Prog**, **Color** and **Var** columns are empty, so the chords are yours to set on the Progression view.
+
+## The families
+
+Each family's progressions are named by their numerals, with a short name for lists and a line on their feel.
+A numeral in lowercase is a minor chord: most minor progressions sit in the key's relative minor, keeping its key signature, while Modal's and Cinematic's are on the key's tonic itself.
+A family writes each chord for 4 steps, except Rhythm changes, which moves twice as fast at 2.
+
+### Diatonic
+
+Diatonic writes the everyday loops of pop, rock and folk from the key's own chords, in major and in minor.
+
+| Progression | Name | Its feel | Chords |
+|---|---|---|---|
+| I V vi IV | Pop Anthem | Bright and familiar, with a minor turn | 4 |
+| I vi IV V | Doo-Wop | Sweet fifties ballad loop | 4 |
+| vi IV I V | Minor Opening | Opens minor, turns reflective and hopeful | 4 |
+| I IV V IV | Rock Riff | Repeating rock loop with strong forward motion | 4 |
+| I IV vi V | Hopeful Rise | Dips to the minor, then reaches up | 4 |
+| ii V I vi | Smooth Turn | Smooth harmonic return to the tonic | 4 |
+| I iii IV V | Gentle Climb | Steps up the scale chord by chord | 4 |
+| IV V iii vi | Royal Road | J-pop's yearning climb to the minor | 4 |
+| I IV I V | Folk Home | Plain folk loop, always back home | 4 |
+| i VI III VII | Epic Minor | Soaring minor loop, wide and dramatic | 4 |
+| i iv VII III | Minor Lift | Brooding minor that turns hopeful | 4 |
+| i VII VI VII | Dark Drive | Driving minor rock rocking on VII | 4 |
+| i iv v i | Folk Minor | Natural-minor folk, no leading tone | 4 |
+| i iv V i | Minor Close | Dramatic minor with a firm leading-tone close | 4 |
+| i VI iv V | Pull Home | Tense minor loop pulling to the tonic | 4 |
+
+### Modal
+
+Modal writes vamps and walks in the church modes, each on the key's tonic, so the mode's own color sets the mood.
+
+| Progression | Name | Its feel | Chords |
+|---|---|---|---|
+| Dorian i IV | Dorian Vamp | Funky, cool minor vamp with a bright IV | 4 |
+| Dorian i ii bIII IV | Dorian Climb | Jazzy minor climb up the mode | 4 |
+| Phrygian i bII | Phrygian Vamp | Dark Spanish menace on the flat second | 4 |
+| Phrygian i bII bIII bII | Phrygian Walk | Metal and flamenco edge | 4 |
+| Lydian I II | Lydian Float | Dreamy and floating on the raised fourth | 4 |
+| Lydian I II iii II | Lydian Glow | Wonder and sci-fi glow | 4 |
+| Mixolydian I bVII IV I | Mixo Rock | Classic rock swagger on the flat seventh | 4 |
+| Mixolydian I v bVII IV | Mixo Jam | Laid-back jam-band groove | 4 |
+| Aeolian i bVI bVII i | Heroic Minor | Minor rock rising back to the tonic | 4 |
+| Aeolian i bVII bVI bVII | Minor Sway | Dark rocking sway | 4 |
+
+### Blues
+
+Blues writes the classic forms in dominant sevenths, from the 8-bar to the 16-bar, so a progression fills two to four pages.
+
+| Progression | Name | Its feel | Chords |
+|---|---|---|---|
+| 12-bar | Classic Blues | The classic twelve bars in dominant sevenths | 12 |
+| 12-bar quick change | Quick Change | IV in bar two for an early lift | 12 |
+| 12-bar ending | Blues Ending | Lands on the tonic instead of turning around | 12 |
+| 8-bar | Gospel Blues | Short blues with a gospel feel | 8 |
+| 16-bar | Slow Build | Long blues, eight bars of tonic first | 16 |
+| Minor 12-bar | Minor Blues | Moody minor blues turning on bVI7 to V7 | 12 |
+
+### Jazz
+
+Jazz writes cadences, turnarounds and longer standards, with secondary dominants and substitutes where the style uses them.
+
+| Progression | Name | Its feel | Chords |
+|---|---|---|---|
+| ii V I | Jazz Cadence | The essential major cadence | 4 |
+| ii° V i | Dark Cadence | Half-diminished minor cadence, dark then settled | 4 |
+| I vi ii V | Turnaround | The standard loop back to the top | 4 |
+| I VI7 ii V | Swing Turn | A secondary dominant swings into ii | 4 |
+| iii VI7 ii V | Lush Turn | Starts on iii for a richer turnaround | 4 |
+| iv7 bVII7 I | Backdoor | Soft side-door cadence from the minor iv | 4 |
+| ii bII7 I | Tritone Sub | Chromatic slide home on the tritone substitute | 4 |
+| I II7 ii V | Bossa Nova | Breezy lift on the II7 | 4 |
+| i VI ii° V | Minor Loop | Minor jazz loop with a strong V | 4 |
+| ii V I IV vii° III7 vi | Leaves Cycle | Long fall by fifths, ending minor | 8 |
+| Rhythm changes | Bebop Swing | Bebop's staple: fast I VI7 ii V with a bridge | 16 |
+| Jazz blues | Bebop Blues | Blues with ii V turns and a passing #iv°7 | 12 |
+
+### Circle
+
+Circle writes progressions that fall by fifths, from short turns to the whole diatonic circle and chains of dominants.
+
+| Progression | Name | Its feel | Chords |
+|---|---|---|---|
+| vi ii V I | Fifths Home | Falls by fifths straight to the tonic | 4 |
+| iii vi ii V | Long Turn | Four falling fifths, poised to resolve | 4 |
+| I IV vii° iii | Baroque Fall | Baroque sequence across the diatonic tritone | 4 |
+| IV vii° iii vi | Melancholy | Falls through vii° to the minor | 4 |
+| ii V I IV | Flowing | Keeps falling by fifths, never settling | 4 |
+| I IV vii° iii vi ii V I | Whole Circle | All seven degrees round the diatonic circle | 8 |
+| III7 VI7 II7 V7 | Ragtime | A chain of secondary dominants | 4 |
+| VI7 II7 V7 I | Vaudeville | Dominant chain strutting home | 4 |
+| iv VII III VI | Minor Circle | Minor falling fifths, longing | 4 |
+| i iv VII III VI ii° V i | Minor Round | The whole minor circle, home on a major V | 8 |
+
+### Classical
+
+Classical writes the cadences and grounds of older music, from the canon to the Andalusian descent.
+
+| Progression | Name | Its feel | Chords |
+|---|---|---|---|
+| I V vi iii IV I IV V | Canon | Stately canon over a stepping-down bass | 8 |
+| i bVII bVI V | Andalusian | Flamenco descent to the major V | 4 |
+| III VII i V | Noble | Old-world progression with a noble air | 4 |
+| i v iv V | Lament | Sorrowful minor, ending on the bright V | 4 |
+| I ii V I | Full Cadence | Clean close: predominant, dominant, tonic | 4 |
+| I vi IV I | Amen Close | Gentle close through the plagal IV | 4 |
+| I IV V vi | Deceptive | Sets up home, then lands on the minor | 4 |
+| i iv V I | Picardy | Minor that ends on a bright major tonic | 4 |
+
+### Cinematic
+
+Cinematic writes the moves of film music, many of them chromatic mediants that jump to a chord a third away.
+
+| Progression | Name | Its feel | Chords |
+|---|---|---|---|
+| i bVI bIII bVII | Hero | Broad, cinematic harmonic movement | 4 |
+| I bVI | Awe | Chromatic mediant: a sudden drop to the flat sixth | 4 |
+| I III | Magic | Chromatic mediant: a shimmering third up | 4 |
+| I bVI bVII I | Rise | Building progression with increasing harmonic lift | 4 |
+| I iv | Nostalgia | Borrowed minor iv, bittersweet | 4 |
+| bVI bVII i | Lift | Two major chords lifting into the minor tonic | 4 |
+| i iv bVI V | Tension | Suspense building to the dominant | 4 |
+| I bVII bVI V | Descent | Sinking, ominous step-down to V | 4 |
+| I bIII | Bold Turn | Chromatic mediant: a bold minor third up | 4 |
+| I VI | Radiant | Chromatic mediant: a radiant major sixth | 4 |
+| I III bVI I | Third Cycle | Major thirds round the octave, key to key | 4 |
+| i bvi | Shadow | Minor a major third down: dark, otherworldly | 4 |
+| i III | Uncanny | Hexatonic pole: minor to the major third above | 4 |
+
+## Color
+
+The color is laid on every chord the family writes, taking the richest form of that color whose notes all fit the chord's scale.
+
+| Color | Each chord |
+|---|---|
+| **Triads** | its root, third and fifth |
+| **Sevenths** | a seventh added where it fits |
+| **Ninths** | a ninth added over the seventh where it fits |
+| **Sixths** | a sixth added where it fits |
+| **Sus** | a suspended chord, the second or fourth in place of the third |
+| **Power** | the root and fifth alone, whatever the chord's quality |
+
+## Variation
+
+A variation changes the written progression in one place, so you can try a twist without leaving the progression.
+The first four act on each page's four chords, the turnarounds and the approach on the progression's end, and the borrowed chords where they fall.
+
+| Var | What it changes |
+|---|---|
+| **As written** | nothing |
+| **Relative 2nds** | each page's second chord swapped for its relative, a major chord for the minor a third below and a minor chord for the major a third above |
+| **Relative 4ths** | each page's fourth chord swapped for its relative |
+| **Rotate** | each page's chords moved one place earlier, the first moving to the end |
+| **Reverse** | each page's chords played in reverse order |
+| **Turnaround V7** | the last chord turned into a dominant seventh that leads back to the first |
+| **Tritone turnaround** | the last chord turned into a dominant a half step above the first |
+| **Approach the end** | the next to last chord turned into a dominant that leads into the last |
+| **Borrow iv / IV** | the chord on the fourth swapped with the parallel mode's, a major IV becoming minor and a minor iv major |
+| **Borrow bVII / V** | a major key borrowing the parallel minor's flat seventh, and a minor key the harmonic minor's major V |
+
+<Figure name="chord-generate-var6" />
+
+<Figure name="chord-generate-var7" />
+
+<Figure name="chord-generate-var9" />
+
+## Key
+
+**Key** is the song's key, and every family writes from its tonic.
+On **Auto**, Codon reads the key from the chords already written, so the column shows the key it found, such as "Auto D# / Cm", with the progression's name when it knows it.
+Set to a key from C to B, every chord moves into that key, so a whole song can be transposed from one column.
+
+## Hearing a progression
+
+So that you can hear a progression while choosing it, buttons 1 to 4 loop the block CODER is on, each in a style, and the loop follows CODER as it moves.
+
+| Button | The loop plays |
+|---|---|
+| **play** | the patch's own parts |
+| **pad** | both channels holding the chord, channel I its root low and channel II its third |
+| **arp** | channel I the root, and channel II up the chord's notes, a step each |
+| **bass** | channel I the root and fifth, with channel II quiet |
+
+A second press plays pad, arp or bass in double time, with its button white, and a third press stops the loop, as a second press does for play.
+From stopped, a loop starts the sequencer, and stopping the loop stops it again.
+A page with no chords on it has nothing to loop, so its button says the page is empty.
+
+<Figure name="chord-generate-loop" />
+
+<Figure name="chord-generate-loop-double" />
+
+## Moving pages
+
+Columns 7 and 8, which the generator leaves free, move whole pages, and a page in a block always moves with the rest of its block.
+Slider 7 chooses what **CUT**'s button does, and **PASTE** on column 8 is always paste.
+
+| Slider 7 | Button 7 |
+|---|---|
+| **Cut** | takes the page out at once, and the pages after it close up |
+| **Copy** | takes a copy of the page and leaves it where it is |
+| **Delete** | asks first, marking the page red, and a second press takes it out for good |
+
+**PASTE** puts the page you cut or copied back in, before the page CODER is on, and the band shows it there, faded, until you press it.
+A delete lets go of its question when CODER moves or after 3 seconds, so a stray press never removes a page.
+
+<Figure name="chord-generate-clip" />
+
+<Figure name="chord-generate-delete" />

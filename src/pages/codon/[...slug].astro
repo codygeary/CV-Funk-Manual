@@ -1,0 +1,36 @@
+---
+// One page of the Codon manual per entry of src/content/codon, at /codon/<slug>/ (after the RNAtwine manual's).
+import { getCollection, type CollectionEntry } from 'astro:content';
+import CodonDoc from '../../layouts/CodonDoc.astro';
+import Figure from '../../components/codon/Figure.astro';
+import Todo from '../../components/codon/Todo.astro';
+import Note from '../../components/codon/Note.astro';
+import SliderTable from '../../components/codon/SliderTable.astro';
+import PanelMap from '../../components/codon/PanelMap.astro';
+import MenuMap from '../../components/codon/MenuMap.astro';
+
+export async function getStaticPaths() {
+  const pages = (await getCollection('codon')).sort((a, b) => a.data.order - b.data.order);
+  return pages.map((entry, i) => ({ params: { slug: entry.slug }, props: { entry, prev: pages[i - 1], next: pages[i + 1] } }));
+}
+
+interface Props { entry: CollectionEntry<'codon'>; prev?: CollectionEntry<'codon'>; next?: CollectionEntry<'codon'> }
+const { entry, prev, next } = Astro.props;
+const { Content, headings } = await entry.render();
+
+let base = import.meta.env.BASE_URL;
+if (!base.endsWith('/')) base += '/';
+---
+<CodonDoc title={entry.data.title} description={entry.data.summary} current={entry.slug} headings={headings} hue={entry.data.hue}>
+  <article class="cx-prose">
+    <p class="cx-eyebrow">{entry.data.group}{entry.data.module === 'slim' && entry.data.group !== 'Codon Slim' ? ' · Codon Slim' : ''}</p>
+    <h1>{entry.data.title}</h1>
+    <p class="cx-lede">{entry.data.summary}</p>
+    <Content components={{ Figure, Todo, Note, SliderTable, PanelMap, MenuMap }} />
+
+  </article>
+  <nav class="cx-pager" aria-label="Previous and next page">
+    {prev ? <a class="prev" href={`${base}codon/${prev.slug}/`}><small>Previous</small><span>{prev.data.title}</span></a> : <span />}
+    {next ? <a class="next" href={`${base}codon/${next.slug}/`}><small>Next</small><span>{next.data.title}</span></a> : <span />}
+  </nav>
+</CodonDoc>

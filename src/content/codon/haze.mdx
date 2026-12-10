@@ -1,0 +1,37 @@
+---
+title: Haze
+group: Effects
+order: 430
+summary: A three-voice stereo chorus that turns into a diffuse, resonant haze as you push it.
+hue: haze
+figures:
+  - name: fx-haze
+    caption: Haze's page, its three voices swaying in their haze.
+---
+
+Haze is a chorus of three voices 120 degrees apart on one LFO, left and right mirrored, each a modulated delay through a tone filter, a diffusing allpass chain and a loop limiter.
+With **Haze** at the bottom it is a clean chorus, and raising **Haze** lets the voices' tails sustain into a haze.
+
+<Figure name="fx-haze" />
+
+## The picture
+
+The picture shows the three voices circling at **Rate** on an orbit as wide as **Depth**, gold for a diffusing voice and copper for a chorus voice.
+Each voice trails a comet as long as **Haze** sets, and the sky's color follows **Tone**.
+
+## Modes
+
+The mode sets what kind of node each of the three voices is:
+
+| Mode | The voices |
+|---|---|
+| **Chorus** | chorus voices |
+| **Diffusion** (the default) | diffusing nodes |
+| **Hybrid** | between the two |
+
+## Sliders
+
+<SliderTable effect="haze" />
+
+- **Rate** and **Depth** are the chorus's LFO, and **Density** runs from airy at the bottom to thick at the top.
+- **Tone** has its own slider here, where the module ties it to **Haze**.

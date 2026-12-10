@@ -1,0 +1,6 @@
+---
+// A question for the author, left in the draft where it applies: shown in `npm run dev` only, never in a build;
+// `npm run codon:slots` lists every one. Remove it once answered.
+const show = import.meta.env.DEV;
+---
+{show && <aside class="cx-todo" data-todo><span class="cx-todo-tag">TODO</span><slot /></aside>}

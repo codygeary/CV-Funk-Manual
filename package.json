@@ -6,9 +6,15 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "codon:slots": "node scripts/codon-slots.mjs",
+    "codon:images": "python3 scripts/codon-images.py"
   },
   "dependencies": {
+    "@astrojs/mdx": "^3.1.9",
     "astro": "^4.16.0"
+  },
+  "devDependencies": {
+    "js-yaml": "^4.3.3"
   }
 }

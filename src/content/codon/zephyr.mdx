@@ -1,0 +1,38 @@
+---
+title: Zephyr
+group: Instruments
+order: 330
+summary: Three families of waveforms that morph into each other, into a six-pole Butterworth filter with its own contour.
+hue: zephyr
+figures:
+  - name: inst-zephyr
+    caption: Zephyr on MODEL, its drawn cycle.
+---
+
+Zephyr is an oscillator with three families of waveforms: **Wave set** picks the family and **Shape** the wave within it, and both morph smoothly.
+Its four voices share one six-pole Butterworth filter, swept by its own contour.
+With the LFO routed, the left and right sides are read and filtered apart, in antiphase, which turns the mono oscillator into a stereo sound.
+
+<Figure name="inst-zephyr" />
+
+## The picture
+
+The picture is one cycle of the wave after the filter, so it rounds off as the filter closes and brightens as a note's sweep opens it.
+
+## Modes
+
+The mode changes the shape of the wave itself, before it reaches the filter:
+
+| Mode | What the wave does |
+|---|---|
+| **Flip half** | half of each cycle flipped |
+| **Normal** (the default) | as the wave set and shape draw it |
+| **Mirror** | each cycle mirrored |
+
+## Sliders
+
+<SliderTable instrument="zephyr" />
+
+- **Sync** hard-syncs the wave, from off at the bottom up to four times the note.
+- **Filter sweep** sets how far the contour opens the filter from **Cutoff**, over the **Attack** and **Release** times.
+- **Sub** mixes a sub-oscillator in under the wave, from none at the bottom to its full level at the top.

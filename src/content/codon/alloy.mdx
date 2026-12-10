@@ -1,0 +1,36 @@
+---
+title: Alloy
+group: Instruments
+order: 380
+summary: A ring of tuned delay lines, struck for bells, cymbals and metal.
+hue: alloy
+figures:
+  - name: inst-alloy
+    caption: Alloy on MODEL, its ring of eight delay nodes.
+---
+
+Alloy is a struck metal built by Karplus-Strong synthesis: each voice is a ring of eight coupled delay nodes, and a strike sets it ringing.
+A damping lowpass in each node's loop darkens the ring without moving its pitch, and **Shimmer** gives each node its own slow wobble and spreads the nodes across the stereo field.
+A voice sleeps once its whole ring has rung out, and a strike or audio on **EXT** wakes it at once.
+
+<Figure name="inst-alloy" />
+
+## The picture
+
+The picture is the newest voice's ring, its sound in bold over its eight nodes drawn faint, which **Shimmer** and **Shape** pull apart.
+
+## Modes
+
+The mode is the shape of the strike that sets the ring going.
+
+| Mode | The strike |
+|---|---|
+| **Falling strike** | a burst that falls away |
+| **Rising strike** (the default) | a burst that rises into the ring |
+| **Triangle strike** | a burst that rises and falls |
+
+## Sliders
+
+<SliderTable instrument="alloy" />
+
+- **Shape** moves between cymbal-like chaos and clear metal, **Resonance** sets the ring time, and **Temper** gives a richer, more blended tone.

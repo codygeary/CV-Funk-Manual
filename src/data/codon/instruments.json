@@ -1,0 +1,114 @@
+{
+  "ouros": {
+    "name": "OUROS", "defaultMode": 0, "readMode": 0,
+    "modes": ["Hold", "Pluck", "Loop"],
+    "sliders": [
+      {"name": "Feedback", "bottom": "-100%", "default": "+0%", "top": "+100%"},
+      {"name": "Multiply", "bottom": "x1.00", "default": "x1.00", "top": "x10.00"},
+      {"name": "Node dist.", "bottom": "0.00 Hex", "default": "0.00 Hex", "top": "5.00 Hex"},
+      {"name": "Fb position", "bottom": "-360 deg", "default": "+0 deg", "top": "+360 deg"},
+      {"name": "Rotate", "bottom": "-360 deg", "default": "+0 deg", "top": "+360 deg"},
+      {"name": "Spread", "bottom": "-360 deg", "default": "+0 deg", "top": "+360 deg"},
+      {"name": "Release", "bottom": "20 ms", "default": "485 ms", "top": "10.2 s"},
+      {"name": "Attack", "bottom": "1 ms", "default": "3 ms", "top": "2.0 s"}
+    ]
+  },
+  "vega": {
+    "name": "VEGA", "defaultMode": 1, "readMode": 0,
+    "modes": ["Panel", "Vega", "Tuba", "Bass"],
+    "sliders": [
+      {"name": "B-A mix", "bottom": "0% A", "default": "52% A", "top": "100% A"},
+      {"name": "Beat", "bottom": "-34.3 cents", "default": "+0.0 cents", "top": "+34.3 cents"},
+      {"name": "Grit", "bottom": "x0.25", "default": "x1.00", "top": "x4.00"},
+      {"name": "Filter", "bottom": "43 Hz", "default": "235 Hz", "top": "3.0 kHz"},
+      {"name": "Emphasis", "bottom": "0.0", "default": "0.9", "top": "10.0"},
+      {"name": "Filter contour", "bottom": "0%", "default": "93%", "top": "100%"},
+      {"name": "Decay", "bottom": "7 ms", "default": "1.7 s", "top": "2.8 s"},
+      {"name": "Snarl", "bottom": "0%", "default": "0%", "top": "100%"}
+    ]
+  },
+  "zephyr": {
+    "name": "ZEPHYR", "defaultMode": 1, "readMode": 1,
+    "modes": ["Flip half", "Normal", "Mirror"],
+    "sliders": [
+      {"name": "Wave set", "bottom": "Set A", "default": "Set A", "top": "Set A"},
+      {"name": "Shape", "bottom": "1.0 of 16", "default": "8.0 of 16", "top": "16.0 of 16"},
+      {"name": "Sync", "bottom": "Off", "default": "Off", "top": "x4.00"},
+      {"name": "Filter sweep", "bottom": "+0.0 oct", "default": "+2.0 oct", "top": "+6.0 oct"},
+      {"name": "Cutoff", "bottom": "480 Hz", "default": "905 Hz", "top": "23.5 kHz"},
+      {"name": "Attack", "bottom": "2 ms", "default": "4 ms", "top": "1.0 s"},
+      {"name": "Release", "bottom": "20 ms", "default": "453 ms", "top": "10.2 s"},
+      {"name": "Sub", "bottom": "0%", "default": "25%", "top": "100%"}
+    ]
+  },
+  "mala": {
+    "name": "MALA", "defaultMode": 2, "readMode": 2,
+    "modes": ["Free", "Ratio", "Sync"],
+    "sliders": [
+      {"name": "Heat", "bottom": "0.0 of 10", "default": "4.0 of 10", "top": "10.0 of 10"},
+      {"name": "Shape", "bottom": "-100%", "default": "+0%", "top": "+100%"},
+      {"name": "Ratio", "bottom": "x0.12", "default": "x2.00", "top": "x16.00"},
+      {"name": "Morph", "bottom": "0.0 of 19", "default": "6.0 of 19", "top": "19.0 of 19"},
+      {"name": "Spread", "bottom": "0%", "default": "20%", "top": "100%"},
+      {"name": "Detune", "bottom": "0 cents", "default": "0 cents", "top": "30 cents"},
+      {"name": "Release", "bottom": "20 ms", "default": "453 ms", "top": "10.2 s"},
+      {"name": "B phase", "bottom": "0%", "default": "0%", "top": "100%"}
+    ]
+  },
+  "flute": {
+    "name": "FLUTE", "defaultMode": 1, "readMode": 1,
+    "modes": ["Drone", "Notes", "Overblown"],
+    "sliders": [
+      {"name": "Breath", "bottom": "0%", "default": "55%", "top": "100%"},
+      {"name": "Air", "bottom": "0%", "default": "30%", "top": "100%"},
+      {"name": "Chiff", "bottom": "0 ms", "default": "24 ms", "top": "150 ms"},
+      {"name": "Wood", "bottom": "0%", "default": "10%", "top": "100%"},
+      {"name": "Edge", "bottom": "0%", "default": "60%", "top": "100%"},
+      {"name": "Bore", "bottom": "0%", "default": "30%", "top": "75%"},
+      {"name": "Release", "bottom": "2 ms", "default": "280 ms", "top": "4.0 s"},
+      {"name": "Vibrato", "bottom": "0%", "default": "30%", "top": "100%"}
+    ]
+  },
+  "twang": {
+    "name": "TWANG", "defaultMode": 1, "readMode": 1,
+    "modes": ["Palm mute", "Open", "Buzz"],
+    "sliders": [
+      {"name": "Bow", "bottom": "Drone 100%", "default": "No bow", "top": "Notes 100%"},
+      {"name": "Pluck level", "bottom": "0%", "default": "38%", "top": "100%"},
+      {"name": "Hardness", "bottom": "0%", "default": "55%", "top": "100%"},
+      {"name": "Tone", "bottom": "1.0 kHz", "default": "11.7 kHz", "top": "18.0 kHz"},
+      {"name": "Material", "bottom": "0%", "default": "20%", "top": "100%"},
+      {"name": "Size", "bottom": "1.2 kHz", "default": "131 Hz", "top": "30 Hz"},
+      {"name": "Decay", "bottom": "200 ms", "default": "3.9 s", "top": "24.0 s"},
+      {"name": "Twang bend", "bottom": "0%", "default": "0%", "top": "100%"}
+    ]
+  },
+  "glass": {
+    "name": "GLASS", "defaultMode": 0, "readMode": 0,
+    "modes": ["Single", "Chord", "Octaves"],
+    "sliders": [
+      {"name": "Rotation", "bottom": "0.00 Hz", "default": "3.14 Hz", "top": "6.00 Hz"},
+      {"name": "Water", "bottom": "0%", "default": "85%", "top": "100%"},
+      {"name": "Pressure", "bottom": "x0.25", "default": "x1.00", "top": "x4.00"},
+      {"name": "Damp", "bottom": "0%", "default": "10%", "top": "100%"},
+      {"name": "Orbit", "bottom": "-100%", "default": "0%", "top": "100%"},
+      {"name": "Grain", "bottom": "100 Hz", "default": "1.0 kHz", "top": "4.0 kHz"},
+      {"name": "Sustain", "bottom": "0%", "default": "50%", "top": "100%"},
+      {"name": "Axis wobble", "bottom": "0%", "default": "15%", "top": "100%"}
+    ]
+  },
+  "alloy": {
+    "name": "ALLOY", "defaultMode": 1, "readMode": 1,
+    "modes": ["Falling strike", "Rising strike", "Triangle strike"],
+    "sliders": [
+      {"name": "Impulse", "bottom": "0%", "default": "25%", "top": "100%"},
+      {"name": "Noise", "bottom": "0%", "default": "1%", "top": "100%"},
+      {"name": "Crunch", "bottom": "x2.0", "default": "x2.2", "top": "x22.0"},
+      {"name": "Damping", "bottom": "700 Hz", "default": "9.0 kHz", "top": "Open"},
+      {"name": "Shape", "bottom": "0%", "default": "20%", "top": "100%"},
+      {"name": "Temper", "bottom": "0%", "default": "30%", "top": "100%"},
+      {"name": "Resonance", "bottom": "0%", "default": "88%", "top": "100%"},
+      {"name": "Shimmer", "bottom": "Still", "default": "4.0 cents, 60% wide", "top": "15.0 cents, 100% wide"}
+    ]
+  }
+}

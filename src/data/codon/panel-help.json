@@ -1,0 +1,151 @@
+{
+  "_note": "What each control on Codon's 32 HP panel does, for PanelMap.astro: by name (buttons, jacks, CODER) or by kind (sliders, the buttons over them, keys). `page` is the manual page a click opens, when that page exists.",
+  "byName": {
+    "CODER": {
+      "job": "Turns the setting the info box names, moves to the next setting when pushed, and changes the page's mode when held and turned.",
+      "page": "the-panel"
+    },
+    "VOICES": {
+      "job": "Opens VOICES: each channel's instrument, mode, pitch and glide.",
+      "page": "voices"
+    },
+    "MODEL": {
+      "job": "Opens MODEL: the instrument's own eight sliders and their modulators.",
+      "page": "model"
+    },
+    "ENV": {
+      "job": "Opens ENV: the two envelopes, their shapes and where they go.",
+      "page": "env"
+    },
+    "LFO": {
+      "job": "Opens LFO: the LFO's wave, rate and depth.",
+      "page": "lfo"
+    },
+    "EXT MOD": {
+      "job": "Opens EXT MOD: the EXT audio input, FM, MOD1 and MOD2.",
+      "page": "ext-mod"
+    },
+    "FX": {
+      "job": "Opens FX: the Chain of effects, and each effect's page.",
+      "page": "chain"
+    },
+    "MIXER": {
+      "job": "Opens MIXER: each channel's level, pan, wet and filter.",
+      "page": "mixer"
+    },
+    "VIEW": {
+      "job": "Opens VIEW: the visualizer.",
+      "page": "view"
+    },
+    "SOURCE": {
+      "job": "Opens SOURCE: what plays each channel, its melody, its gates and its range.",
+      "page": "source"
+    },
+    "MELODY": {
+      "job": "Opens MELODY: Notes, Interval, Harmony or the V/Oct jack, as the channel plays it.",
+      "page": "melody"
+    },
+    "QUANT": {
+      "job": "Opens QUANT: each channel's Quantizer and scale.",
+      "page": "quant"
+    },
+    "RHYTHM": {
+      "job": "Opens RHYTHM: Picus I and II, Pulse or the Gate jack, as the channel plays it.",
+      "page": "rhythm"
+    },
+    "RUN": {
+      "job": "Starts and stops the song, and from stopped it starts at the top.",
+      "page": "clock"
+    },
+    "CLOCK": {
+      "job": "Opens CLOCK: the tempo, or the CLK jack.",
+      "page": "clock"
+    },
+    "CHORD": {
+      "job": "Opens CHORD: the chord progression, generated or set by hand.",
+      "page": "chord"
+    },
+    "SONG": {
+      "job": "Opens SONG: the song's arrangement.",
+      "page": "song"
+    },
+    "I/II": {
+      "job": "Picks the channel the panel sets and lights its lamp.",
+      "page": "two-channels"
+    },
+    "MEMORY": {
+      "job": "Opens the patch slots: tap a slot to load it, hold one to save there.",
+      "page": "memory"
+    },
+    "L": {
+      "job": "Audio out, left.",
+      "page": "jacks"
+    },
+    "R": {
+      "job": "Audio out, right.",
+      "page": "jacks"
+    },
+    "CLK": {
+      "job": "Clock in: Codon follows it while CLOCK's Follow CLK is on.",
+      "page": "clock"
+    },
+    "V/OCT I": {
+      "job": "Pitch in for channel I.",
+      "page": "jacks"
+    },
+    "V/OCT II": {
+      "job": "Pitch in for channel II.",
+      "page": "jacks"
+    },
+    "RESET": {
+      "job": "Reset in.",
+      "page": "clock"
+    },
+    "GATE I": {
+      "job": "Gate in for channel I.",
+      "page": "jacks"
+    },
+    "GATE II": {
+      "job": "Gate in for channel II.",
+      "page": "jacks"
+    },
+    "FM": {
+      "job": "FM in, to the channels EXT MOD sends it to.",
+      "page": "ext-mod"
+    },
+    "MOD1": {
+      "job": "Takes the place of channel I's LFO, or of both channels' LFOs while MOD2 is empty.",
+      "page": "ext-mod"
+    },
+    "MOD2": {
+      "job": "Takes the place of channel II's LFO.",
+      "page": "ext-mod"
+    },
+    "EXT": {
+      "job": "Audio in, into the mix, an effect or an instrument.",
+      "page": "ext-mod"
+    },
+    "Octave down": {
+      "job": "Moves the keys down an octave.",
+      "page": "the-panel"
+    },
+    "Octave up": {
+      "job": "Moves the keys up an octave.",
+      "page": "the-panel"
+    }
+  },
+  "byKind": {
+    "slider": {
+      "job": "The page's settings: the column above it on the screen shows what this slider sets.",
+      "page": "the-panel"
+    },
+    "step": {
+      "job": "The switch for the slider under it: a step's on and off, a setting's toggle, or its modulator.",
+      "page": "the-panel"
+    },
+    "key": {
+      "job": "Plays the channel in focus.",
+      "page": "the-panel"
+    }
+  }
+}

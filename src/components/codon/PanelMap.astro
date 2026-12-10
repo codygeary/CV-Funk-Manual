@@ -1,0 +1,58 @@
+---
+// Codon's 32 HP panel, interactive: the panel image (the theme's own, with a real screen on it) under a layer of the
+// controls where the widget places them (src/data/codon/panel.json, from Codon's own layout). Hover a control, or tap
+// it, to see its name and job under the panel; click it to go to its page, where that page exists. Without script, the
+// image and its links still work.
+import { getCollection } from 'astro:content';
+import panel from '../../data/codon/panel.json';
+import help from '../../data/codon/panel-help.json';
+import hues from '../../data/codon/hues.json';
+
+let base = import.meta.env.BASE_URL;
+if (!base.endsWith('/')) base += '/';
+type Control = { kind: string; name: string; index?: number; x?: number; y?: number; w?: number; h?: number; out?: boolean; outline?: number[][] };
+type Help = { job: string; page?: string };
+const P = panel as { w: number; h: number; controls: Control[] };
+const H = help as { byName: Record<string, Help>; byKind: Record<string, Help> };
+const HU = hues as Record<string, string>;
+const pages = new Set((await getCollection('codon')).map((p) => p.slug));
+const helpOf = (c: Control) => H.byName[c.name] ?? H.byKind[c.kind] ?? { job: '' };
+const hrefOf = (c: Control) => { const p = helpOf(c).page; return p && pages.has(p) ? `${base}codon/${p}/` : null; };
+const label = (c: Control) => (c.kind === 'slider' || c.kind === 'step' ? c.name : c.kind === 'key' ? `Key ${c.name}` : c.name);
+const hueOf = (c: Control) => HU[c.name.toLowerCase().replace(/[^a-z]/g, '')] ?? HU.copper;
+// Hit areas, in mm: what a finger covers on each kind
+const R = { coder: 9, button: 3.8, jack: 4.2, step: 3.4 } as Record<string, number>;
+const SLIDER_W = 7, SLIDER_H = 30;
+---
+<figure class="cx-panelmap" data-panelmap>
+  <div class="cx-pm-stage" style={`aspect-ratio:${P.w}/${P.h}`}>
+    <img class="cx-only-light" src={`${base}codon/panel/codon-light.webp`} alt="The Codon panel" width="960" height="760" />
+    <img class="cx-only-dark" src={`${base}codon/panel/codon-dark.webp`} alt="The Codon panel" width="960" height="760" />
+    <svg viewBox={`0 0 ${P.w} ${P.h}`} role="group" aria-label="The panel's controls">
+      {P.controls.map((c) => {
+        const href = hrefOf(c);
+        const attrs = { 'data-name': label(c), 'data-job': helpOf(c).job, style: `--hue:${hueOf(c)}`, class: `cx-pm-hit k-${c.kind}`, 'aria-label': `${label(c)}: ${helpOf(c).job}` };
+        const shape = c.kind === 'key' && c.outline ? <polygon points={c.outline.map((p) => p.join(',')).join(' ')} />
+          : c.kind === 'slider' ? <rect x={c.x! - SLIDER_W / 2} y={c.y! - SLIDER_H / 2} width={SLIDER_W} height={SLIDER_H} rx="2" />
+          : c.kind === 'octave' ? <rect x={c.x! - c.w! / 2} y={c.y! - c.h! / 2} width={c.w} height={c.h} rx="1" />
+          : <circle cx={c.x} cy={c.y} r={R[c.kind] ?? 4} />;
+        return href ? <a href={href} {...attrs}>{shape}</a> : <g tabindex="0" {...attrs}>{shape}</g>;
+      })}
+    </svg>
+  </div>
+  <figcaption class="cx-pm-info" aria-live="polite"><b>The panel.</b> Hover a control, or tap it, to see what it does; click it to go to its page.</figcaption>
+</figure>
+<script is:inline>
+  (() => {
+    document.querySelectorAll('[data-panelmap]').forEach((map) => {
+      const info = map.querySelector('.cx-pm-info');
+      const first = info.innerHTML;
+      const show = (el) => { info.innerHTML = '<b></b> <span></span>'; info.querySelector('b').textContent = el.dataset.name + '.'; info.querySelector('span').textContent = el.dataset.job; };
+      map.querySelectorAll('.cx-pm-hit').forEach((el) => {
+        el.addEventListener('mouseenter', () => show(el));
+        el.addEventListener('focus', () => show(el));
+      });
+      map.querySelector('svg').addEventListener('mouseleave', () => { info.innerHTML = first; });
+    });
+  })();
+</script>

@@ -1,0 +1,9 @@
+{
+  "_note": "Codon's own colors (src/CodonPalette.h): the panel buttons' page hues, the instruments' gems, the effects' hues. Light theme text uses them mixed toward ink (codon.css).",
+  "copper": "#d69258",
+  "voices": "#d69258", "model": "#d69258", "env": "#e2705c", "lfo": "#48b6aa", "source": "#9e76d6", "harmony": "#9e76d6",
+  "quant": "#5888de", "fx": "#cc62a8", "mixer": "#deb040", "extmod": "#70ba60", "clock": "#baa07c", "melody": "#ec8c3c",
+  "chord": "#b080e8", "rhythm": "#e86078", "pulse": "#40c4dc", "view": "#78d0a0", "song": "#c4c470", "memory": "#808c9e",
+  "ouros": "#b2453f", "vega": "#4c6cc4", "zephyr": "#5fa47e", "mala": "#d69a3c", "flute": "#7cb7c3", "twang": "#c96a3b", "glass": "#9671bf", "alloy": "#c26a8d",
+  "hotpot": "#ff7a7a", "tridelay": "#a3a3ff", "haze": "#e19bf2", "fuzzy": "#ff29e2", "tatami": "#ffa3c8"
+}

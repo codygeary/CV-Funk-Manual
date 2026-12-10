@@ -1,0 +1,46 @@
+---
+title: Troubleshooting and FAQ
+group: Reference
+order: 830
+summary: "What to check when Codon is silent, a slider does nothing or the notes are not what you sent, and where things live."
+hue: copper
+figures: []
+---
+
+## No sound
+
+Check that **L** and **R** are patched, since they carry the whole mix.
+On Codon, press **RUN**, because a fresh patch's channels play their sequences only while the song runs.
+On **MIXER**, check that neither channel is muted and that its **Level** is up, and on the Slim check that a cable is in V/OCT I and GATE I.
+
+## A slider does not change the setting
+
+With the controls on **Hardware**, a slider waits until it reaches the setting before it moves it, so a slider far from the setting seems dead until it passes it.
+[Controls](../controls/) explains the two modes and how to switch them.
+On an instrument preset such as Vega's Tuba, the grayed sliders are fixed by the preset and wake again on **Panel**.
+
+## The notes are not the ones I sent
+
+Every note passes through the channel's Quantizer, which fits it to the chord, so a fresh channel moves your notes onto Chord tones.
+Set the channel's **Snap to** on **QUANT** to Off to hear every note as played.
+On Codon, a gate and a pitch in GATE I and V/OCT I switch channel I's Quantizer off by themselves while they are patched.
+
+## Channel II is silent or plays something else
+
+Channel II has its own melody and gates on **SOURCE**: a fresh Codon plays it from Interval and Picus II, as a bass.
+On the Slim, channel II plays a harmony of channel I until V/OCT II is patched.
+
+## The Chain's load turns vermilion
+
+The load count on the Chain is what the instruments and effects cost the processor, against the hardware's budget.
+Past the budget the count turns vermilion as a warning, and the sound goes on, so fewer effects or a lighter Fuzzy circuit bring it back under.
+
+## Where is a page's mode?
+
+On Codon, hold CODER and turn it on a page that has a mode, such as ENV, MODEL or an effect, and the modes come up round CODER's ring, while a page without a mode does nothing on the hold.
+On the Slim, ENV's and an effect's mode is CODER's own setting on the page, and MODEL's modes come by pressing **MODEL** again.
+
+## How do I save a patch?
+
+Press **MEMORY**, then hold a slot's button for 1 second until it saves, and tap a slot to load it.
+[MEMORY](../memory/) explains the banks, the preview and copying, moving and deleting.

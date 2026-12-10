@@ -1,0 +1,72 @@
+{
+  "hotpot": {
+    "name": "HotPot",
+    "modes": ["Parallel", "Mirrored"],
+    "sliders": [
+      {"name": "Rate", "bottom": "Off: home", "default": "0.07 Hz", "top": "7.00 Hz"},
+      {"name": "Spread", "bottom": "0%", "default": "30%", "top": "100%"},
+      {"name": "Broth (send)", "bottom": "0%", "default": "25%", "top": "100%"},
+      {"name": "MSG (decay)", "bottom": "120 ms", "default": "880 ms", "top": "12.0 s"},
+      {"name": "Steam (diffusion)", "bottom": "0%", "default": "38%", "top": "100%"},
+      {"name": "Lid (damping)", "bottom": "1.0 kHz", "default": "8.1 kHz", "top": "20.0 kHz"},
+      {"name": "Pot (size)", "bottom": "0.25x", "default": "1.00x", "top": "10.00x"},
+      {"name": "Spice (cues)", "bottom": "0%", "default": "100%", "top": "300%"}
+    ]
+  },
+  "tridelay": {
+    "name": "Tri-Delay",
+    "modes": ["Free", "Clocked", "Triplets"],
+    "sliders": [
+      {"name": "Time", "bottom": "1/32", "default": "1/8.", "top": "1 bar"},
+      {"name": "Time spread", "bottom": "+/-0", "default": "+/-0", "top": "+/-1"},
+      {"name": "Feedback", "bottom": "0%", "default": "34%", "top": "98%"},
+      {"name": "Taps 1, 3 level", "bottom": "0%", "default": "70%", "top": "100%"},
+      {"name": "Tone", "bottom": "Dark 400 Hz", "default": "Flat", "top": "Thin 2.0 kHz"},
+      {"name": "Diffusion", "bottom": "0%", "default": "0%", "top": "100%"},
+      {"name": "Ping-pong", "bottom": "0%", "default": "0%", "top": "100%"},
+      {"name": "Taps 1, 3 spread", "bottom": "0%", "default": "50%", "top": "100%"}
+    ]
+  },
+  "haze": {
+    "name": "Haze",
+    "modes": ["Chorus", "Diffusion", "Hybrid"],
+    "sliders": [
+      {"name": "Rate", "bottom": "0.010 Hz", "default": "0.037 Hz", "top": "0.800 Hz"},
+      {"name": "Depth", "bottom": "0%", "default": "50%", "top": "100%"},
+      {"name": "Haze", "bottom": "0%", "default": "0%", "top": "100%"},
+      {"name": "Density", "bottom": "0%", "default": "50%", "top": "100%"},
+      {"name": "Tone", "bottom": "Dark 400 Hz", "default": "Flat", "top": "Thin 2.0 kHz"},
+      {"name": "Diffusion", "bottom": "0.10", "default": "0.55", "top": "0.85"},
+      {"name": "Not used", "bottom": "-", "default": "-", "top": "-"},
+      {"name": "Not used", "bottom": "-", "default": "-", "top": "-"}
+    ]
+  },
+  "fuzzy": {
+    "name": "Fuzzy",
+    "modes": ["Splutter", "Rasp", "Sustainer", "Kaleido", "Roundhouse", "Buzzsaw", "Kaiju", "Hornet"],
+    "sliders": [
+      {"name": "Fuzz", "bottom": "0%", "default": "70%", "top": "100%"},
+      {"name": "Guitar level", "bottom": "0%", "default": "100%", "top": "100%"},
+      {"name": "Battery", "bottom": "0%", "default": "100%", "top": "100%"},
+      {"name": "Level", "bottom": "0%", "default": "70%", "top": "100%"},
+      {"name": "Not used", "bottom": "-", "default": "-", "top": "-"},
+      {"name": "Not used", "bottom": "-", "default": "-", "top": "-"},
+      {"name": "Not used", "bottom": "-", "default": "-", "top": "-"},
+      {"name": "Circuit", "bottom": "Kaleido", "default": "Kaleido", "top": "Hornet"}
+    ]
+  },
+  "tatami": {
+    "name": "Tatami",
+    "modes": ["Density linked"],
+    "sliders": [
+      {"name": "Shape", "bottom": "0.00 (Tanh)", "default": "0.00 (Tanh)", "top": "3.00 (Tanh)"},
+      {"name": "Symmetry", "bottom": "-5.0 V", "default": "+0.00 V", "top": "+5.0 V"},
+      {"name": "Compress", "bottom": "0.0", "default": "0.0", "top": "10.0"},
+      {"name": "Density", "bottom": "x1.0", "default": "x5.0", "top": "x20.0"},
+      {"name": "Stereo spread", "bottom": "-100%", "default": "0%", "top": "+100%"},
+      {"name": "Not used", "bottom": "-", "default": "-", "top": "-"},
+      {"name": "Not used", "bottom": "-", "default": "-", "top": "-"},
+      {"name": "Not used", "bottom": "-", "default": "-", "top": "-"}
+    ]
+  }
+}

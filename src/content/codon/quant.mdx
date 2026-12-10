@@ -1,0 +1,54 @@
+---
+title: QUANT
+group: Sequence
+order: 520
+summary: "Each channel's Quantizer, which fits every note to the chord or the key, and the two scales of your own."
+hue: quant
+figures:
+  - name: quant
+    caption: The Quantizer view, channel I on Off and channel II on Chord tones, each with its keyboard of the notes let through.
+  - name: quant-2
+    caption: The Scale view, the scale on its keyboard and its preset, slot and save.
+---
+
+Every note a channel plays passes through that channel's own Quantizer, before the channel's pitch on [VOICES](../voices/) transposes it.
+**QUANT** has two views, stepped by pressing **QUANT** again: Quantizer and Scale.
+
+## Quantizer
+
+Each channel has three columns, channel I's on sliders 1 to 3 and channel II's on 4 to 6, and its keyboard above shows the notes it lets through.
+CODER sets **Snap to** for the channel in focus, the first of that channel's three columns.
+
+<Figure name="quant" />
+
+| Column | Sets |
+|---|---|
+| **Snap to** | what the notes land on, from the tightest to the freest |
+| **Range** | Off, or the octaves the notes fold into, from 1 to 4 |
+| **Hold** | when a note takes the new chord: Each note, Live or Each beat |
+
+A fresh channel snaps to Chord tones, which plays the chord as written.
+
+| Snap to | Lets through |
+|---|---|
+| **Roots** | the chord's root and fifth |
+| **Triad** | the chord's triad |
+| **Chord tones** | the chord as written |
+| **Chord pentatonic** | the chord's five-note scale |
+| **Chord scale** | the key, with the chord's notes let in |
+| **Key scale** | the key's major scale |
+| **Scale I** and **Scale II** | your own scales, on the key |
+| **Off** | every note as played |
+
+The first four move with the chord playing, and the others sit on the song's key, set on [CHORD](../chord/).
+
+## Scale
+
+Scale I and Scale II are scales of your own, Scale I edited from channel I and Scale II from channel II, and any chord can take either as its form.
+The eight buttons are C, D, E, F, G, A, B and C, so a press lets a note in or takes it out.
+Pressing two buttons side by side together toggles the sharp between them, so C and D together give C sharp.
+
+<Figure name="quant-2" />
+
+CODER sets **Preset**, one of 16 scales from Major to Chromatic, **Recall**, one of four slots, and **Save to**, which keeps the scale in a slot.
+A fresh Scale I is Major and Scale II is Major pentatonic, and the four slots start as Major, Minor and the two pentatonics.

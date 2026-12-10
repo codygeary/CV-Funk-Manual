@@ -1,0 +1,42 @@
+---
+// An instrument's or an effect's eight sliders, as the code reads them: each slider's name, and its reading at the
+// bottom, the default and the top. The data comes from Codon's own build (bench/manual_data.cpp, run by
+// manual_capture.sh into src/data/codon/), so the table changes when the code does. `modes` adds its modes, the
+// default marked. An instrument whose default mode fixes some sliders (Vega's presets) is read on the mode where they
+// all move, and the table says which.
+import instruments from '../../data/codon/instruments.json';
+import effects from '../../data/codon/effects.json';
+
+interface Props { instrument?: string; effect?: string; modes?: boolean }
+const { instrument, effect, modes = false } = Astro.props;
+type Slider = { name: string; bottom: string; default: string; top: string };
+type Unit = { name: string; modes: string[]; defaultMode?: number; readMode?: number; sliders: Slider[] };
+const unit = (instrument ? (instruments as Record<string, Unit>)[instrument] : (effects as Record<string, Unit>)[effect ?? '']) as Unit | undefined;
+---
+{unit ? (
+  <>
+    {modes && (
+      <table class="cx-modes">
+        <thead><tr><th>Mode</th><th></th></tr></thead>
+        <tbody>
+          {unit.modes.map((m, i) => <tr><td><b>{m}</b></td><td>{unit.defaultMode === i ? 'the default' : ''}</td></tr>)}
+        </tbody>
+      </table>
+    )}
+    <table class="cx-sliders">
+      <thead><tr><th>Slider</th><th>Sets</th><th>Bottom</th><th>Default</th><th>Top</th></tr></thead>
+      <tbody>
+        {unit.sliders.map((s, i) => /^(not used|-)$/i.test(s.name) ? (
+          <tr class="cx-unused"><td>{i + 1}</td><td colspan="4">not used</td></tr>
+        ) : (
+          <tr><td>{i + 1}</td><td><b>{s.name}</b></td><td>{s.bottom}</td><td>{s.default}</td><td>{s.top}</td></tr>
+        ))}
+      </tbody>
+    </table>
+    {unit.readMode !== undefined && unit.readMode !== unit.defaultMode && (
+      <p class="cx-table-note">Read on {unit.modes[unit.readMode]}, where every slider moves.</p>
+    )}
+  </>
+) : (
+  <p class="cx-slot-error">[no data for {instrument ?? effect}: run manual_capture.sh]</p>
+)}

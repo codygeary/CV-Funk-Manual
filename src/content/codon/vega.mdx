@@ -1,0 +1,47 @@
+---
+title: Vega
+group: Instruments
+order: 320
+summary: Two saws into a transistor ladder, after a 1976 analog bass-pedal synthesizer, with its presets and its console.
+hue: vega
+figures:
+  - name: inst-vega
+    caption: Vega on MODEL, its picture drawn from its circuit.
+  - name: model-vega
+    caption: Vega on its Tuba preset, the sliders the preset fixes grayed with its name over them.
+---
+
+Vega recreates a classic 1970s bass-pedal synthesizer from its schematic: two sawtooth oscillators and **Snarl** into a transistor ladder filter.
+Because the ladder is costly to run four times over, Vega plays one note, the newest, as a lead or bass voice.
+With the LFO routed, a second ladder runs for the right side in antiphase, so Vega plays in stereo.
+
+<Note>Vega is an independent simulation, and credit for the circuit, its presets and its voice goes to the designers of the original instrument.</Note>
+
+<Figure name="inst-vega" />
+
+## The picture
+
+The picture is the voice as it leaves the filter, locked to osc A so it stands still, with **Beat** making it drift slowly.
+
+## Modes
+
+The modes are the original's preset buttons, with **Panel** leaving every slider free like the original's programmable console.
+**Vega**, **Tuba** and **Bass** are the presets from its schematic: each fixes the mix, osc B's interval, the emphasis and the contour as the original's does, and leaves **Beat**, **Grit**, **Filter**, **Decay** and **Snarl** to the hand.
+
+| Mode | What it is |
+|---|---|
+| **Panel** | the console: every slider free |
+| **Vega** (the default) | the Vega preset |
+| **Tuba** | the Tuba preset |
+| **Bass** | the Bass preset |
+
+<Figure name="model-vega" />
+
+Choosing a preset puts **Decay** at the preset's own value, and on the original that control is a switch, while here it moves continuously.
+
+## Sliders
+
+<SliderTable instrument="vega" />
+
+- **Beat** detunes osc B from its interval, and the button over **Beat** picks that interval on Panel (unison, a fourth, a fifth or an octave), while each preset sets its own.
+- **Filter** is the original's filter pedal, which sets the ladder's cutoff.

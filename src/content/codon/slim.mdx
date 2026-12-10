@@ -1,0 +1,58 @@
+---
+title: Codon Slim
+group: Codon Slim
+order: 700
+module: slim
+summary: "Codon's instruments and effects in 16 HP, played from its jacks: what it has, how its jacks play its two channels, and what it leaves out."
+hue: copper
+figures:
+  - name: slim-start
+    caption: "The Slim at its start on VOICES: channel I's Ouros plays V/OCT I, and channel II's Vega plays a harmony of channel I."
+  - name: slim-voices-none-patched
+    caption: "No V/OCT patched: each channel plays a harmony of the other, as the chips over the pictures say."
+  - name: slim-harmony-both-patched
+    caption: "Both V/OCT jacks patched: Harmony has nothing to play, and its page says so until one is unpatched."
+---
+
+**Codon Slim** is Codon's sound in 16 HP of Eurorack: the same two channels, the same eight instruments, the same five effects, the envelopes and the LFO, Harmony, the Quantizer, the mixer and the visualizer.
+Its channels play from its V/OCT and GATE jacks rather than a sequencer of its own, so the Slim sits beside a sequencer you already have.
+
+<img class="cx-only-light cx-slim-panel" src="../hero/codon-slim-light.webp" width="960" height="1520" alt="Codon Slim's panel, its screen showing the Ridges visualizer" />
+<img class="cx-only-dark cx-slim-panel" src="../hero/codon-slim-dark.webp" width="960" height="1520" alt="Codon Slim's panel, its screen showing the Ridges visualizer" />
+
+## The panel
+
+| Part | What it does |
+|---|---|
+| **The screen** | an upright screen: a picture at the top and eight rows under it, each row a setting |
+| **The row buttons** | a lit button level with each row: a tap puts CODER on that row, and a hold does the row's toggle |
+| **CODER** | its one encoder: it turns the row it is on, or the page's own setting |
+| **I/II** | picks the channel the pages set, and lights its lamp |
+| **The page buttons** | VOICES, MODEL, ENV, LFO, HARMONY, QUANT, FX and MIXER, each pressed again for the page's next view |
+| **MEMORY** | the patch slots, the row buttons being the slots |
+| **The jacks** | V/OCT I, GATE I, V/OCT II and GATE II for the notes, EXT, FM, MOD1 and MOD2 in, and L and R out |
+
+[Rows and CODER](../slim-playing/) explains how the screen, the row buttons and CODER work together, and [The Slim's pages](../slim-pages/) goes through each page.
+
+<Figure name="slim-start" />
+
+## Playing it from the jacks
+
+So that one cable pair can play both channels, channel II plays channel I's jacks until its own are patched: one V/OCT and GATE pair plays both channels together, and a second pair splits them.
+A channel's gate comes from its own GATE jack, or from the other channel's when its own is empty.
+
+A channel with no cable in its V/OCT plays Harmony instead, a line made from the other channel's notes and the chord, so a single sequence on V/OCT I gives you a second part on channel II.
+With neither V/OCT patched, each channel answers the other, starting from the chord's root.
+With both patched, both channels play their jacks and Harmony rests.
+
+<Figure name="slim-voices-none-patched" />
+
+<Figure name="slim-harmony-both-patched" />
+
+The envelopes follow each channel's gate, its own GATE jack or the other channel's as ENV's trigger says, because the Slim has no clock of its own.
+
+## What it leaves out
+
+The Slim has no sequencer pages, no clock and no song: Notes, Interval, Picus, Pulse, CHORD's progressions and SONG are Codon's alone.
+Its one chord, which Harmony and the Quantizer follow, is set on its QUANT page.
+Everything else sounds the same on both modules, so the pages on [the instruments](../instruments/) and [the effects](../chain/) are the Slim's as well.

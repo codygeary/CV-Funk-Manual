@@ -1,0 +1,64 @@
+---
+title: VIEW
+group: Sound
+order: 270
+summary: The visualizer, six pictures of the sound that fill the screen at rest, each with settings you can move.
+hue: view
+figures:
+  - name: view-ripple
+    caption: Ripple.
+  - name: view-waterfall
+    caption: Waterfall.
+  - name: view-lanes
+    caption: Lanes, a scope for each channel, EXT, the envelope, the LFO and the mix.
+  - name: view-ridges
+    caption: Ridges, a stack of the wave's slices, locked to its pitch.
+  - name: view-flower
+    caption: Flower.
+  - name: view-fx-1
+    caption: FX, an effect's own picture in an inset bezel.
+---
+
+**VIEW** is the visualizer: it fills the screen at rest, and its settings come up on the columns for 3 seconds when you touch a control.
+Pressing **VIEW** again steps through its six pictures, and the first column also picks one.
+
+**Source** picks what a picture draws (the mix, either channel or EXT), and **Hue** turns its colors.
+So that a picture can move with the music, the button over each column gives that setting a modulator, as on MODEL.
+
+## Ripple
+
+<Figure name="view-ripple" />
+
+Ripple draws the sound as rings, two periods of the wave round a circle, the newest at the center in its note's color and the older ones spreading out behind it.
+**Note** picks the note the rings follow, the loudest by default.
+
+## Waterfall
+
+<Figure name="view-waterfall" />
+
+Waterfall draws the spectrum from C2 at the left to B7 at the right, each new line drifting up and fading behind the newest.
+
+## Lanes
+
+<Figure name="view-lanes" />
+
+Lanes is a scope with a lane for each signal: channel I, channel II, EXT, the envelopes, the LFO and the mix, each lane's button switching it off.
+
+## Ridges
+
+<Figure name="view-ridges" />
+
+Ridges stacks slices of the wave, locked to its pitch, each new slice entering at the foot and the older ones rising behind it.
+With **Sync** on **On gate**, it adds a slice only while a note plays, so the stack moves with the rhythm.
+
+## Flower
+
+<Figure name="view-flower" />
+
+Flower is a grid of the 72 notes from C2 to B7, each drawn as a small flower that swells and brightens with that note's strength in the sound.
+
+## FX
+
+<Figure name="view-fx-1" />
+
+FX shows one effect's own picture, chosen among the effects in use, as its page draws it: [HotPot](../hotpot/), [Tri-Delay](../tri-delay/), [Haze](../haze/), [Fuzzy](../fuzzy/) and [Tatami](../tatami/) explain theirs.
