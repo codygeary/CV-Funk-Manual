@@ -25,9 +25,9 @@ Context menu:
 3. Set NODES to spread the six LFOs out in phase.
 4. Raise WONK to bend them away from clean sines. They wander, but stay on the beat.
 5. Patch RESET at the start of each bar if you want them to realign.""",
-"patching": """• Tempo-locked mod bus: Clock it from your master clock and send the six outputs to filters, pans and VCAs. Everything moves in time.
+"patching": """• Tempo-locked mod bus: Clock it from your master clock and send the six outputs to filters, pans and VCAs, and everything moves in time.
 
-• Controlled wobble: Push WONK for drift. Reset every bar so it never wanders too far.
+• Controlled wobble: Push WONK for drift, and reset every bar so it never wanders too far.
 
 • Poly LFO: Patch P into a poly VCA or filter so each voice gets its own related LFO.
 
@@ -48,7 +48,7 @@ Master clock:
 - RESET: resets the clock dividers, with a button and gate input.
 
 Channels:
-- RATIO: each row has − and + buttons on both sides of the display. The left pair sets the multiplier, the right pair the divider. The display shows each ratio; "off" means the channel is silent.
+- RATIO: each row has − and + buttons on both sides of the display. The left pair sets the multiplier, the right pair the divider. The display shows each ratio, and "off" means the channel is silent.
 - ROTATE: rotates the ratios across the outputs, with an attenuverter and CV. The ▸ marks where channel 1 is.
 - Outputs 1–8: 50% gates at each channel's ratio.
 
@@ -76,7 +76,7 @@ Context menu:
 
 "hub": {
 "tagline": "Two channels of poly CV processing with a big hands-on knob, a voltmeter and a corn cob display.",
-"panelMap": """HUB is a macro controller and CV processing hub. Each of the two channels has gain, offset and a VCA, for poly signals. The display reads out the output voltage, and the big animated knob follows the input; grab it to take over and set the CV by hand. The corn cob display shows the voltage of every poly channel.
+"panelMap": """HUB is a macro controller and CV processing hub. Each of the two channels has gain, offset and a VCA, for poly signals. The display reads out the output voltage, and the big animated knob follows the input until you grab it to take over and set the CV by hand. The corn cob display shows the voltage of every poly channel.
 
 Each channel (I and II):
 - Input jack, with two small knobs: gain (-2x to +2x, so you can invert or boost) and offset (±10V).
@@ -115,20 +115,20 @@ Context menu:
 "basicUse": """1. Patch your carrier's pitch into OSC I V/OCT, and OSC II V/OCT into your modulator.
 2. Turn RATIO to choose the relationship. Small moves near a whole number give gentle detuning and slow beating.
 3. Press LOCK for exact ratios like 3:2 or 7:4.""",
-"patching": """• FM ratio: Run two oscillators from RAT and FM one with the other. Sweep RATIO for classic DX-style timbres.
+"patching": """• FM ratio: Run two oscillators from RAT and FM one with the other, then sweep RATIO for classic DX-style timbres.
 
 • Beating pairs: Set RATIO just off 2.000 and mix the two oscillators for slow phasing.
 
-• Poly FM: Patch a poly V/oct in. Every voice gets its modulator at the same ratio.
+• Poly FM: Patch a poly V/oct in, and every voice gets its modulator at the same ratio.
 
 • Several operators: Chain more RATs from the same input for a stack of ratios."""
 },
 
 "count": {
 "tagline": "A counter with a big display. Counts up, down, in loops or forever, and outputs gates and a stepped phase.",
-"panelMap": """COUNT is a counting module with a large display. Loop, stop at the ends, or count forever. It outputs a gate at the boundaries and a stepped phase voltage.
+"panelMap": """COUNT is a counting module with a large display. It can loop, stop at the ends, or count forever, and it outputs a gate at the boundaries and a stepped phase voltage.
 
-Display: the current number. The font shrinks to fit as the number grows.
+Display: the current number, in a font that shrinks to fit as the number grows.
 
 Counting:
 - UP, DOWN, RESET: add one, subtract one, or reset. Each has a button and an input.
@@ -146,15 +146,15 @@ Context menu:
 2. Patch a clock into UP.
 3. Pick Loop, Unbounded or Stop.
 4. Take GATE as a trigger every MAX VAL counts, and PHASE as a stepped ramp.""",
-"patching": """• Clock divider: MAX VAL 16 in Loop mode. GATE fires once every 16 clocks.
+"patching": """• Clock divider: With MAX VAL 16 in Loop mode, GATE fires once every 16 clocks.
 
 • Sequencer address: Patch PHASE into a switch or a sequencer's CV input to step through positions in order.
 
-• Up and down: Patch two different clocks into UP and DOWN. The count drifts in whichever direction is faster.
+• Up and down: Patch two different clocks into UP and DOWN, and the count drifts in whichever direction is faster.
 
 • Bigger counters: Turn on zero-based counting and patch one COUNT's GATE into the next one's UP to count into the millions.
 
-• Countdown: Set the reset point to End, Stop mode, and clock DOWN. GATE fires when it reaches zero."""
+• Countdown: Set the reset point to End, Stop mode, and clock DOWN: GATE fires when the count reaches zero."""
 },
 
 "clpy": {
@@ -177,9 +177,9 @@ Context menu:
 3. Set CLIP to choose where the clipped parts land. At 0V in Convergent mode, loud parts fold back toward silence.
 4. Try Symmetric mode for a more familiar clipper sound.
 5. Turn on Supersampling for clean high-gain results.""",
-"patching": """• Clip to an envelope: Patch an envelope into CLIP L. Loud parts of the signal follow the envelope shape.
+"patching": """• Clip to an envelope: Patch an envelope into CLIP L, and the loud parts of the signal follow the envelope shape.
 
-• Clip to audio: Patch a second oscillator into CLIP. The loud parts of the first take on the second, for ring-mod-like timbres.
+• Clip to audio: Patch a second oscillator into CLIP, and the loud parts of the first take on the second, for ring-mod-like timbres.
 
 • Stereo width: Send different LFOs into CLIP L and CLIP R.
 
@@ -188,14 +188,14 @@ Context menu:
 
 "cvfunk-blank": {
 "tagline": "An 8HP CV funk blank panel.",
-"panelMap": "An 8HP blank panel with the CV funk look. It has no controls.",
+"panelMap": "An 8HP blank panel with the CV funk look and no controls.",
 "basicUse": "Use it to space out your rack.",
 "patching": ""
 },
 
 "cvfunk-blank4-hp": {
 "tagline": "A 4HP CV funk blank panel.",
-"panelMap": "A 4HP blank panel with the CV funk look. It has no controls.",
+"panelMap": "A 4HP blank panel with the CV funk look and no controls.",
 "basicUse": "Use it to space out your rack.",
 "patching": ""
 },

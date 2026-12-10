@@ -35,11 +35,11 @@ Context menu
 3. Set FUZZ for the amount of grind.
 4. Roll GUITAR back to clean it up, and back up for the full fuzz.
 5. Turn BATT down for a dying-battery sputter.""",
-"patching": """• Guitar rig: TWANG with Pickup Output on (Bridge pickup) into IN. TWANG is the guitar and FUZZY is the pedal.
+"patching": """• Guitar rig: TWANG with Pickup Output on (Bridge pickup) into IN, so TWANG is the guitar and FUZZY is the pedal.
 
 • Swell into fuzz: An envelope or a slow LFO into GUITAR's CV, so notes bloom from clean into fuzz like a player riding the volume knob.
 
-• Gated sputter: A random LFO on BATT's CV. The pedal chokes and recovers on its own.
+• Gated sputter: A random LFO on BATT's CV makes the pedal choke and recover on its own.
 
 • Pedal-board switching: A sequencer's gates into SWITCH to kick the fuzz in on certain bars.
 
@@ -62,7 +62,7 @@ Left column
 - TUNE: ±1.5 semitones, both oscillators.
 - BEAT: detunes osc B, ±34 cents.
 - GLIDE: glide time, 5 ms to 1 s, when the GLIDE switch is on.
-Each has a CV jack. TUNE and BEAT CVs add a fifth of the knob's range per volt.
+Each has a CV jack, and the TUNE and BEAT CVs add a fifth of the knob's range per volt.
 
 VARIABLE PRESET SETTING
 This is the programmable preset, played when VAR is selected. The sliders light up while any voice is on VARIABLE. Each slider has a CV input, worth 10% of its travel per volt.
@@ -78,7 +78,7 @@ This is the programmable preset, played when VAR is selected. The sliders light 
 Presets and switches
 - MODE: preset CV, 1V per preset, wrapping every 4V. A poly CV gives each voice its own preset.
 - VAR, VEGA, TUBA, BASS: the presets. VEGA, TUBA and BASS use the values from the original preset switches. VEGA is the default.
-- GLIDE: on uses the GLIDE knob's time; off, notes change almost instantly.
+- GLIDE: on uses the GLIDE knob's time, whereas off changes notes almost instantly.
 - DECAY: on by default. Off gives a fast release.
 - OCTAVE: low or high. Switching glides between them.
 

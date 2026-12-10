@@ -7,7 +7,7 @@ The display shows both tubes, MAIN on top and SEC. below. Each one shows its len
 
 Pitch: PIPE and FINGER
 - PIPE input and knob (-1 to +4 octaves): the pipe's fundamental, the note the tube naturally wants to play. It doesn't have to follow the melody.
-- FINGER input and knob (±1 octave): the fingering. This sets the tube's length, and the ratio of FINGER to PIPE sets the register. Around twice the PIPE pitch the tube overblows up an octave; around four times, up another. The change takes about 200 ms, so the tone morphs instead of jumping. Fingering below the pipe fundamental is allowed too, and gives a whistly low end.
+- FINGER input and knob (±1 octave): the fingering. This sets the tube's length, and the ratio of FINGER to PIPE sets the register. Around twice the PIPE pitch the tube overblows up an octave, and around four times, up another. The change takes about 200 ms, so the tone morphs instead of jumping. Fingering below the pipe fundamental is allowed too, and gives a whistly low end.
 - GATE input and button: polyphonic, up to 16 voices. The voice count follows the widest of GATE, FINGER and PIPE. The button holds the gate open for every voice.
 
 Breath
@@ -42,7 +42,7 @@ Context menu
 - Panic: Clear All Energy.""",
 "basicUse": """1. Play a note:
    - Patch the same V/oct into PIPE and FINGER, and a gate into GATE. The tube plays at its fundamental.
-   - Set BREATH. Too little and it won't speak; more makes it louder and edgier.
+   - Set BREATH. Too little and it won't speak, whereas more makes it louder and edgier.
 
 2. Choose the instrument:
    - REED low for flute, high for clarinet.
@@ -62,7 +62,7 @@ Context menu
    - Patch a sound into EXT. IN and raise EXT. GAIN. The tube resonates at the PIPE pitch.""",
 "patching": """• Flute melody: Same V/oct into PIPE and FINGER, REED near zero, DRIVE about 0.5, a little CHIFF.
 
-• Reed lead: REED near the top. Add BORE past 0.75 for a brassier reed.
+• Reed lead: REED near the top, with BORE past 0.75 for a brassier reed.
 
 • Bore sweep: Sweep BORE from 0 to 1 with a slow LFO or envelope. The tone fills out, then flares into brass at the top, a morph no real instrument can make.
 
@@ -70,7 +70,7 @@ Context menu
 
 • Poly chords: Poly V/oct into FINGER and a poly gate into GATE. Every channel is a complete instrument with its own register.
 
-• Crescendo from silence: Patch an expression pedal or slow envelope into BREATH CV. The note grows out of nothing. Use ENVELOPE to open a filter in step.
+• Crescendo from silence: Patch an expression pedal or slow envelope into BREATH CV so the note grows out of nothing, and use ENVELOPE to open a filter in step.
 
 • Voice into the tube: Patch a vocal or formant sound into EXT. IN. The tube acts as a pitched resonator tuned by PIPE.
 
@@ -85,7 +85,7 @@ Context menu
 "tagline": "A glass armonica: 37 tuned glass bowls you play with friction. Polyphonic, stereo, with a 12-channel output by note.",
 "panelMap": """GLASS is a physical model of a glass armonica, Benjamin Franklin's instrument of nested spinning glass bowls played with wet fingers. It has 37 bowls tuned chromatically from C3 to C6. Each bowl rings up while your finger is on it and keeps ringing after you lift it.
 
-The display shows all 37 bowls. Ringing bowls glow in proportion to their energy.
+The display shows all 37 bowls, and ringing bowls glow in proportion to their energy.
 
 Playing
 - V/OCT (polyphonic): picks the bowls. Each channel plays the nearest bowl. With no GATE patched, V/OCT holds the bowls on.
@@ -96,7 +96,7 @@ Playing
 
 Sliders (each with trim and CV)
 - ROTATE: how fast the bowls spin, 0–6 Hz. Sets the excitation level and the speed of the wobble.
-- WATER: how wet the glass is. Dry is noisy and scratchy; wet is pure and singing.
+- WATER: how wet the glass is. Dry is noisy and scratchy, whereas wet is pure and singing.
 - DECAY: how long the bowls ring after you lift your finger.
 - DAMP: the overall tone of all the bowls, from bright to dark.
 - WOBBLE: how much the axle wobbles, adding tremolo at the rotation speed.
@@ -110,7 +110,7 @@ Lower panel
 - RMS: an envelope that follows the output level, 0–10V, with a 10-light meter.
 - OUT L / R.
 
-Poly out by note: turn it on in the context menu and OUT L, OUT R and RMS each become 12-channel poly cables, one channel per note name: channel 1 is C, channel 2 is C#, through to channel 12, which is B. Every octave of a note shares its channel, so the C3, C4, C5 and C6 bowls all come out on channel 1. SPREAD still applies, and each channel gets its own saturation and its own RMS envelope. The meter still shows the whole mix.
+Poly out by note: turn it on in the context menu and OUT L, OUT R and RMS each become 12-channel poly cables, one channel per note name: channel 1 is C, channel 2 is C#, through to channel 12, which is B. Every octave of a note shares its channel, so the C3, C4, C5 and C6 bowls all come out on channel 1. SPREAD still applies, and each channel gets its own saturation and its own RMS envelope, while the meter still shows the whole mix.
 
 Context menu
 - Pressure Envelope: Attack and Release for the finger pressure, and Envelope Curves (log to exponential) for each.
@@ -120,7 +120,7 @@ Context menu
 - Panic: Clear All Bowl Energy.""",
 "basicUse": """1. Patch a poly V/oct into V/OCT and a poly gate into GATE.
 2. Set ROTATE to 1–4 Hz, the range a real player would turn the bowls.
-3. Set WATER to about 0.6–0.75 for the clearest tone. Lower is scratchier; very high gets too slippery to speak.
+3. Set WATER to about 0.6–0.75 for the clearest tone. Lower is scratchier, and very high gets too slippery to speak.
 4. Set DECAY for how long notes ring after release.
 5. Shape the tone with DAMP.
 6. Patch an envelope or velocity into PRESSURE for dynamics.
@@ -129,7 +129,7 @@ Context menu
 
 • Chords: The bowls share the available energy like a real armonica, so single notes ring louder and fuller than dense chords.
 
-• Shaping single notes: Patch a poly gate into MUTE GATE, lined up with your V/oct channels. Muted bowls darken and fade instead of stopping dead.
+• Shaping single notes: Patch a poly gate into MUTE GATE, lined up with your V/oct channels, and muted bowls darken and fade instead of stopping dead.
 
 • Slow blooms: A slow LFO on DAMP or WATER makes the tone open and close over time.
 
@@ -148,17 +148,17 @@ Context menu
 "tagline": "A stereo three-voice chorus that turns into a diffuse, resonant haze as you push it.",
 "panelMap": """HAZE is a stereo chorus with three voices, each with its own feedback loop. The HAZE control takes it from a clean chorus shimmer into sustained, Doppler-drifting resonance. Each voice can also switch to a diffuse mode that smears it into something closer to a reverb.
 
-There are six modulated delay lines, three for each side, all driven from one LFO. Left voices sit at 0°, 120° and 240°; right voices at 60°, 180° and 300°. That spacing gives natural stereo width from one control.
+There are six modulated delay lines, three for each side, all driven from one LFO. Left voices sit at 0°, 120° and 240° and right voices at 60°, 180° and 300°, a spacing that gives natural stereo width from one control.
 
 Nodes: the three circles at the corners of the triangle are lights and buttons, one per voice. In chorus mode a light glows blue on the positive half of its LFO and yellow on the negative half. Click it to switch that voice to diffuse mode, where it glows purple and green and the voice runs through a chain of four allpass filters. Switching fades over 3 ms, so it never clicks.
 
 Sliders (each with trim and CV)
-- RATE: LFO speed. Slow settings shimmer; fast settings give audible Doppler pitch wobble.
-- DEPTH: how far the delays are modulated. The lower half is classic chorus; the upper half gets wild.
+- RATE: LFO speed. Slow settings shimmer, whereas fast settings give audible Doppler pitch wobble.
+- DEPTH: how far the delays are modulated. The lower half is classic chorus, and the upper half gets wild.
 - HAZE: feedback and tone. At zero each voice dies away immediately, for a clean chorus. Turning it up feeds each delay back into itself, so the sound sustains and Doppler-shifted resonances build up. At the same time a filter in the feedback darkens the tail.
 
 Knobs (each with trim and CV)
-- DENSITY: how hard the feedback drives the saturator. Low is open and airy; high is thick and saturated.
+- DENSITY: how hard the feedback drives the saturator. Low is open and airy, whereas high is thick and saturated.
 - MIX: dry to wet.
 
 Jacks
@@ -187,20 +187,20 @@ Context menu
 6. Modulate:
    - A slow LFO into RATE CV with the trim low gives a drifting chorus speed.
    - An envelope into HAZE CV pushes loud moments into resonance and lets quiet moments stay clean.""",
-"patching": """• Classic stereo chorus: RATE slow, DEPTH a quarter, HAZE zero, MIX 50%. Widens a mono source without coloring it.
+"patching": """• Classic stereo chorus: RATE slow, DEPTH a quarter, HAZE zero and MIX 50% widen a mono source without coloring it.
 
 • Thick ensemble: Push DENSITY toward full for gentle saturation in the feedback.
 
-• Shimmering tail: HAZE at 60–70%. The three voices resonate and drift with the LFO. Set the 100% cutoff below 1 kHz for a much darker tail.
+• Shimmering tail: With HAZE at 60–70%, the three voices resonate and drift with the LFO. Set the 100% cutoff below 1 kHz for a much darker tail.
 
-• Flanger: DEPTH near the top with a very slow RATE. HAZE adds resonant peaks to the sweep.
+• Flanger: DEPTH near the top with a very slow RATE, and HAZE to add resonant peaks to the sweep.
 
 • Diffuse cloud: All three nodes on diffuse and HAZE at 50%. The tail becomes a dense, smeared wash, good on drums and noise.
 
 • Half and half: Put only one or two nodes in diffuse, for something between chorus and diffusion.
 
-• Reactive fog: Patch an envelope follower into HAZE CV. Quiet passages stay clean and loud ones bloom.
+• Reactive fog: Patch an envelope follower into HAZE CV so quiet passages stay clean and loud ones bloom.
 
-• Self-oscillating resonator: HAZE at maximum and DEPTH about 20%. The voices sustain on their own and drift in pitch. Send in a short click for a pitched, ringing decay. RATE sets how fast the pitch drifts."""
+• Self-oscillating resonator: With HAZE at maximum and DEPTH about 20%, the voices sustain on their own and drift in pitch, with RATE setting how fast. Send in a short click for a pitched, ringing decay."""
 },
 }

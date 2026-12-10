@@ -25,9 +25,9 @@ Context menu:
 3. Turn down PROB on any step to make it fire only some of the time.
 4. Patch INV to a second voice for the off-beats.
 5. For a shorter loop, patch a step's GATE output into RESET. Patching step 7 into RESET gives a six-step loop.""",
-"patching": """• Hi-hats with life: Turn every step on and set PROB between 50% and 80%. The pattern stays busy but never repeats exactly.
+"patching": """• Hi-hats with life: Turn every step on and set PROB between 50% and 80%, so the pattern stays busy but never repeats exactly.
 
-• Call and response: OUT to one drum, INV to another. Every clock goes to exactly one of them.
+• Call and response: OUT to one drum and INV to another, so every clock goes to exactly one of them.
 
 • Odd lengths: Patch different step GATEs into RESET for 3, 5 or 7-step loops. Switch the RESET cable during a performance to change the meter.
 
@@ -58,20 +58,20 @@ Outputs, in a 4 × 4 grid. Columns are 1V, 5V, 10V and R. Rows are:
 4. Use the reversed rows where one thing should go down while another goes up.""",
 "patching": """• Scene control: Map one MORTA across a mix: filters open, reverb rises, a sound fades out, all from one knob.
 
-• Crossfader: Patch a unipolar output and its reversed partner into two VCAs. Turning the knob fades from one to the other.
+• Crossfader: Patch a unipolar output and its reversed partner into two VCAs, and turning the knob fades from one to the other.
 
 • Rescaler: Patch a ±5V LFO into the input to get 0–10V, 0–1V or ±R copies of it at once.
 
 • Voltmeter: Patch anything into the input to read its voltage on the display.
 
-• Poly macro: Patch a poly modulation source into the input. Every output becomes a poly cable in its range."""
+• Poly macro: Patch a poly modulation source into the input, and every output becomes a poly cable in its range."""
 },
 
 "step-wave": {
 "tagline": "An eight-step sequencer that draws a waveform. You shape each step, and move the boundaries between them.",
 "panelMap": """STEP WAVE is an eight-step sequencer that outputs a continuous waveform rather than plain steps. Each stage has a VALUE, a SHAPE and a number of BEATS, and you can push the boundaries between stages back and forth with CV. SLEW smooths over any jumps in the result.
 
-The display shows the output in blue. With SLEW at 0, a gray line shows the waveform before slew. Along the bottom is the GATE output with its BEATS.
+The display shows the output in blue, and with SLEW above 0, a gray line shows the waveform before slew. Along the bottom is the GATE output with its BEATS.
 
 Timing:
 - CLOCK: each clock sets the length of one stage (one grid line on the display). With no clock it runs at 120 BPM. The clock sets the timing only, it doesn't advance the stages, so use RESET to line up with your master clock.
@@ -103,13 +103,13 @@ Context menu:
 4. Set BEATS for the rhythm on GATE OUT. Turn on LINK to repeat the shape on every beat.
 5. Turn the RHYTHMIC DISPLACEMENT knobs to stretch some stages and squeeze others.
 6. Add SLEW to smooth the result.""",
-"patching": """• Melody with groove: CV OUT into a V/oct input with Quantize CV Out on, and GATE OUT into an envelope. Displacement swings the notes.
+"patching": """• Melody with groove: CV OUT into a V/oct input with Quantize CV Out on and GATE OUT into an envelope, so the displacement swings the notes.
 
-• Wobbly bass: Short CLOCK, LINK on, BEATS of 2 or 4 on some stages. CV OUT into a filter cutoff.
+• Wobbly bass: Short CLOCK, LINK on, BEATS of 2 or 4 on some stages, and CV OUT into a filter cutoff.
 
 • Drifting groove: Patch slow LFOs into the RHYTHMIC DISPLACEMENT inputs so the boundaries breathe.
 
-• Audio-rate waveform: Clock it fast with TRACK on and patch audio-rate signals into the VALUE inputs. STEP WAVE becomes a drawable oscillator.
+• Audio-rate waveform: Clock it fast with TRACK on and patch audio-rate signals into the VALUE inputs, and STEP WAVE becomes a drawable oscillator.
 
 • Animated shapes: Turn on Stage Value CV Modulates Shape and patch LFOs into the VALUE inputs to morph the shapes over time."""
 ,
@@ -131,7 +131,7 @@ Everything works the same as PRESSED DUCK:
 - DUCK, PRESS, FEED and LEVEL, each with an attenuverter and CV.
 - L / R outputs.
 
-Context menu: Apply Filters, Muted Sidechain still Ducks, Enable Supersampling, and Mute CVs function as Toggle. See PRESSED DUCK for what each one does.""",
+Context menu: Apply Filters, Muted Sidechain still Ducks, Enable Supersampling, and Mute CVs function as Toggle, each described under PRESSED DUCK.""",
 "basicUse": """1. Patch a polyphonic stereo source into channel 1, or up to 16 separate stereo sources.
 2. Patch a kick or drum bus into SIDE.
 3. Set DUCK for how much the mix gets out of the way, PRESS to glue it, FEED for crunch, and LEVEL for the output.
@@ -147,7 +147,7 @@ See PRESSED DUCK for the details.""",
 
 "arrange": {
 "tagline": "A seven-channel sequencer you can play into. Record CV, quantize it, or turn it into probability triggers.",
-"panelMap": """ARRANGE is a seven-channel step sequencer with up to 128 stages. Each channel can record its input, hold a knob setting, quantize to semitones, or fire probability triggers. Switch between record and playback as you go.
+"panelMap": """ARRANGE is a seven-channel step sequencer with up to 128 stages. Each channel can record its input, hold a knob setting, quantize to semitones, or fire probability triggers, and you can switch between record and playback as you go.
 
 Transport:
 - STAGE: selects the stage. Its range follows END.
@@ -182,7 +182,7 @@ Context menu:
 
 • Live sampling: Punch REC in and out on a rhythm to catch snapshots of changing modulation.
 
-• Probability drums: Set some channels to Probability mode and patch them to drums. Program a chance for each stage.
+• Probability drums: Set some channels to Probability mode and patch them to drums, then program a chance for each stage.
 
 • Song structure: Set a long max length, clock FWD with a bar clock, and use the channels to change sections: transposition, mutes, effect sends."""
 },

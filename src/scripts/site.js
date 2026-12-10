@@ -88,7 +88,9 @@ function render(text, kind){
       out += html + "</ol>"; continue;
     }
     let i = 0;
-    if (lines.length > 1 && /:\s*$/.test(lines[0]) && !/^\s*-\s/.test(lines[0]) && lines[0].length < 90){
+    // A block's heading: a short first line ending in a colon, or one with no closing period that a list follows
+    const isItem = l => /^\s*-\s/.test(l);
+    if (lines.length > 1 && !isItem(lines[0]) && lines[0].length < 90 && (/:\s*$/.test(lines[0]) || (!/[.!?]\s*$/.test(lines[0]) && isItem(lines[1])))){
       out += `<h3>${esc(lines[0].replace(/:\s*$/,""))}</h3>`; i = 1;
     }
     const rest = lines.slice(i);
@@ -101,9 +103,11 @@ function render(text, kind){
       }
       out += html + (nest ? "</ul></li>" : "") + "</ul>";
     } else if (rest.length){
-      const para = rest.filter(l => !/^\s*-\s/.test(l)), ul = rest.filter(l => /^\s*-\s/.test(l)).map(l => l.replace(/^\s*-\s*/,""));
-      if (para.length) out += `<p>${para.map(inline).join("<br>")}</p>`;
-      if (ul.length) out += `<ul>${ul.map(t => `<li>${termSplit(t)}</li>`).join("")}</ul>`;
+      // prose and list items as they come: a run of prose a paragraph, a run of items a list
+      for (let k = 0; k < rest.length; ){
+        if (isItem(rest[k])){ const items = []; while (k < rest.length && isItem(rest[k])) items.push(rest[k++].replace(/^\s*-\s*/,"")); out += `<ul>${items.map(t => `<li>${termSplit(t)}</li>`).join("")}</ul>`; }
+        else { const para = []; while (k < rest.length && !isItem(rest[k])) para.push(rest[k++]); out += `<p>${para.map(inline).join("<br>")}</p>`; }
+      }
     }
   }
   return out;

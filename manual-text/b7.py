@@ -33,7 +33,7 @@ Pitch:
 - PITCH knob and V/oct input: ±4V around C4. A poly V/oct gives each voice its own ring.
 
 Tone (each with an attenuverter and CV):
-- SHAPE: how the nodes are tuned. Negative scatters them into a chaotic, cymbal-like cluster; positive spreads them evenly for a clearer metallic shimmer.
+- SHAPE: how the nodes are tuned. Negative scatters them into a chaotic, cymbal-like cluster, whereas positive spreads them evenly for a clearer metallic shimmer.
 - TEMPER: coupling between neighboring nodes. More coupling gives a more blended, sympathetic ring.
 - RESONANCE: feedback in the ring, which sets how long it rings.
 - OVERDRIVE: saturation after the nodes.
@@ -55,7 +55,7 @@ Context menu:
 3. Turn SHAPE to move between cymbal-like chaos and clear metal.
 4. Set the ring time with RESONANCE.
 5. Add TEMPER for a richer, more blended tone, and OVERDRIVE for grit.""",
-"patching": """• Metal percussion: Trigger it from a gate sequencer. SHAPE positive and moderate RESONANCE for bells, SHAPE negative for cymbals and hats.
+"patching": """• Metal percussion: Trigger it from a gate sequencer, with SHAPE positive and moderate RESONANCE for bells, or SHAPE negative for cymbals and hats.
 
 • Resonator: Patch drums or a plucked sound into IN and tune PITCH to the key of your track.
 
@@ -68,7 +68,7 @@ Context menu:
 
 "onion": {
 "tagline": "Eighteen sliders, eighteen outputs, and a LAYERS knob that turns each output into a poly stack.",
-"panelMap": """ONION is a bank of 18 sliders, each with its own output. The LAYERS knob makes every output polyphonic: each one carries its own slider plus the next ones in line, so a single cable can carry a whole stack of values. That's the onion, in layers.
+"panelMap": """ONION is a bank of 18 sliders, each with its own output. The LAYERS knob makes every output polyphonic, like the layers of an onion: each one carries its own slider plus the next ones in line, so a single cable can carry a whole stack of values.
 
 Controls:
 - −/+ and + switch: bipolar (−DEPTH to +DEPTH) or unipolar (0 to DEPTH). Switching moves the sliders so the voltages stay the same.
@@ -88,7 +88,7 @@ Controls:
 
 "strata": {
 "tagline": "A layered pitch sequencer with a drum-pattern heart. Rhythm, pitch, semitone and octave rows that each move at their own pace.",
-"panelMap": """STRATA is a step sequencer built in layers. A rhythm generator in the style of PICUS decides when notes happen. A row of eight pitch knobs decides what they are. A semitone row and an octave row add variation on top, each stepping at its own rate. Four complete layers can be stored and switched.
+"panelMap": """STRATA is a step sequencer built in layers. A rhythm generator in the style of PICUS decides when notes happen, and a row of eight pitch knobs decides what they are. A semitone row and an octave row add variation on top, each stepping at its own rate. Four complete layers can be stored and switched.
 
 Transport:
 - PATTERN LEN.: length of the beat pattern, 1–24, with CV.
@@ -97,10 +97,10 @@ Transport:
 
 Rhythm (top):
 - Pattern lights: up to 24 steps, each DON, KA or off. Click to change them.
-- Eight stages, each with − / + button pairs for BEATS and CYCLES, shown as two numbers. A stage plays BEATS beats over CYCLES clocks. 0 cycles skips the stage; 0 beats mutes it.
+- Eight stages, each with − / + button pairs for BEATS and CYCLES, shown as two numbers. A stage plays BEATS beats over CYCLES clocks. 0 cycles skips the stage, and 0 beats mutes it.
 
 Pitch:
-- STEP / STAGE switch (STAGE, HYBRID, STEP): how the pattern and pitches move. In STAGE mode the pattern advances once per stage; in HYBRID it advances on every beat; in STEP mode every beat also steps the pitch, with DON beats moving through the left four knobs and KA beats through the right four.
+- STEP / STAGE switch (STAGE, HYBRID, STEP): how the pattern and pitches move. In STAGE mode the pattern advances once per stage, in HYBRID it advances on every beat, and in STEP mode every beat also steps the pitch, with DON beats moving through the left four knobs and KA beats through the right four.
 - Eight pitch knobs, ±2V, in a left half and a right half, each with an on/off light.
 
 Semitone row:
@@ -152,12 +152,12 @@ Inputs:
 Sliders (each with a trim and CV input below):
 - CENTER: where the crossovers sit, tracked by V/OCT.
 - SPREAD: distance between the two crossover points.
-- GAP: negative overlaps the bands; positive leaves a gap of silence between them.
+- GAP: negative overlaps the bands, whereas positive leaves a gap of silence between them.
 - SHARP: filter steepness, from 1 to 8 stages.
 - RES.: a resonant peak at each crossover.
 - DRIVE: tanh saturation before the split.
 - WIDTH: offsets left against right on every slider whose button is lit.
-The buttons above the first six sliders choose which ones WIDTH affects. Several can be on at once.
+The buttons above the first six sliders choose which ones WIDTH affects, and several can be on at once.
 
 Band rows (LOW, MID, HIGH, MIX), each with:
 - Level knob, with trim and CV.
@@ -176,10 +176,10 @@ Context menu:
 
 • Envelope followers: Use the ENVELOPE outputs to drive VCAs, filters or reverb sends elsewhere. The low band makes a good kick follower.
 
-• Wide stereo: Light CENTER and raise WIDTH. Left and right crossovers move apart. Modulate WIDTH for movement.
+• Wide stereo: Light CENTER and raise WIDTH to move the left and right crossovers apart, and modulate WIDTH for movement.
 
 • Moving notches: Set GAP high and SHARP steep for two deep notches, and sweep CENTER with an LFO.
 
-• Resonant bass: Low CENTER, narrow SPREAD, RES. up, to pull a pitched sub out of a sound. Track it with V/OCT."""
+• Resonant bass: Low CENTER, narrow SPREAD, RES. up, to pull a pitched sub out of a sound, with V/OCT to track it."""
 },
 }

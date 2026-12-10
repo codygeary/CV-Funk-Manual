@@ -15,11 +15,11 @@ The panel is laid out in 16 areas, numbered in the two pictures below.
 
 2. Clock: CLOCK sets the tempo in BPM. BEATS sets how many clock pulses each stage lasts (1–99). When a clock is patched into CLOCK TRIG., the knob follows it.
 
-3. Transport: PLAY starts the sequence (blue). Shift-click PLAY to loop the current stage (yellow), which is handy for auditioning. RESET goes back to stage 1; REV and FWD move one stage. Each has an input.
+3. Transport: PLAY starts the sequence (blue). Shift-click PLAY to loop the current stage (yellow), which is handy for auditioning. RESET goes back to stage 1, and REV and FWD move one stage. Each has an input.
 
 4. Chord sequencer: STAGE picks the current stage and MAX sets how many there are. The display shows stage/max and the chord. Pick the root on the keyboard (the − and + buttons change octave) and the chord type with the 16 buttons: M, m, 7, M7, m7, 6, m6, 9, M9, m9, +9, sus2, sus4, 5, aug, dim. A mono V/OCT input sets the root. A poly V/OCT input replaces the chord, filling the six voices with its notes (copied as needed).
 
-5. Notes: shows the note on each of the six voices, with a scope of each voice's waveform. NOTE − and + move single voices up or down. Changing the root keeps your changes; choosing a new chord type resets them. With a poly V/OCT patched, the chord buttons are disabled and the NOTE offsets still work.
+5. Notes: shows the note on each of the six voices, with a scope of each voice's waveform. NOTE − and + move single voices up or down. Changing the root keeps your changes, whereas choosing a new chord type resets them. With a poly V/OCT patched, the chord buttons are disabled and the NOTE offsets still work.
 
 6. Beat programmer: X and 1/Y set a clock ratio for each voice, like a simple SYNCRO without rotation, swing or width. X at 0 silences that voice. The beats are stored per stage, so the rhythm can change with the sequence.
 
@@ -28,15 +28,15 @@ The panel is laid out in 16 areas, numbered in the two pictures below.
 [[fig:overview-b]]
 
 8. Modulation: a six-channel modulation bus related to HEX MOD.
-   - RATE x: cycles per stage. 1 is one cycle per stage; -2 is one cycle every two stages, down to -16. Between -1 and 1 it stays at 1, a wide landing pad for resyncing while you play.
-   - NODES: how the six channels are spread in phase, -3 to +3. 0 is unison; ±1 spaces them 60° apart (positive turns clockwise, negative counterclockwise); ±2 spaces them 120° apart, two copies of three; ±3 spaces them 180° apart, three copies of two opposed pairs.
+   - RATE x: cycles per stage. 1 is one cycle per stage, and -2 is one cycle every two stages, down to -16. Between -1 and 1 it stays at 1, a wide landing pad for resyncing while you play.
+   - NODES: how the six channels are spread in phase, -3 to +3. 0 is unison, and ±1 spaces them 60° apart (positive turns clockwise, negative counterclockwise). ±2 spaces them 120° apart as two copies of three, and ±3 spaces them 180° apart as three copies of two opposed pairs.
    - WONK: self-modulation of RATE and NODES, taken from the channel set by POS.
    - MOD. DEPTH: depth for all six channels.
    The bus restarts whenever a new note comes in, so repeated stages of the same chord play as a tie. With WONK past 0.5 the modulators run free.
 
 9. Oscillator: a six-voice stereo OUROS. SPREAD, OFFSET (with FM), FEEDBACK, PHASE, POS, MULTI and NODE work as on OUROS, each with an attenuverter fed by the modulation bus. The circular display shows the top voice in stereo.
 
-10. Mix: STEREO SPREAD pans the six voices from right-to-left through to left-to-right (it also sets the delay tap pans). PRESS compresses and saturates like PRESSED DUCK, with lights for the compression. GAIN sets the level into the delay; above 1 it drives the feedback harder, and its light shows distortion.
+10. Mix: STEREO SPREAD pans the six voices from right-to-left through to left-to-right (it also sets the delay tap pans). PRESS compresses and saturates like PRESSED DUCK, with lights for the compression. GAIN sets the level into the delay, and above 1 it drives the feedback harder while its light shows distortion.
 
 11. Delay FX: a small TRI DELAY with smooth fractional delay lines.
    - DELAY: master delay time, up to 36, 360 or 3600 ms depending on BUFFER SIZE.
@@ -72,21 +72,21 @@ Context menu
 - Save CPU: on by default. Turn it off for 8x supersampling and smoother envelopes.""",
 "basicUse": """1. Choose a chord: click a root on the keyboard and a chord type.
 2. Set a rhythm: give each voice a ratio with X and 1/Y.
-3. Shape the sound: envelopes with WIDTH, SLANT and CURVE; the oscillator with FEEDBACK, MULTI and NODE.
+3. Shape the sound: the envelopes with WIDTH, SLANT and CURVE, and the oscillator with FEEDBACK, MULTI and NODE.
 4. Record a sequence: turn on RECORD with NOTES (and BEATS or KNOBS if you like). Set each chord, then press FWD to move to the next stage.
 5. Press PLAY.
 6. Add space with the MIX and DELAY FX sections.""",
-"patching": """• Play from a keyboard: Set VCV MIDI-CV to 6-note polyphony and send its V/oct and gate through POLY MAP into V/OCT. Chords you play fill all six voices.
+"patching": """• Play from a keyboard: Set VCV MIDI-CV to 6-note polyphony and send its V/oct and gate through POLY MAP into V/OCT, and the chords you play fill all six voices.
 
 [[fig:unison]]
 
 • Several in unison: Run a few CHORD CASTERs from the same CLOCK TRIG. and RESET (VCV PUSH makes a handy sync button), with different OFFSET or SPREAD for a thick stereo stack.
 
-• Your own oscillator: Set EXT. to Maps to VCA and patch a poly oscillator in. You keep CHORD CASTER's rhythm, envelopes, mixer and delay.
+• Your own oscillator: Set EXT. to Maps to VCA and patch a poly oscillator in, keeping CHORD CASTER's rhythm, envelopes, mixer and delay.
 
 • Transposing by sequence: Set EXT. to Maps to V/Oct Offset and patch in a second sequencer.
 
-• Plucked strings: BUFFER SIZE 36, REVERB high, short DELAY. The delay becomes a Karplus-Strong resonator.
+• Plucked strings: BUFFER SIZE 36, REVERB high and a short DELAY turn the delay into a Karplus-Strong resonator.
 
 • Strummed chords: Turn on STRUM and set NODES to ±1, so the six envelopes fire one after another every stage.""",
 "figures": [
@@ -97,7 +97,7 @@ Context menu
 },
 
 "poly-map": {
-"tagline": "Turns a poly MIDI signal into just the notes you're holding, ready for CHORD CASTER.",
+"tagline": "Turns a poly MIDI signal into only the notes you're holding, ready for CHORD CASTER.",
 "panelMap": """POLY MAP connects polyphonic MIDI to CHORD CASTER. It reads a poly gate to see which notes are held and outputs only those pitches. The output's channel count changes with the number of notes, and CHORD CASTER spreads them across its six voices.
 
 - POLY V/OCT IN: the poly pitches.

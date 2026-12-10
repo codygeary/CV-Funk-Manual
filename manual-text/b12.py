@@ -1,7 +1,7 @@
 MODULES = {
 "dunes": {
 "tagline": "Two function generators that rise, fall and wait. With curve shaping, phase gates, and MIN, SUM and MAX of both.",
-"panelMap": """DUNES is two function generators, I and II, mirrored on either side of a shared center. Each one rises, falls, then waits before it can go again, so the rest between shapes is part of the rhythm. The center combines the two into MIN, SUM and MAX, with a meter to watch them. All inputs are polyphonic.
+"panelMap": """DUNES is two function generators, I and II, mirrored on either side of a shared center. Each one rises, falls, then waits before it can go again, so the rest between shapes is part of the rhythm. The center combines the two into MIN, SUM and MAX, with a meter to watch them, and all its inputs are polyphonic.
 
 Each side
 - RANGE switch: Slow (0.4 s to 6.8 min), Mid (10 ms to 10 s, the default) or Fast (0.4 ms to 410 ms).
@@ -27,7 +27,7 @@ Outputs (bottom row)
 
 Context menu
 - Gate Comparator: the threshold for the GATE inputs, in volts.
-- Cycle I Jack and Cycle II Jack: Toggle Mode. By default the CYCLE inputs loop only while high; in toggle mode each gate flips looping on or off.""",
+- Cycle I Jack and Cycle II Jack: Toggle Mode. By default the CYCLE inputs loop only while high, whereas in toggle mode each gate flips looping on or off.""",
 "basicUse": """1. Choose a RANGE for each side.
 2. Set RISE, FALL and WAIT.
 3. Shape the stages with GROW and DECAY.
@@ -37,7 +37,7 @@ Context menu
 
 • Related pair: Trigger both sides together with different GROW and DECAY. Send MAX to a filter and MIN to a VCA.
 
-• LFOs with rests: CYCLE on, with some WAIT. The pause between shapes becomes part of the rhythm.
+• LFOs with rests: With CYCLE on and some WAIT, the pause between shapes becomes part of the rhythm.
 
 • Chains: Patch WAIT I into TRIG II and WAIT II into TRIG I so the two sides take turns.
 
@@ -137,7 +137,7 @@ Context menu
 4. Pick shapes with WAVE SHAPE and the WAVE SET knob.
 5. Turn layers on and off to thin or thicken the line.
 6. Take MIX OUT into a quantizer, such as MIRAGE.""",
-"patching": """• Melody for MIRAGE: MIX OUT into MIRAGE's CV input. Slow ratios give wandering lines that stay in key.
+"patching": """• Melody for MIRAGE: MIX OUT into MIRAGE's CV input, where slow ratios give wandering lines that stay in key.
 
 • Four related LFOs: Use the layer outputs on their own, with different ratios.
 
@@ -176,7 +176,7 @@ Context menu
 3. Set FADE.
 4. Send triggers to TRIG for new routings.
 5. Hold a routing you like with HOLD.""",
-"patching": """• Changing effects sends: Dry sources and effect returns into the inputs; each trigger makes a new mix.
+"patching": """• Changing effects sends: Dry sources and effect returns into the inputs, so each trigger makes a new mix.
 
 • Slowly morphing textures: Several oscillators or noise voices in, long FADE, occasional triggers.
 
@@ -232,11 +232,11 @@ Context menu
 
 • DRIFTS into MIRAGE: DRIFTS' MIX OUT into CV for wandering lines that always fit the chord.
 
-• Natural phrasing: VEL. into an envelope's level. Chord tones land hard, passing notes are softer.
+• Natural phrasing: VEL. into an envelope's level makes chord tones land hard and passing notes softer.
 
 • A second voice: TENSION into another oscillator for a line that always uses the full scale.
 
-• Tension as modulation: Turn on Delta as modulation and send DELTA to a filter. It opens when the melody pushes against the scale.
+• Tension as modulation: Turn on Delta as modulation and send DELTA to a filter, which opens when the melody pushes against the scale.
 
 • Just chords: MODE on JUST with Adaptive tuning on. As EXPRESSION rises, the chord itself settles into pure intervals."""
 },

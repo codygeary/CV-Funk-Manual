@@ -1,13 +1,13 @@
 MODULES = {
 "magnets": {
 "tagline": "A magnetic spin lattice you can play with. 24 outputs read the average spin of each zone.",
-"panelMap": """MAGNETS, how do they work? This module runs a small magnetic spin-lattice simulation. Every light is one spin, flipping between up and down. Each spin is pulled toward the way its neighbors point and shaken up by temperature. The 24 outputs report the average spin in each zone of the grid, so you get 24 related, slowly shifting CVs.
+"panelMap": """MAGNETS, how do they work? This module runs a small magnetic spin-lattice simulation in which every light is one spin, flipping between up and down. Each spin is pulled toward the way its neighbors point and shaken up by temperature. The 24 outputs report the average spin in each zone of the grid, so you get 24 related, slowly shifting CVs.
 
 Controls (each with an attenuverter and CV input):
 - TEMP: temperature. Cold and the lattice freezes into big stable regions. Hot and the spins flip constantly.
 - POLARITY: pushes all the spins toward up or down, making them more likely to line up that way as they update.
 - RATE: time between simulation updates, 0.15–2 ms. Faster updates use more CPU.
-- INTERACT: how strongly each spin follows its neighbors. Low lets the lattice flow; high can trap it in a state.
+- INTERACT: how strongly each spin follows its neighbors. Low lets the lattice flow, whereas high can trap it in a state.
 
 Jacks:
 - TAPE HEAD: sets the spins of the central square, and adds to POLARITY across the whole lattice. Write a signal into the middle and watch it spread.
@@ -22,7 +22,7 @@ Context menu:
 4. Use POLARITY to lean the whole lattice one way.
 5. Press RESET to scramble it and start again.
 6. Patch any of the 24 outputs as CV. Neighboring outputs move together.""",
-"patching": """• Connected motion: Send neighboring outputs to related parameters, like a filter's cutoff and resonance, or the pans of two voices. They move in a way that feels physically linked.
+"patching": """• Connected motion: Send neighboring outputs to related parameters, like a filter's cutoff and resonance, or the pans of two voices, so they move in a way that feels physically linked.
 
 • Swells: Patch a slow LFO into POLARITY. The whole lattice tips toward positive, then negative, taking all 24 outputs with it.
 
@@ -35,7 +35,7 @@ Context menu:
 
 "ouros": {
 "tagline": "A stereo phase-feedback oscillator, shown on a circular display. Like the ouroboros, it feeds on its own tail.",
-"panelMap": """OUROS is a stereo oscillator named after the ouroboros, the snake that eats its own tail. Two oscillators circle each other on a polar display. A second phase oscillator, fed back into the first, bends its waveform. NODE moves the phase relationship between unison, two groups, three groups and back. FEEDBACK sets how hard the snake bites.
+"panelMap": """OUROS is a stereo oscillator named after the ouroboros, the snake that eats its own tail. Two oscillators circle each other on a polar display. A second phase oscillator, fed back into the first, bends its waveform. NODE moves the phase relationship between unison, two groups, three groups and back, and FEEDBACK sets how hard the snake bites.
 
 Pitch:
 - V/OCT knob and input: frequency, across 8 octaves. A polyphonic V/OCT turns on polyphony for the module and every CV input.
@@ -71,9 +71,9 @@ Context menu:
 
 5. Load a preset:
    - Right-click › Presets for classic waveforms, instruments and shapes. Use SYNC or its button to realign the phases after loading.""",
-"patching": """• Classic waveforms: The default is a sine. The presets also give rounded saw, square and triangle. They're built additively, so they lack the very top harmonics, but they sound nice unfiltered.
+"patching": """• Classic waveforms: The default is a sine, and the presets also give rounded saw, square and triangle. They're built additively, so they lack the very top harmonics, but they sound nice unfiltered.
 
-• Instruments: Presets approximate piano, electric piano, violin, saxophone, flute, marimba and glass harp. Whole-number MULTIPLY values keep them harmonic.
+• Instruments: Presets approximate piano, electric piano, violin, saxophone, flute, marimba and glass harp, and whole-number MULTIPLY values keep them harmonic.
 
 • Shapes: The shape presets (Aardvark, Bunny, Butterfly, Rubber Ducky and more) all use whole-number MULTIPLY with SPREAD at zero. Nudge them slightly off for animated timbres and stereo movement.
 
@@ -87,7 +87,7 @@ Context menu:
 "technical": True,
 "extra": """Technical notes
 
-How does phase-feedback distortion work? The oscillator's phase isn't fixed. A portion of another oscillator's output is fed back to push its phase around. Like the ouroboros, it feeds on itself. Each cycle the phase is shifted a little off its ideal position, so the waveform bends and skews. The result is a sine-like signal whose harmonics and shape depend on the feedback depth: the more feedback, the more distortion.
+How does phase-feedback distortion work? The oscillator's phase isn't fixed: a portion of another oscillator's output is fed back to push its phase around, so like the ouroboros, it feeds on itself. Each cycle the phase is shifted a little off its ideal position, so the waveform bends and skews. The result is a sine-like signal whose harmonics and shape depend on the feedback depth: the more feedback, the more distortion.
 
 [[fig:feedback]]
 
@@ -117,7 +117,7 @@ Master (each with an attenuverter and CV):
 - DUCK: how far the SIDE signal ducks the main mix.
 - PRESS: compression of the main mix. The lights show how much is being applied.
 - FEED: extra gain after the compressor, up to 11x, for pushing the saturation into distortion. The lights show how much clipping is happening.
-- LEVEL: master level, up to 2x. At 1x the mix saturates at 5V; at 2x, at 10V.
+- LEVEL: master level, up to 2x. At 1x the mix saturates at 5V, and at 2x it saturates at 10V.
 - L / R: stereo outputs.
 
 Context menu:
@@ -129,13 +129,13 @@ Context menu:
 2. Set levels with the sliders. Use PAN to place each channel.
 3. Turn up DUCK to make room for the sidechain. You can duck from the SIDE signal itself, or patch an envelope into the DUCK CV.
 4. Add PRESS to glue the mix together. Fully compressed, the mix fills the whole range set by LEVEL, with tanh saturation.
-5. Add FEED for drive and crunch. At extreme settings it will alias audibly; supersampling helps.
+5. Add FEED for drive and crunch. At extreme settings it will alias audibly, and supersampling helps.
 6. Set LEVEL for the output.""",
 "patching": """• Plain mixer: Leave PRESS and FEED at zero.
 
-• Sidechain pump: Kick into SIDE, bass and pads into the main channels. Set DUCK to taste. Turn on Muted Sidechain still Ducks and mute SIDE if you want the pump without hearing the kick.
+• Sidechain pump: Kick into SIDE, bass and pads into the main channels, DUCK to taste. Turn on Muted Sidechain still Ducks and mute SIDE if you want the pump without hearing the kick.
 
-• Chained ducking: Patch one PRESSED DUCK's output into the SIDE of the next. Duck the kick into the snare in the first, then the drum mix into the music in the second. Balance the DUCK levels carefully.
+• Chained ducking: Patch one PRESSED DUCK's output into the SIDE of the next. Duck the kick into the snare in the first, then the drum mix into the music in the second, balancing the DUCK levels carefully.
 
 • Performance mutes: Bring channels in and out with the clickless mutes. The compressor keeps the overall level steady as channels come and go.
 
@@ -147,7 +147,7 @@ Context menu:
 "panelMap": """FLOWER PATCH draws your audio as a field of flowers. Each column of the display is one note of the 12-tone scale (C to B), and each row is an octave. The signal is drawn in polar form around each flower, with the period set by that flower's note, so each one shows how your audio lines up with that pitch. An FFT measures how much of each note is in the signal, and FLOWER PATCH also sends the strongest peaks out as V/oct.
 
 Controls (each with an attenuverter and CV input):
-- HUE: color of the display. Left gives monotone, desaturated colors; the middle gives white with the FFT peaks in color; right gives a colored background with the peaks highlighted.
+- HUE: color of the display. Left gives monotone, desaturated colors, the middle gives white with the FFT peaks in color, and right gives a colored background with the peaks highlighted.
 - FILL: how much the shapes are filled in.
 - FLOWER: morphs the shapes from rings into flowers.
 - POWER: scales the shapes by the FFT result, positively or negatively, so loud notes grow (or shrink).
@@ -183,7 +183,7 @@ Master clock:
 - RESET: restarts and resyncs every channel. Also has a button.
 
 Shaping (each with an attenuverter and CV input):
-- SWING: ±99%. Swing runs over two master clock beats and speeds the clock up and slows it down along a cosine. At 50% the clock swings between 1.5x and 0.5x speed. It's more like rubato than a classic shuffle; for a traditional feel, run the master clock at half tempo and use a x2 channel.
+- SWING: ±99%. Swing runs over two master clock beats and speeds the clock up and slows it down along a cosine. At 50% the clock swings between 1.5x and 0.5x speed. It's more like rubato than a classic shuffle, so for a traditional feel, run the master clock at half tempo and use a x2 channel.
 - ROTATE: rotates the ratios across the outputs. The triangle on the display marks where row 1 is.
 - WIDTH: gate width, 50% by default. Each output compares a ramp against WIDTH, so with swing on, the gates come out uneven.
 
@@ -202,15 +202,15 @@ Context menu:
 2. Set a ratio for each row with X and 1/Y.
 3. Patch the OUT and INV jacks to drums, sequencers and envelopes.
 4. Add FILL to a row with its button or gate input for extra beats.
-5. Turn ROTATE to move the ratios between outputs. The X and 1/Y knobs follow the rotation; the FILL inputs stay with their row.
+5. Turn ROTATE to move the ratios between outputs. The X and 1/Y knobs follow the rotation, whereas the FILL inputs stay with their row.
 6. Add SWING for a pushed-and-pulled feel.""",
-"patching": """• Tap tempo: Patch VCV Push into EXT CLOCK. The button becomes a tap tempo.
+"patching": """• Tap tempo: Patch VCV Push into EXT CLOCK to turn its button into a tap tempo.
 
 • Fills: Set one of the bottom rows to a long division and patch its INV output into a drum row's FILL input. Patch another long division into the FILL CV so the fill size changes too.
 
 • Synth pad: Turn on Clock CV as V/oct and patch a pitch into the CLOCK input. Set the rows to harmonic ratios like 1:1, 2:1, 3:1, 4:1, 6:1, 8:1. Mix the outputs in a mixer that can handle DC, like PRESSED DUCK, and shape the levels with ENVELOPE ARRAY.
 
-• Muting rows by rotation: Set X to 0 on some rows. As ROTATE moves, different rows drop out.
+• Muting rows by rotation: Set X to 0 on some rows, and different rows drop out as ROTATE moves.
 
 • Swing and phasors: In Phasor Mode, patch the outputs into SIGNALS to watch swing bend the ramps.
 
@@ -246,7 +246,7 @@ Context menu:
 
 • Submixes: Patch OUT 3 and OUT 9 to get two separate mixes, rows 1–3 and rows 4–9.
 
-• One knob for everything: Turn on Row 1 as Master VCA and patch an envelope into row 1. All eight other rows follow it.""",
+• One knob for everything: Turn on Row 1 as Master VCA and patch an envelope into row 1, and all eight other rows follow it.""",
 "figures": [
   {"id": "master-vca", "src": "/figures/nona/master-vca.png", "caption": "With Row 1 as Master VCA on, a curved line marks row 1 as the VCA for the rows below.", "section": "panelMap"}
 ]

@@ -74,9 +74,9 @@ Context menu:
 6. Turn up POLY to play several layers in parallel.""",
 "patching": """• Song sections: Write a different phrase on each layer. Clock X and Y for the melody and advance Z each section.
 
-• Four-voice harmony: Set POLY to 4 and send OUTPUT to a poly oscillator. Each layer is one voice.
+• Four-voice harmony: Set POLY to 4 and send OUTPUT to a poly oscillator, so each layer plays one voice.
 
-• Stretchable patterns: Modulate RANGE slowly. The melody keeps its shape but its intervals grow and shrink.
+• Stretchable patterns: Modulate RANGE slowly, and the melody keeps its shape while its intervals grow and shrink.
 
 • Controlled wandering: Trigger RANDOM occasionally between regular clocks to jump to somewhere new in the cube."""
 },
@@ -118,7 +118,7 @@ Context menu:
 4. Patch RESET to replay the same gene from the start.""",
 "patching": """• Four-piece kit: A to kick, T to snare, C to closed hat, G to open hat. Use fixed letters for the backbone and wildcards to vary the fills.
 
-• Long and short gates: Patterns with runs (AAAA) make long gates; alternating patterns (ATATAT) keep W high. Use the pattern outputs for accents and structure.
+• Long and short gates: Patterns with runs (AAAA) make long gates, whereas alternating patterns (ATATAT) keep W high. Use the pattern outputs for accents and structure.
 
 • Melodies: Send DNA into a quantizer and set the base voltages to the notes you want.
 
@@ -140,7 +140,7 @@ Stages (seven rows):
 - SELECT: jumps to that stage when the current one ends.
 - BEATS (− / +): beats to play in the stage. 0 mutes the stage.
 - CYCLES (− / +): length of the stage in clock cycles. 0 turns the stage off, so it's skipped.
-- The display shows each stage as BEATS:CYCLES. 2:1 plays two beats in one clock cycle; 3:4 plays three beats spread over four cycles.
+- The display shows each stage as BEATS:CYCLES. 2:1 plays two beats in one clock cycle, and 3:4 plays three beats spread over four cycles.
 
 Transport:
 - Mode switch: O (off), I (on), or 1 (one-shot, which switches itself off at the end of the cycle).
@@ -231,7 +231,7 @@ Context menu:
 5. Use SHIFT to transpose the voicing.""",
 "patching": """• Strummed guitar: Send outputs 1–6 to six plucked voices and trigger them one after another, for example from IMPULSE CONTROLLER.
 
-• Moving in space: Pan each output to a different place. Each trigger moves the notes between positions.
+• Moving in space: Pan each output to a different place, and each trigger moves the notes between positions.
 
 • Chord progressions: Sequence NOTE and CHORD from a sequencer, and use TRIG on every beat to keep the voicing alive.
 

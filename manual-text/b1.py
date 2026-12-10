@@ -3,7 +3,7 @@ MODULES = {
 "tagline": "A comparator and a stepper in one. Walks a voltage up and down inside a window you set.",
 "panelMap": """STEPS pairs a window comparator with a stepper. The stepper adds a fixed STEP to its output every time it's triggered, and the comparator watches whether that voltage has left the window set by BIAS and RANGE. Use it to build fixed-interval scales of any width, count steps, or make rhythms out of the window crossings.
 
-The top half is the comparator. The bottom half is the stepper. With nothing patched into the comparator IN, the two halves are wired together: the stepper's output feeds the comparator, and the comparator's gates push the stepper back into the window when it walks out.
+The top half is the comparator and the bottom half is the stepper. With nothing patched into the comparator IN, the two halves are wired together: the stepper's output feeds the comparator, and the comparator's gates push the stepper back into the window when it walks out.
 
 [[fig:normals]]
 
@@ -21,7 +21,7 @@ Stepper:
 - INVERT STEP: a gate here flips the sign of STEP + IN, so the stepper walks the other way.
 - OUT (bottom right): the stepper voltage.
 
-Lights: the column shows where the stepper sits in the window, in 10% steps. The larger light flashes on each step or reset.
+Lights: the column shows where the stepper sits in the window, in 10% steps, and the larger light flashes on each step or reset.
 
 How the normal works: when the stepper walks out of the window, the comparator gates add ±RANGE back into the next step. The correction lands one step late, which is where a lot of the module's variation comes from.
 
@@ -33,7 +33,7 @@ Context menu:
    - BIAS places the center, RANGE sets the width.
 
 2. Set the step:
-   - Turn STEP to the interval you want. At 1/12V per step you're walking semitones; turn on 12-EDO quantization to keep them exact.
+   - Turn STEP to the interval you want. At 1/12V per step you're walking semitones, and 12-EDO quantization keeps them exact.
 
 3. Step it:
    - Patch a clock to TRIG. Patch a slower clock to RESET to start the walk over.
@@ -46,9 +46,9 @@ Context menu:
    - Patch something into the comparator IN to use the comparator and stepper as two separate tools.""",
 "patching": """• Counting: The ratio of RANGE to STEP sets how many steps fit in the window. With RANGE at 4V and STEP at 1V, a comparator gate fires once every four steps.
 
-• Shifting rhythms: Modulate STEP with an LFO and take the OUT + and OUT − gates as clock divisions. As the step size drifts, the divisions change.
+• Shifting rhythms: Modulate STEP with an LFO and take the OUT + and OUT − gates as clock divisions, and the divisions change as the step size drifts.
 
-• Melodic walks: Patch the stepper OUT to an oscillator's V/oct. Turn on quantization for in-tune intervals.
+• Melodic walks: Patch the stepper OUT to an oscillator's V/oct, with quantization on for in-tune intervals.
 
 • Sequence the phrase, not the notes: Drive BIAS, RANGE and STEP from a slow sequencer. Each stage sets up a new walk, so you're sequencing contour and phrasing instead of single notes.
 
@@ -62,7 +62,7 @@ Context menu:
 
 "envelope-array": {
 "tagline": "Six related envelopes from one set of controls. Set the first and last, and the four in between fill in.",
-"panelMap": """ENVELOPE ARRAY generates six envelopes that belong together. You set the width of the first and last, and the four in between take evenly spaced widths. SLANT and CURVE shape all six at once. Each channel has its own trigger input and an end-of-cycle gate, so the module is easy to self-patch into LFOs, chains and loops.
+"panelMap": """ENVELOPE ARRAY generates six envelopes that belong together. You set the width of the first and last, the four in between take evenly spaced widths, and SLANT and CURVE shape all six at once. Each channel has its own trigger input and an end-of-cycle gate, so the module is easy to self-patch into LFOs, chains and loops.
 
 Controls:
 - FIRST WIDTH: cycle time of channel 1. CV can push it beyond the knob's range.
@@ -104,7 +104,7 @@ Context menu:
 
 [[fig:six-lfos]]
 
-• Chained envelopes: Patch GATE 1 into input 2, GATE 2 into input 3, and so on. Each envelope starts the next. Patch GATE 6 back into input 1 to loop the whole chain. Use the envelope outputs to modulate the module's own controls for patterns that keep changing.
+• Chained envelopes: Patch GATE 1 into input 2, GATE 2 into input 3, and so on, so each envelope starts the next. Patch GATE 6 back into input 1 to loop the whole chain. Use the envelope outputs to modulate the module's own controls for patterns that keep changing.
 
 [[fig:chain]]
 
@@ -159,9 +159,9 @@ Context menu:
 
 [[fig:slew]]
 
-• Fixed root: Reset so the bottom output plays the step you want as your root. Switch between Circle, Star, CW and CCW as much as you like; the bottom output stays put.
+• Fixed root: Reset so the bottom output plays the step you want as your root. Switch between Circle, Star, CW and CCW as much as you like, and the bottom output stays put.
 
-• Five-channel fader: Set knob I to +5V and the rest to 0V. Patch each output to a mixer channel's level and set SLEW to 1. Each slow trigger crossfades to the next channel. Good for moving between soundscapes.
+• Five-channel fader: Set knob I to +5V and the rest to 0V. Patch each output to a mixer channel's level and set SLEW to 1. Each slow trigger crossfades to the next channel, for moving between soundscapes.
 
 [[fig:fader]]""",
 "figures": [

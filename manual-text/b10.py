@@ -5,7 +5,7 @@ MODULES = {
 
 Oscillators I and II (each)
 - V/OCT knob and input. A polyphonic V/OCT turns on polyphony for the whole module and every CV input.
-- FM knob and input: linear FM, added to V/OCT. The FM inputs are normalled so each oscillator modulates the other; patching a cable breaks the normal. Exponential FM and depth options are in the context menu.
+- FM knob and input: linear FM, added to V/OCT. The FM inputs are normalled so each oscillator modulates the other, and patching a cable breaks the normal. Exponential FM and depth options are in the context menu.
 - LOCK: hard-syncs this oscillator to the other one.
 - SYNC input: hard-syncs on a rising zero crossing.
 - LFO button (oscillator II): LFO mode, where 0V is 1 Hz.
@@ -30,7 +30,7 @@ Display
 Mixer (sliders, each with an attenuverter and CV)
 - MOD/MIX: from a plain mix of I and II to the cross-modulated sound.
 - XFM: cross-FM amount. Which oscillator it modulates is set in the context menu.
-- RING/AM: ring modulation to AM. In AM you hear the carrier; in ring modulation only the sidebands. The difference can be subtle, but it's lovely when the oscillators are tuned to an interval.
+- RING/AM: ring modulation to AM. In AM you hear the carrier, whereas in ring modulation you hear only the sidebands. The difference can be subtle, but it's lovely when the oscillators are tuned to an interval.
 - SYM: DC offset before the wavefolder.
 - FOLD: wavefolding. At the top it turns into saturation.
 - PINK/WHITE: noise color.
@@ -51,7 +51,7 @@ Context menu
 
 Technical notes
 
-How does phase-feedback distortion work? The oscillator's phase isn't fixed. A portion of another oscillator's output is fed back to push it around, like the ouroboros eating its own tail. Each cycle the phase lands a little off its ideal position, so the waveform bends and skews. The more feedback, the more distortion.
+How does phase-feedback distortion work? The oscillator's phase isn't fixed: a portion of another oscillator's output is fed back to push it around, like the ouroboros eating its own tail. Each cycle the phase lands a little off its ideal position, so the waveform bends and skews, and the more feedback, the more distortion.
 
 [[fig:feedback]]
 
@@ -75,13 +75,13 @@ The RATIO mapping: RATIO scales the phase oscillator against the main one, much 
 
 6. Make it a voice:
    - VOLUME is up by default, so SYZYGY works as an oscillator. Set it to 0 and patch an envelope into VOLUME and it becomes a complete polyphonic synth voice.""",
-"patching": """• Plucks from a drone: Set up a drone with moderate FEEDBACK and NODE, then send an envelope to FOLD. Each hit gives a short burst of folded harmonics.
+"patching": """• Plucks from a drone: Set up a drone with moderate FEEDBACK and NODE, then send an envelope to FOLD so each hit gives a short burst of folded harmonics.
 
 • Bells and glass: Tune the oscillators to an interval and morph RING/AM.
 
 • Cross-FM motion: Leave the FM normals in and sweep XFM.
 
-• Wild drums and effects: Set XFM Mode to Both and push XFM for screaming or bubbling sounds. Great for sculpting percussion.
+• Wild drums and effects: Set XFM Mode to Both and push XFM for screaming or bubbling sounds, great for sculpting percussion.
 
 • Stereo snap: Set SPREAD moderately wide and press ALIGN at the start of each phrase.
 
@@ -135,19 +135,19 @@ Context menu
 5. Send a gate into ALIGN to pull them together, and release it to let them spread out again.""",
 "patching": """• Sixteen-lane mod bus: Patch neighboring outputs to related parameters (filter cutoffs, pans, wavefolders) for motion that feels connected.
 
-• Phase collapse: Moderate WONK, and a gate into ALIGN every 4 or 8 bars. Everything sweeps into unison and back.
+• Phase collapse: With moderate WONK and a gate into ALIGN every 4 or 8 bars, everything sweeps into unison and back.
 
-• Rotating wheel: NODES at 1 and a slow RATE X. The sixteen channels turn like a modulation wheel.
+• Rotating wheel: With NODES at 1 and a slow RATE X, the sixteen channels turn like a modulation wheel.
 
 • Poly groups: Set Output polyphony so each jack carries a group of channels for poly voices.""",
 "figures": [
-  {"id": "align", "src": "/figures/super-wonk/align.png", "caption": "ALIGN: on a rising gate the channels fade into alignment; on a falling gate they fade back to their NODES positions. Shown at three WONK settings.", "section": "panelMap"}
+  {"id": "align", "src": "/figures/super-wonk/align.png", "caption": "ALIGN: on a rising gate the channels fade into alignment, and on a falling gate they fade back to their NODES positions. Shown at three WONK settings.", "section": "panelMap"}
 ]
 },
 
 "envelope-city": {
 "tagline": "Sixteen related envelopes. Set the first and last, and fourteen more fill in between.",
-"panelMap": """ENVELOPE CITY is ENVELOPE ARRAY grown into a city: sixteen envelopes that belong together. Set the width, slant and curve of the first and the last; the fourteen in between fill in. Each channel has its own trigger, button and end-of-cycle gate, so it's built for self-patching, and it can run itself as an oscillator.
+"panelMap": """ENVELOPE CITY is ENVELOPE ARRAY grown into a city: sixteen envelopes that belong together. Set the width, slant and curve of the first and the last, and the fourteen in between fill in. Each channel has its own trigger, button and end-of-cycle gate, so it's built for self-patching, and it can run itself as an oscillator.
 
 FIRST (left) and LAST (right), each with attenuverter and CV
 - WIDTH: cycle time of channel 1 (FIRST) or channel 16 (LAST), in seconds.
@@ -182,7 +182,7 @@ Context menu
 
 • Chains: Patch GATE N into input N+1 to build long chains of envelopes without a clock.
 
-• LFOs: With short widths, patch a GATE back into its own input. The envelope cycles on its own.
+• LFOs: With short widths, patch a GATE back into its own input so the envelope cycles on its own.
 
 • Random fills: Turn on Trigger Probability and set some channels to 60–80% for drum patterns that vary from one trigger.
 
@@ -205,7 +205,7 @@ Transport
 - BACK / FWD: step backwards or forwards, with buttons and inputs. Clock FWD to play.
 - RESET: back to stage 1.
 
-Display: the top shows the stage and length, with a white dot for progress. The column shows each channel's voltage, note or probability.
+Display: the top shows the stage and length, with a white dot for progress, and the column shows each channel's voltage, note or probability.
 
 Channels (16)
 - IN: overrides the knob. A poly input spreads downward across the channels.
