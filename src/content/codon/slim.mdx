@@ -3,7 +3,7 @@ title: Codon Slim
 group: Codon Slim
 order: 700
 module: slim
-summary: "Codon's instruments and effects in 16 HP, played from its jacks: what it has, how its jacks play its two channels, and what it leaves out."
+summary: "Codon's instruments and effects in 16 HP, played from its jacks: what it has, how its jacks play its two channels, its CLOCK jack, and what it leaves out."
 hue: copper
 figures:
   - name: slim-start
@@ -26,11 +26,11 @@ Its channels play from its V/OCT and GATE jacks rather than a sequencer of its o
 |---|---|
 | **The screen** | an upright screen: a picture at the top and eight rows under it, each row a setting |
 | **The row buttons** | a lit button level with each row: a tap puts CODER on that row, and a hold does the row's toggle |
-| **CODER** | its one encoder: it turns the row it is on, or the page's own setting |
-| **I/II** | picks the channel the pages set, and lights its lamp |
+| **I/II** | over the row buttons: picks the channel the pages set, and lights its lamp |
+| **MEMORY** | at the top of the pad: the patch slots, the row buttons being the slots |
 | **The page buttons** | VOICES, MODEL, ENV, LFO, HARMONY, QUANT, FX and MIXER, each pressed again for the page's next view |
-| **MEMORY** | the patch slots, the row buttons being the slots |
-| **The jacks** | V/OCT I, GATE I, V/OCT II and GATE II for the notes, EXT, FM, MOD1 and MOD2 in, and L and R out |
+| **CODER** | its one encoder, under the pad: it turns the row it is on, or the page's own setting |
+| **The jacks** | two rows along the top: FM, MOD, CLOCK, and L and R out in their box, then V/OCT I, GATE I, V/OCT II, GATE II and EXT |
 
 [Rows and CODER](../slim-playing/) explains how the screen, the row buttons and CODER work together, and [The Slim's pages](../slim-pages/) goes through each page.
 
@@ -51,8 +51,23 @@ With both patched, both channels play their jacks and Harmony rests.
 
 The envelopes follow each channel's gate, its own GATE jack or the other channel's as ENV's trigger says, because the Slim has no clock of its own.
 
+## The CLOCK jack
+
+So that the Slim can follow a larger patch, a clock on its **CLOCK** jack sets a beat for the parts that move in time.
+Unpatched, the LFO and Tri-Delay run free, and patched, their modes come back on CODER, as ENV's mode is.
+The LFO's mode is where it starts over (Free, Each note or Each bar), and Tri-Delay's is its time (Free, Clocked or Triplets), each on the clock's beat.
+With **CLOCK** patched and no GATE jack patched, both channels play on the clock, each at its own rate from ÷4 to ×4, so Harmony walks on the clock with no gate from outside.
+On **HARMONY**, CODER on the page sets that rate for the channel in focus, and both channels start on ×1.
+
+## Mounted upside down
+
+So that the Slim can hang turned over in a case, with its row buttons to the left of the screen, right-click it and choose **Mounted upside down**.
+The screen then lays its rows out the other way round: the rows on top, level with their buttons, and the picture at the foot.
+Each row's value stands on its left, by its button, and its name on its right, while the top row button is still row 1 and each page button keeps its page.
+In VCV Rack the panel turns over too, every name upright, and on the MetaModule the Slim stays upright.
+
 ## What it leaves out
 
-The Slim has no sequencer pages, no clock and no song: Notes, Interval, Picus, Pulse, CHORD's progressions and SONG are Codon's alone.
+The Slim has no sequencer pages, no clock of its own and no song: Notes, Interval, Picus, Pulse, CHORD's progressions and SONG are Codon's alone.
 Its one chord, which Harmony and the Quantizer follow, is set on its QUANT page.
 Everything else sounds the same on both modules, so the pages on [the instruments](../instruments/) and [the effects](../chain/) are the Slim's as well.

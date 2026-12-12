@@ -16,7 +16,7 @@ const P = panel as { w: number; h: number; controls: Control[] };
 const H = help as { byName: Record<string, Help>; byKind: Record<string, Help> };
 const HU = hues as Record<string, string>;
 const pages = new Set((await getCollection('codon')).map((p) => p.slug));
-const helpOf = (c: Control) => H.byName[c.name] ?? H.byKind[c.kind] ?? { job: '' };
+const helpOf = (c: Control) => (c.kind === 'jack' ? H.byName[`${c.name} jack`] : undefined) ?? H.byName[c.name] ?? H.byKind[c.kind] ?? { job: '' };   // (a jack named as a button, CLOCK: its own entry)
 const hrefOf = (c: Control) => { const p = helpOf(c).page; return p && pages.has(p) ? `${base}codon/${p}/` : null; };
 const label = (c: Control) => (c.kind === 'slider' || c.kind === 'step' ? c.name : c.kind === 'key' ? `Key ${c.name}` : c.name);
 const hueOf = (c: Control) => HU[c.name.toLowerCase().replace(/[^a-z]/g, '')] ?? HU.copper;

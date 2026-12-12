@@ -2,13 +2,13 @@
 title: SOURCE
 group: Sequence
 order: 500
-summary: What plays each channel, its melody and its gates, and the range a sequencer's notes span.
+summary: "What plays each channel, its melody and its gates, and its Range: the octaves a sequencer spans, or the fold that keeps the jack and Harmony in range."
 hue: source
 figures:
   - name: source
     caption: SOURCE with channel I on the V/Oct and GATE jacks, and channel II on Interval and Picus II.
   - name: source-range
-    caption: Channel I's Notes over 3 octaves, and channel II on Harmony, which has no range.
+    caption: "Channel I's Notes over 3 octaves, and channel II on Harmony with its Range Off, its notes as they come."
 ---
 
 **SOURCE** sets what plays each channel: the first four columns are channel I's and the last four channel II's.
@@ -22,11 +22,12 @@ A fresh Codon plays channel I from Notes and Picus I, and channel II from Interv
 |---|---|
 | **Melody** | what plays the channel's notes: Harmony, Notes, Interval or the V/Oct jack |
 | **Gates** | what plays its gates: Picus I, Picus II, Pulse, the GATE jack or the clock |
-| **Range** | how many octaves a slider's travel spans on Notes or Interval, from 1 to 4 |
+| **Range** | on Notes or Interval, how many octaves a slider's travel spans, from 1 to 4, and on Harmony or the jack, Off or the octaves its notes fold into, from 1 to 4 |
 
 Each source has a page of its own: the melodies on [MELODY](../melody/) and the gates on [RHYTHM](../rhythm/).
-A melody keeps its shape as its range changes, stretching or narrowing with it, and a fresh channel spans 2 octaves.
-Harmony and the jack have no range, so their **Range** column is empty.
+A sequencer's melody keeps its shape as its range changes, stretching or narrowing with it, and a fresh channel spans 2 octaves.
+On Harmony or the jack, **Range** folds the notes by octaves into a window that many octaves wide, around C4 or, on Harmony, around Harmony's own **Octave**, and on Off they play as they come.
 When both channels play from one sequencer, channel I's range plays and channel II's column says so.
+The channel's own octave is set once, on [VOICES](../voices/), so **Range** sets only how wide its notes spread.
 
 <Figure name="source-range" />

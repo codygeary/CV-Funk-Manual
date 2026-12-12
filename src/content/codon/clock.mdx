@@ -2,7 +2,7 @@
 title: RUN and CLOCK
 group: Sequence
 order: 540
-summary: "RUN starts and stops the song, and CLOCK sets its tempo, swing and what the CLK and RESET jacks do."
+summary: "RUN starts and stops the song, and CLOCK sets its tempo and swing, what the CLOCK and RESET jacks do, and which jacks punch in."
 hue: clock
 figures:
   - name: clock
@@ -11,7 +11,7 @@ figures:
 
 **RUN** starts and stops the sequencer, and starting from stopped plays the song from its top.
 
-**CLOCK** sets the tempo and what the clock jacks do, with the tempo large across the screen and the beat lit under it.
+**CLOCK** sets the tempo, what the clock jacks do and which jacks punch in, with the tempo large across the screen and the beat lit under it.
 
 <Figure name="clock" />
 
@@ -20,12 +20,24 @@ figures:
 | **Tempo** | the song's tempo, from 30 to 300 BPM |
 | **Swing** | how far every other step is pushed late, from 50% (straight) to 75% |
 | **Multiplier** | the tempo halved (/2), as set (x1) or doubled (x2) |
-| **Follow CLK** | whether a cable in **CLK** sets the tempo |
+| **Follow CLOCK** | whether a cable in the **CLOCK** jack sets the tempo |
 | **Restart** | its button sends the song back to step 1 |
 | **RESET jack** | what the **RESET** jack does: Reset, Run (gate) or Run/Stop |
+| **Punch-in** | the pair of jacks that punches in: Off, Jacks I or Jacks II |
+| **Punch notes** | whether punched-in notes play as they come or through the channel's Quantizer |
 
-CODER steps through the first four columns: **Tempo**, **Swing**, **Multiplier** and **Follow CLK**.
-With **Follow CLK** on Yes, a cable in **CLK** sets the tempo, and on No, Codon keeps its own tempo with or without one.
+CODER steps through the first four columns: **Tempo**, **Swing**, **Multiplier** and **Follow CLOCK**.
+With **Follow CLOCK** on Yes, a cable in the **CLOCK** jack sets the tempo, and on No, Codon keeps its own tempo with or without one.
 
 On **Reset**, a trigger on the **RESET** jack sends the song back to step 1.
 On **Run (gate)**, the song runs while the jack is high, and on **Run/Stop** each trigger starts or stops it, each start from the top.
+
+## Punch-in
+
+So that you can play over a song from a keyboard or a sequencer of your own, a pair of jacks can punch in, as the keys of Codon Keys do.
+With **Punch-in** on **Jacks I**, the pair is GATE I and V/OCT I, and on **Jacks II** it is GATE II and V/OCT II.
+Each rising gate on the pair takes the channel in focus at that moment and plays the pitch on the pair's V/OCT jack over the channel's sequence, which runs on underneath and comes back when the gate falls.
+Switching **I/II** between notes punches the next note into the other channel.
+
+The punched-in notes glide by the channel's **Glide** on [VOICES](../voices/), and **Punch notes** either plays them **As played** or fits them to the chord with **Quantized**, through the channel's Quantizer.
+While **Punch-in** is on **Jacks I**, plugging GATE I and V/OCT I no longer takes channel I over, as it does with **Punch-in** Off.

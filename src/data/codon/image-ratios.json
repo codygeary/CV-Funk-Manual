@@ -2,382 +2,382 @@
  "chord": {
   "file": "chord.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "chord-generate-clip": {
   "file": "chord-generate-clip.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "chord-generate-delete": {
   "file": "chord-generate-delete.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "chord-generate-loop": {
   "file": "chord-generate-loop.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "chord-generate-loop-double": {
   "file": "chord-generate-loop-double.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "chord-generate-pages": {
   "file": "chord-generate-pages.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "chord-generate-var6": {
   "file": "chord-generate-var6.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "chord-generate-var7": {
   "file": "chord-generate-var7.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "chord-generate-var9": {
   "file": "chord-generate-var9.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "chord-long-edit": {
   "file": "chord-long-edit.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "chord-progression-pages": {
   "file": "chord-progression-pages.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "chord-states": {
   "file": "chord-states.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "clock": {
   "file": "clock.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "clock-coder-pushed": {
   "file": "clock-coder-pushed.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "env": {
   "file": "env.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "env-2": {
   "file": "env-2.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "env-coder-pushed": {
   "file": "env-coder-pushed.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "extmod": {
   "file": "extmod.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "feel-late": {
   "file": "feel-late.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "feel-prob": {
   "file": "feel-prob.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "feel-vel": {
   "file": "feel-vel.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "fx-chain-lanes": {
   "file": "fx-chain-lanes.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "fx-chain-merged": {
   "file": "fx-chain-merged.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "fx-chain-pick-1": {
   "file": "fx-chain-pick-1.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "fx-delay-underwater": {
   "file": "fx-delay-underwater.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "fx-fuzzy": {
   "file": "fx-fuzzy.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "fx-fuzzy-pedal-buzzsaw": {
   "file": "fx-fuzzy-pedal-buzzsaw.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "fx-fuzzy-pedal-hornet": {
   "file": "fx-fuzzy-pedal-hornet.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "fx-fuzzy-pedal-kaiju": {
   "file": "fx-fuzzy-pedal-kaiju.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "fx-fuzzy-pedal-kaleido": {
   "file": "fx-fuzzy-pedal-kaleido.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "fx-fuzzy-pedal-rasp": {
   "file": "fx-fuzzy-pedal-rasp.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "fx-fuzzy-pedal-roundhouse": {
   "file": "fx-fuzzy-pedal-roundhouse.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "fx-fuzzy-pedal-splutter": {
   "file": "fx-fuzzy-pedal-splutter.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "fx-fuzzy-pedal-sustainer": {
   "file": "fx-fuzzy-pedal-sustainer.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "fx-haze": {
   "file": "fx-haze.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "fx-hotpot": {
   "file": "fx-hotpot.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "fx-tatami": {
   "file": "fx-tatami.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "inst-alloy": {
   "file": "inst-alloy.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "inst-flute": {
   "file": "inst-flute.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "inst-flute-bore-high": {
   "file": "inst-flute-bore-high.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "inst-flute-bore-low": {
   "file": "inst-flute-bore-low.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "inst-glass": {
   "file": "inst-glass.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "inst-mala": {
   "file": "inst-mala.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "inst-ouros": {
   "file": "inst-ouros.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "inst-twang": {
   "file": "inst-twang.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "inst-vega": {
   "file": "inst-vega.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "inst-zephyr": {
   "file": "inst-zephyr.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "lfo": {
   "file": "lfo.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "lfo-2": {
   "file": "lfo-2.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "melody": {
   "file": "melody.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "melody-both-seqs": {
   "file": "melody-both-seqs.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "melody-ch2": {
   "file": "melody-ch2.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "melody-ch2-jack": {
   "file": "melody-ch2-jack.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "melody-ch2-view": {
   "file": "melody-ch2-view.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "melody-interval": {
   "file": "melody-interval.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "melody-mode-held": {
   "file": "melody-mode-held.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "melody-ratchet": {
   "file": "melody-ratchet.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "melody-rest": {
   "file": "melody-rest.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "melody-slide": {
   "file": "melody-slide.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "memory": {
   "file": "memory.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "memory-copy": {
   "file": "memory-copy.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "memory-default": {
   "file": "memory-default.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "memory-sheet": {
   "file": "memory-sheet.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "mixer": {
   "file": "mixer.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "model": {
   "file": "model.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "model-coder": {
   "file": "model-coder.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "model-modulators": {
   "file": "model-modulators.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "model-vega": {
   "file": "model-vega.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "pickup": {
   "file": "pickup.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "pickup-caught": {
   "file": "pickup-caught.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "quant": {
   "file": "quant.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "quant-2": {
   "file": "quant-2.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "rhythm": {
   "file": "rhythm.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "rhythm-2": {
   "file": "rhythm-2.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "rhythm-pulse": {
   "file": "rhythm-pulse.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "rhythm-pulse-2": {
   "file": "rhythm-pulse-2.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "slim-env-mode-by-coder": {
   "file": "slim-env-mode-by-coder.webp",
@@ -502,86 +502,86 @@
  "song": {
   "file": "song.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "song-2": {
   "file": "song-2.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "song-3": {
   "file": "song-3.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "source": {
   "file": "source.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "source-range": {
   "file": "source-range.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "start": {
   "file": "start.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "view-flower": {
   "file": "view-flower.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "view-fx-1": {
   "file": "view-fx-1.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "view-lanes": {
   "file": "view-lanes.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "view-ridges": {
   "file": "view-ridges.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "view-ripple": {
   "file": "view-ripple.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "view-waterfall": {
   "file": "view-waterfall.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "voices": {
   "file": "voices.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "voices-melody": {
   "file": "voices-melody.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "wave-alloy": {
   "file": "wave-alloy.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "wave-twang-bow": {
   "file": "wave-twang-bow.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  },
  "wave-zephyr": {
   "file": "wave-zephyr.webp",
   "h": 640,
-  "w": 1640
+  "w": 1920
  }
 }

@@ -35,7 +35,7 @@ figures:
   - name: slim-mixer-mix
     caption: "MIXER's Mix view, each channel's level, pan, wet and filter, with their toggles."
   - name: slim-mixer-ext
-    caption: "MIXER's EXT view: where EXT and FM go, and how much."
+    caption: "MIXER's EXT view: where MOD, EXT and FM go, and how much."
   - name: slim-view-ripple-rows
     caption: "MIXER's View view on Ripple, its settings on the rows."
   - name: slim-memory
@@ -65,7 +65,7 @@ Pressing **MODEL** again steps the instrument's modes, and CODER on the page set
 ## ENV and LFO
 
 ENV has its Shape and Route views, with the envelopes' mode on CODER, and LFO has the LFO and its Route, as [ENV](../env/) and [LFO](../lfo/) describe.
-On LFO, holding a harmonic's row lets that harmonic drift.
+On LFO, holding a harmonic's row lets that harmonic drift, and with **CLOCK** patched, CODER sets where the LFO starts over: Free, Each note or Each bar.
 
 <Figure name="slim-env-shape" />
 
@@ -79,6 +79,7 @@ On LFO, holding a harmonic's row lets that harmonic drift.
 
 HARMONY holds the eight settings of the channel's Harmony, from **Line** to **Passing**, and its Lines and Keys views, as on [MELODY](../melody/).
 On the Slim, Harmony plays a channel whose V/OCT jack is empty, so the page also says what each channel is playing.
+With **CLOCK** patched and no GATE patched, CODER on the page sets the channel's clock rate, from ÷4 to ×4, as [Codon Slim](../slim/#the-clock-jack) describes.
 
 <Figure name="slim-harmony" />
 
@@ -98,7 +99,8 @@ Codon's own [QUANT](../quant/) page explains what each of these choices lets thr
 
 FX opens the Chain, with each stage of channel I's, channel II's and EXT's rails on a row, and CODER browses the effects.
 Pressing **FX** again steps through each effect in use, its settings on the rows, as on [the Chain](../chain/) and each effect's page.
-On an effect's page, holding one of the last three rows puts the effect into channel I's, channel II's or EXT's rail, or takes it out, as its toggle shows.
+On an effect's page, CODER sets the effect's mode, and holding one of the last three rows puts the effect into channel I's, channel II's or EXT's rail, or takes it out, as its toggle shows.
+Tri-Delay's modes need a clock, so it runs Free until **CLOCK** is patched.
 The count at the top right is what the instruments and effects cost the processor against the hardware's budget, and it turns vermilion past it.
 
 <Figure name="slim-fx-chain-with-effects" />
@@ -107,7 +109,8 @@ The count at the top right is what the instruments and effects cost the processo
 
 ## MIXER
 
-MIXER has three views: **Mix**, with each channel's level, pan, wet and filter, **EXT**, with where EXT and FM go and how much, and **View**, the visualizer.
+MIXER has three views: **Mix**, with each channel's level, pan, wet and filter, **EXT**, with where MOD, EXT and FM go and how much, and **View**, the visualizer.
+The EXT view's rows are the columns of Codon's [EXT MOD](../ext-mod/): MOD's **Goes to**, **Replaces** and **Depth**, EXT's **Level**, **Goes to** and **Wet**, and FM's **Depth** and **Goes to**.
 On the Slim the visualizer lives here rather than on a page of its own, with the same pictures as [VIEW](../view/), apart from FX's.
 
 <Figure name="slim-mixer-mix" />

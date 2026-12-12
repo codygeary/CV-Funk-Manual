@@ -452,6 +452,11 @@
    "about": ""
   },
   {
+   "id": 7,
+   "tip": "Range: Off",
+   "about": ""
+  },
+  {
    "id": 9,
    "tip": "Melody: Interval",
    "about": ""
@@ -15060,51 +15065,61 @@
  "extmod": [
   {
    "id": 5,
-   "tip": "Level: 100%",
+   "tip": "Goes to: Both",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Goes to: Ch I",
+   "tip": "Replaces: LFO",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Wet: 100%",
+   "tip": "Depth: +100%",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Level: 100%",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Depth: 0%",
-   "about": ""
-  },
-  {
-   "id": 10,
    "tip": "Goes to: Ch I",
    "about": ""
   },
   {
+   "id": 10,
+   "tip": "Wet: 100%",
+   "about": ""
+  },
+  {
    "id": 11,
-   "tip": "MOD1: none",
+   "tip": "Depth: 0%",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "MOD2: none",
-   "about": ""
-  },
-  {
-   "id": 16,
-   "tip": "Level: on",
+   "tip": "Goes to: Ch I",
    "about": ""
   },
   {
    "id": 18,
+   "tip": "Depth: on",
+   "about": ""
+  },
+  {
+   "id": 19,
+   "tip": "Level: on",
+   "about": ""
+  },
+  {
+   "id": 21,
    "tip": "Wet: none",
    "about": ""
   },
   {
-   "id": 20,
+   "id": 22,
    "tip": "Depth: on",
    "about": ""
   },
@@ -15222,7 +15237,7 @@
   },
   {
    "id": 8,
-   "tip": "Follow CLK: Yes",
+   "tip": "Follow CLOCK: Yes",
    "about": ""
   },
   {
@@ -15233,6 +15248,16 @@
   {
    "id": 10,
    "tip": "RESET jack: Reset",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "Punch-in: Off",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Punch notes: As played",
    "about": ""
   },
   {
@@ -15354,7 +15379,7 @@
   },
   {
    "id": 8,
-   "tip": "Follow CLK: Yes",
+   "tip": "Follow CLOCK: Yes",
    "about": ""
   },
   {
@@ -15365,6 +15390,16 @@
   {
    "id": 10,
    "tip": "RESET jack: Reset",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "Punch-in: Off",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Punch notes: As played",
    "about": ""
   },
   {
@@ -15492,6 +15527,11 @@
   {
    "id": 10,
    "tip": "Gates: Picus II",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "Range: Off",
    "about": ""
   },
   {
@@ -17111,26 +17151,16 @@
   },
   {
    "id": 6,
-   "tip": "Range: Off",
-   "about": ""
-  },
-  {
-   "id": 7,
    "tip": "Hold: Each note",
    "about": ""
   },
   {
-   "id": 8,
+   "id": 7,
    "tip": "Snap to: Chord tones",
    "about": ""
   },
   {
-   "id": 9,
-   "tip": "Range: Off",
-   "about": ""
-  },
-  {
-   "id": 10,
+   "id": 8,
    "tip": "Hold: Each note",
    "about": ""
   },

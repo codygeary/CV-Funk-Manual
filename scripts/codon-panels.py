@@ -9,7 +9,7 @@ Two sets come out of one render:
 The screens' places come from src/data/codon/panel.json (written from the widgets' own layout by Codon's
 bench/manual_data.cpp), the screens themselves from the capture cache (panel-captures/codon/<slot>.png).
 
-  python3 scripts/codon-panels.py [--screen start] [--hero-codon fx-delay-underwater] [--hero-slim slim-view-ridges-full]
+  python3 scripts/codon-panels.py [--screen start] [--hero-codon view-fx-2] [--hero-slim slim-view-ridges-full]
 """
 import argparse
 import json
@@ -51,7 +51,7 @@ def save(im, folder, name):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--screen", default="start", help="the capture on Codon's screen in the panel page's images")
-    ap.add_argument("--hero-codon", default="fx-delay-underwater", help="the capture on Codon's screen in its hero image")
+    ap.add_argument("--hero-codon", default="view-fx-2", help="the capture on Codon's screen in its hero image (VIEW's Tri-Delay: an effect's own page keeps its columns up)")
     ap.add_argument("--hero-slim", default="slim-view-ridges-full", help="the capture on the Slim's screen in its hero image")
     a = ap.parse_args()
     with open(PANEL, encoding="utf-8") as f:

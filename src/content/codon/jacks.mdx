@@ -7,7 +7,7 @@ hue: copper
 figures: []
 ---
 
-Both modules share their jacks' meanings, and Codon adds CLK and RESET for its sequencer.
+Both modules share their jacks' meanings, and Codon adds RESET for its sequencer.
 A gate counts as high above 1 V and as low again below 0.5 V, on every jack that takes one.
 
 ## The notes
@@ -22,6 +22,7 @@ A gate counts as high above 1 V and as low again below 0.5 V, on every jack that
 A channel on its jacks plays its own V/OCT and GATE, or channel I's while its own are empty, so one pair of cables plays both channels together.
 On Codon, a gate and a pitch patched into GATE I and V/OCT I take channel I over at once, its notes played as sent with its Quantizer off.
 Pulling them out gives channel I back its sequence and its Quantizer.
+With CLOCK's **Punch-in** on a pair of jacks, that pair plays over the sequence instead, as [RUN and CLOCK](../clock/#punch-in) describes.
 On the Slim, a channel with nothing in its V/OCT plays Harmony instead.
 
 ## Sound and modulation in
@@ -30,21 +31,21 @@ On the Slim, a channel with nothing in its V/OCT plays Harmony instead.
 |---|---|
 | **EXT** | audio, which EXT MOD sends to the mix or into an instrument |
 | **FM** | a modulator for the pitch of the channels EXT MOD sends it to, at the depth it sets |
-| **MOD1** | a modulator in place of channel I's LFO, and of channel II's too while MOD2 is empty |
-| **MOD2** | a modulator in place of channel II's LFO |
+| **MOD** | a modulator that stands in for a channel's LFO, Env 1 or Env 2, on the channels EXT MOD sends it to |
 
 FM's scale is each instrument's own: Alloy, Flute, Glass and Twang move a semitone a volt at full depth, Mala and Zephyr take it as linear FM, and Ouros and Vega through their own circuits.
-On MOD1 and MOD2, ±5 V moves a routed slider half its travel at full amount, and ±10 V its whole travel.
-With a MOD jack patched, the LFO page's sliders become each slider's amount from that jack, from inverted at the bottom through off in the middle to full at the top.
+In the LFO's place, ±5 V on MOD moves a routed slider half its travel at full depth, and ±10 V its whole travel.
+In an envelope's place, 10 V on MOD is the envelope at its peak, and a voltage below 0 V, or a negative depth, turns the envelope's moves the other way.
 
-## The clock (Codon)
+## The clock
 
 | Jack | Takes |
 |---|---|
-| **CLK** | a clock: each pulse is one step, and the time between pulses sets the tempo while CLOCK's **Follow CLK** is on Yes |
-| **RESET** | a trigger or a gate, as CLOCK's **RESET jack** says: Reset, Run (gate) or Run/Stop |
+| **CLOCK** | a clock: on Codon each pulse is one step, and the time between pulses sets the tempo while CLOCK's **Follow CLOCK** is on Yes |
+| **RESET** | on Codon, a trigger or a gate, as CLOCK's **RESET jack** says: Reset, Run (gate) or Run/Stop |
 
 On **Reset**, a trigger sends the song back to step 1, on **Run (gate)** the song runs while the jack is high, and on **Run/Stop** each trigger starts or stops it.
+On the Slim, a clock on **CLOCK** gives the LFO and Tri-Delay their modes on its beat, and with no GATE patched it plays both channels, as [Codon Slim](../slim/#the-clock-jack) describes.
 
 ## Out
 

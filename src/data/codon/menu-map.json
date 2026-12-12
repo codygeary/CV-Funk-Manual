@@ -24,7 +24,7 @@
       ["lfo-2", "The LFO with its rate and depth changed"]
     ]},
     "EXT MOD": { "hue": "extmod", "page": "ext-mod", "screens": [
-      ["extmod", "EXT, FM, MOD1 and MOD2, each with its lane"]
+      ["extmod", "MOD, EXT and FM: where each goes, and how much"]
     ]},
     "FX": { "hue": "fx", "page": "fx", "screens": [
       ["fx-chain-lanes", "The Chain: each channel's effects in order"],
@@ -70,7 +70,7 @@
     ]},
     "RUN": { "hue": "copper", "page": "clock", "screens": [] },
     "CLOCK": { "hue": "clock", "page": "clock", "screens": [
-      ["clock", "The tempo, or the CLK jack"],
+      ["clock", "The tempo, the CLOCK and RESET jacks, and the punch-in"],
       ["clock-coder-pushed", "CODER on the clock's next setting"]
     ]},
     "CHORD": { "hue": "chord", "page": "chord", "screens": [

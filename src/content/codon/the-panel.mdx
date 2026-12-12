@@ -2,7 +2,7 @@
 title: The panel
 group: Start
 order: 20
-summary: "Codon's 32 HP panel, part by part: the screen and CODER, the page buttons, the sliders and keys, the jacks."
+summary: "Codon's 32 HP panel, part by part: the jacks along the top, the screen and its sliders, the page buttons and CODER."
 hue: copper
 figures:
   - name: voices
@@ -11,47 +11,47 @@ figures:
 
 <PanelMap />
 
+## The jacks
+
+So that their cables leave the controls clear, all eleven jacks stand in one row along the top of the panel.
+From the left come each channel's notes (**V/OCT I**, **GATE I**, **V/OCT II** and **GATE II**), then **FM**, **EXT** and **MOD**, then **CLOCK** and **RESET**, and last the outputs **L** and **R** in their box at the right end.
+[Jacks and voltages](../jacks/) says what each one takes or sends.
+
 ## The screen and CODER
 
-The screen shows the page you are on, and the info box at its right names the page and its channel, the page's view and what CODER turns now.
+The screen under the jacks shows the page you are on, and the info box at its right names the page and its channel, the page's view and what CODER turns now.
 Under the pictures, the eight columns show the settings of the eight sliders below them.
 
 <Figure name="voices" />
 
-**CODER**, the large encoder beside the screen, turns the setting that the info box names.
+**CODER**, the large encoder at the bottom right, turns the setting that the info box names.
 Push CODER to move to the next setting, or hold it and turn it to change the page's mode.
 
-## The page buttons
+## The buttons
 
-Sixteen buttons in two groups each open a page, and the button of the page that is up is lit.
+Eighteen buttons stand in two pads of nine over CODER, the sequence's pad on top and the sound's under it, and the button of the page that is up is lit.
 
-| The sound | | The sequence | |
+| The sequence | | The sound | |
 |---|---|---|---|
-| **VOICES** | each channel's instrument, mode, pitch, glide | **SOURCE** | what plays each channel: its melody, its gates, its range |
-| **MODEL** | the instrument's own sliders | **MELODY** | Notes, Interval, Harmony, the V/Oct jack |
-| **ENV** | the two envelopes | **QUANT** | the Quantizer, each channel's scale |
-| **LFO** | the LFO | **RHYTHM** | Picus I and II, Pulse, the Gate jack |
-| **EXT MOD** | EXT, FM, MOD1 and MOD2 | **RUN** | start and stop the song |
-| **FX** | the effects and their Chain | **CLOCK** | the tempo, or the CLK jack |
-| **MIXER** | each channel's level, pan, wet and filter | **CHORD** | the chord progression |
-| **VIEW** | the visualizer | **SONG** | the song's arrangement |
+| **RUN** | start and stop the song | **VOICES** | each channel's instrument, mode, pitch and glide |
+| **CLOCK** | the tempo, the CLOCK and RESET jacks, and the punch-in | **MODEL** | the instrument's own sliders |
+| **MEMORY** | the patch slots | **VIEW** | the visualizer |
+| **RHYTHM** | Picus I and II, Pulse, the GATE jack | **ENV** | the two envelopes |
+| **CHORD** | the chord progression | **LFO** | the LFO |
+| **SONG** | the song's arrangement | **EXT MOD** | where MOD, EXT and FM go |
+| **SOURCE** | what plays each channel: its melody, its gates, its range | **I/II** | the channel that the panel sets |
+| **MELODY** | Notes, Interval, Harmony, the V/Oct jack | **FX** | the effects and their Chain |
+| **QUANT** | each channel's Quantizer | **MIXER** | each channel's level, pan, wet and filter |
 
-Under CODER, **I/II** picks the channel that the panel sets, and **MEMORY** opens the patch slots.
+**RUN** and **I/II** wear a copper ring because each switches a state rather than opening a page: RUN starts and stops the song, and I/II picks the channel that the panel sets and lights its lamp.
 
-## Sliders, buttons and keys
+## Sliders and their buttons
 
 The eight sliders are the page's main settings, each with a button over it that is a step's switch, a setting's on and off, or its modulator.
-Under the sliders, thirteen keys play the channel in focus, with **−** and **+** for the octave.
 
-## The jacks
+## Codon Keys
 
-The jacks stand in three columns, one for each channel and one for the clock, reset, FM and EXT:
-
-| | Channel I | Channel II | |
-|---|---|---|---|
-| Audio out | **L** | **R** | **CLK** clock in |
-| Pitch in | **V/OCT I** | **V/OCT II** | **RESET** |
-| Gate in | **GATE I** | **GATE II** | **FM** |
-| Modulation in | **MOD1** | **MOD2** | **EXT** audio in |
+**Codon Keys**, in VCV Rack only, is the same instrument with a keyboard: thirteen keys under the sliders play the channel in focus, and **−** and **+** over the top C move them an octave.
+Its jacks stand in a block at the top left, over the two pads of buttons, and everything else in this manual holds for it too.
 
 <Todo>Voltage ranges for each jack (a Jacks and voltages reference page).</Todo>
