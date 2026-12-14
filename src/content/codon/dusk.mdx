@@ -1,0 +1,74 @@
+---
+title: Dusk
+group: Effects
+order: 460
+summary: The dry sound broken into fragments, each its own moment and pitch, kept in key because Codon knows the notes.
+hue: dusk
+figures:
+  - name: fx-dusk-wash
+    caption: Dusk on Wash, Glass playing a slow phrase. Each firefly is a fragment, at the pitch it sounds, threaded down to where it was cut from the skyline.
+  - name: fx-dusk-hold
+    caption: Dusk on Hold, its fragments gathered on the note being held.
+  - name: fx-dusk-shimmer
+    caption: Dusk on Shimmer.
+  - name: fx-dusk-grain
+    caption: Dusk on Grain, its particles too short-lived for many to show in one still.
+---
+
+Dusk breaks the sound into fragments, each with its own moment in the last few seconds and its own pitch, faded in and out so nothing clicks.
+
+<Figure name="fx-dusk-wash" />
+
+It is a granular effect that knows the notes.
+Codon tells Dusk what its channel plays at every moment: the pitch, where each note begins and ends, the chord and the Quantizer's notes.
+So that every fragment holds one pitch, Dusk cuts each one inside a single note and stops it before the next.
+Its shifts are exact: octaves, and in Shimmer the fifth that the scale has above that fragment's own note, so the fragments land in key over every chord.
+Dusk also keeps the level of what it has recorded, and cuts where the sound is, rarely from silence or a fading tail.
+
+Dusk sounds best on sustained notes.
+On a fast staccato line its fragments are short and few, and they read as copies of the notes rather than a texture.
+How much of it replaces the dry sound is its **Mix**, on slider 8.
+On EXT, which has no note, Dusk shifts by octaves only.
+
+## The textures
+
+Dusk's mode is its texture, stepped by pushing CODER on its page.
+A texture changes which shifts the fragments take and where they are cut, while every slider means the same in each texture.
+
+| Texture | What it does |
+|---|---|
+| **Wash** (the default) | a halo: fragments from the last moments, past each note's attack, at unison and, as Spread opens, an octave up |
+| **Grain** | particles: each fragment at its own level, some an octave up or down; best with a small Size and a high Density |
+| **Hold** | pads: fragments from the latest stretch of the note being held, so the pad changes while the note sounds, holds after it, and moves on with the next note; best with a large Size |
+| **Shimmer** | unison and the octave up, the scale's fifth, two octaves and the twelfth coming in as Spread opens; with Feedback the shifts climb |
+
+<Figure name="fx-dusk-hold" />
+
+## The picture
+
+The picture is a dusk sky over the record.
+The sky is drawn in bands, one octave each, following the register being played, so a fragment an octave up sits a band higher.
+Time runs across, with now at the right and the last 3 seconds shown.
+The skyline is the record: the level Dusk keeps of it, jagged as a line of trees, with a grid inside it that pans with it and its rim lit in pink where each note sounded.
+The past fades into night toward the left, dithered in the screen's own pixels.
+
+Each fragment is a firefly at the pitch it sounds, lighting with its fade-in and glowing out slowly after it, so it stays in view on the small screen.
+A unison firefly keeps pace with the present, an octave-up one flies toward it, and a backward one flies away into the past.
+A trail shows where each has just been, and while it sounds a thread runs down to the spark on the skyline where it was cut.
+Freeze stops the record, so the whole scene stands still.
+
+<Figure name="fx-dusk-shimmer" />
+
+## Sliders
+
+<SliderTable effect="dusk" />
+
+- **Size** is a fragment's length, from 5 ms to 1.2 s, **Density** how many start each second, from 5 to 300, and **Reach** how far back they are cut, from 20 ms to 3 s.
+- A fifth of the fragments play backward, in every texture.
+- **Spread** sets how wide the shifts go and how far each fragment drifts in pitch, a few cents, so the fragments shimmer against each other.
+- **Feedback** sends Dusk's own sound back into the record to be cut again, and at its top it is **Freeze**: nothing new is recorded and the fragments keep cutting what is held.
+- **Color** is clean at the bottom and adds **Dust** as it rises: fewer samples, fewer bits and a darker sound.
+- **Space** is the tail, a diffuse wash from none to about 9 seconds.
+- **Mix** sets how much of Dusk replaces the dry sound, a third on a fresh patch, reading Dry and Wet at its ends.
+
+<Figure name="fx-dusk-grain" />

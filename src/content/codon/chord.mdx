@@ -16,7 +16,9 @@ figures:
 **CHORD** holds the song's chord progression, which the Quantizer and Harmony follow.
 The progression has 16 pages, A to P, each with four chords, and each page is one of the song's sections on [SONG](../song/).
 **CHORD** has two views, stepped by pressing **CHORD** again: Generate, where chords go in, and Progression, where you set them by hand.
-On both views, CODER moves through the 16 pages, and the band across the top shows the eight around the one it is on.
+On both views, CODER moves through the 16 pages, and the same band of eight page cards runs across the top.
+So that the pages on either side stay in view, the outlined page stays on the fourth card while the pages move under it a card at each step of CODER, and only at either end does it move to the first or the last cards.
+A fresh song plays page A, four Cm chords, and every other page is empty, its chords off, so the song passes it by.
 
 ## Generate
 
@@ -28,9 +30,10 @@ Its buttons loop the pages to hear them, and its last two columns cut, copy, del
 
 ## Progression
 
-The Progression view sets each chord by hand, a pair of columns a chord: its root and its form.
+The Progression view sets each chord of the outlined page by hand, one box over two columns a chord: its root on the left and its form on the right, so the two read as the chord's name.
 The button over a chord steps it through on, off (skipped) and 2x, which plays it for twice its steps.
-The line under the chords names the page's progression when Codon knows it, with its numerals and its feel.
+The line over the cards names the page's progression when Codon knows it, with its numerals and its feel.
+On an empty page, the chord you dial comes on, and a page past the song's end joins the song, unless you have made your own Song chain on [SONG](../song/).
 
 <Figure name="chord-states" />
 

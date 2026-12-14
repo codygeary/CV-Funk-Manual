@@ -104,6 +104,11 @@
   "h": 640,
   "w": 1920
  },
+ "fx-chain-ext-joins": {
+  "file": "fx-chain-ext-joins.webp",
+  "h": 640,
+  "w": 1920
+ },
  "fx-chain-lanes": {
   "file": "fx-chain-lanes.webp",
   "h": 640,
@@ -121,6 +126,26 @@
  },
  "fx-delay-underwater": {
   "file": "fx-delay-underwater.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "fx-dusk-grain": {
+  "file": "fx-dusk-grain.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "fx-dusk-hold": {
+  "file": "fx-dusk-hold.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "fx-dusk-shimmer": {
+  "file": "fx-dusk-shimmer.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "fx-dusk-wash": {
+  "file": "fx-dusk-wash.webp",
   "h": 640,
   "w": 1920
  },
@@ -176,6 +201,46 @@
  },
  "fx-hotpot": {
   "file": "fx-hotpot.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "fx-recipe-ambient-pad": {
+  "file": "fx-recipe-ambient-pad.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "fx-recipe-bass-grit": {
+  "file": "fx-recipe-bass-grit.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "fx-recipe-dirty-dub": {
+  "file": "fx-recipe-dirty-dub.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "fx-recipe-fold-and-smear": {
+  "file": "fx-recipe-fold-and-smear.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "fx-recipe-fuzz-into-grains": {
+  "file": "fx-recipe-fuzz-into-grains.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "fx-recipe-one-delay": {
+  "file": "fx-recipe-one-delay.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "fx-recipe-one-room": {
+  "file": "fx-recipe-one-room.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "fx-recipe-pedalboard": {
+  "file": "fx-recipe-pedalboard.webp",
   "h": 640,
   "w": 1920
  },
@@ -244,11 +309,6 @@
   "h": 640,
   "w": 1920
  },
- "melody": {
-  "file": "melody.webp",
-  "h": 640,
-  "w": 1920
- },
  "melody-both-seqs": {
   "file": "melody-both-seqs.webp",
   "h": 640,
@@ -274,11 +334,6 @@
   "h": 640,
   "w": 1920
  },
- "melody-mode-held": {
-  "file": "melody-mode-held.webp",
-  "h": 640,
-  "w": 1920
- },
  "melody-ratchet": {
   "file": "melody-ratchet.webp",
   "h": 640,
@@ -286,6 +341,11 @@
  },
  "melody-rest": {
   "file": "melody-rest.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "melody-short": {
+  "file": "melody-short.webp",
   "h": 640,
   "w": 1920
  },
@@ -311,6 +371,11 @@
  },
  "memory-sheet": {
   "file": "memory-sheet.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "memory-sheet-rhythms": {
+  "file": "memory-sheet-rhythms.webp",
   "h": 640,
   "w": 1920
  },
@@ -349,6 +414,16 @@
   "h": 640,
   "w": 1920
  },
+ "pitch": {
+  "file": "pitch.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "pitch-range": {
+  "file": "pitch-range.webp",
+  "h": 640,
+  "w": 1920
+ },
  "quant": {
   "file": "quant.webp",
   "h": 640,
@@ -366,6 +441,11 @@
  },
  "rhythm-2": {
   "file": "rhythm-2.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "rhythm-ch2-feel": {
+  "file": "rhythm-ch2-feel.webp",
   "h": 640,
   "w": 1920
  },
@@ -414,11 +494,6 @@
   "h": 1640,
   "w": 640
  },
- "slim-harmony-lines": {
-  "file": "slim-harmony-lines.webp",
-  "h": 1640,
-  "w": 640
- },
  "slim-lfo": {
   "file": "slim-lfo.webp",
   "h": 1640,
@@ -461,6 +536,11 @@
  },
  "slim-quantizer": {
   "file": "slim-quantizer.webp",
+  "h": 1640,
+  "w": 640
+ },
+ "slim-quantizer-chord-idle": {
+  "file": "slim-quantizer-chord-idle.webp",
   "h": 1640,
   "w": 640
  },
@@ -511,16 +591,6 @@
  },
  "song-3": {
   "file": "song-3.webp",
-  "h": 640,
-  "w": 1920
- },
- "source": {
-  "file": "source.webp",
-  "h": 640,
-  "w": 1920
- },
- "source-range": {
-  "file": "source-range.webp",
   "h": 640,
   "w": 1920
  },

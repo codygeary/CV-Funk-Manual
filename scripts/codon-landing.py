@@ -18,6 +18,8 @@ INSTRUMENTS = {"ouros": "inst-ouros", "vega": "inst-vega", "zephyr": "inst-zephy
                "flute": "inst-flute", "twang": "inst-twang", "glass": "inst-glass", "alloy": "inst-alloy"}
 # The effects full screen: VIEW's FX picture in its bezel, and Tri-Delay's page at rest.
 EFFECTS = {"tridelay": "fx-delay-underwater", "hotpot": "view-fx-5", "haze": "view-fx-3", "tatami": "view-fx-4", "fuzzy": "view-fx-1"}
+# Dusk's picture band on its page (Wash; a desktop capture, 1920 x 640), the CODER card left out: a panorama under the others.
+DUSK_PICTURE = ("fx-dusk-wash", (0, 0, 1512, 290))
 
 
 def save(im, name):
@@ -32,6 +34,8 @@ def main():
         save(Image.open(os.path.join(CACHE, slot + ".png")).convert("RGB").crop(INSTRUMENT_PICTURE), "inst-" + name)
     for name, slot in EFFECTS.items():
         save(Image.open(os.path.join(CACHE, slot + ".png")).convert("RGB"), "fx-" + name)
+    slot, box = DUSK_PICTURE
+    save(Image.open(os.path.join(CACHE, slot + ".png")).convert("RGB").crop(box), "fx-dusk")
 
 
 if __name__ == "__main__":

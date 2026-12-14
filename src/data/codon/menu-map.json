@@ -23,7 +23,7 @@
       ["lfo", "The LFO's wave, drawn from its harmonics"],
       ["lfo-2", "The LFO with its rate and depth changed"]
     ]},
-    "EXT MOD": { "hue": "extmod", "page": "ext-mod", "screens": [
+    "MOD": { "hue": "extmod", "page": "mod", "screens": [
       ["extmod", "MOD, EXT and FM: where each goes, and how much"]
     ]},
     "FX": { "hue": "fx", "page": "fx", "screens": [
@@ -33,7 +33,8 @@
       ["fx-delay-underwater", "Tri-Delay"],
       ["fx-haze", "Haze"],
       ["fx-fuzzy", "Fuzzy and its circuit"],
-      ["fx-tatami", "Tatami"]
+      ["fx-tatami", "Tatami"],
+      ["fx-dusk-wash", "Dusk"]
     ]},
     "MIXER": { "hue": "mixer", "page": "mixer", "screens": [
       ["mixer", "Each channel's level, pan, wet and filter"]
@@ -52,7 +53,6 @@
     ]},
     "MELODY": { "hue": "melody", "page": "melody", "screens": [
       ["melody-rest", "Notes at rest: each step's note and its degree over the chord"],
-      ["melody", "Notes while a step is set: the steps full screen"],
       ["melody-slide", "Notes' Slide layer"],
       ["melody-interval", "Interval"],
       ["melody-both-seqs", "Both channels' sequencers, the one in focus bright"],
@@ -63,9 +63,10 @@
       ["quant-2", "The Quantizer with its scale changed"]
     ]},
     "RHYTHM": { "hue": "rhythm", "page": "rhythm", "screens": [
-      ["rhythm", "Picus I: its hits"],
-      ["rhythm-2", "Picus I's Late layer"],
-      ["feel-prob", "Feel's probability"],
+      ["rhythm", "Both channels' rhythms: Picus I and Picus II"],
+      ["rhythm-2", "Picus I over its Feel: Late"],
+      ["feel-prob", "Picus I's Feel: Chance"],
+      ["rhythm-ch2-feel", "Picus II over its own Feel: Vel"],
       ["rhythm-pulse-2", "Pulse: each channel's sixteen steps"]
     ]},
     "RUN": { "hue": "copper", "page": "clock", "screens": [] },

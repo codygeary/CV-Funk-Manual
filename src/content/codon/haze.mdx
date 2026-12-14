@@ -6,18 +6,23 @@ summary: A three-voice stereo chorus that turns into a diffuse, resonant haze as
 hue: haze
 figures:
   - name: fx-haze
-    caption: Haze's page, its three voices swaying in their haze.
+    caption: Haze's page, its three voices as comets on the LFO's orbit.
 ---
 
 Haze is a chorus of three voices 120 degrees apart on one LFO, left and right mirrored, each a modulated delay through a tone filter, a diffusing allpass chain and a loop limiter.
 With **Haze** at the bottom it is a clean chorus, and raising **Haze** lets the voices' tails sustain into a haze.
+**Orbit** stretches the LFO's circle into a Kepler orbit, so each voice sweeps fast past the star at its focus and lingers far out, its pitch bending most as it swings round.
 
 <Figure name="fx-haze" />
 
 ## The picture
 
-The picture shows the three voices circling at **Rate** on an orbit as wide as **Depth**, gold for a diffusing voice and copper for a chorus voice.
-Each voice trails a comet as long as **Haze** sets, and the sky's color follows **Tone**.
+The picture shows the three voices as comets on the LFO's orbit, going round at **Rate** on an orbit as wide as **Depth**, gold for a diffusing voice and copper for a chorus voice.
+The orbit is the one the voices' delays follow, so with **Orbit** up the comets whip past the black hole at its focus and drift slowly round the far end.
+Each comet streams two tails away from the black hole: an ion tail of thin lilac rays and a dust tail in its own color, swept back the faster the comet moves.
+Both tails are longer with **Haze**, flare as the comet nears the black hole, and gust with the sound, and **Mix** sets how bright the comets are.
+The black hole's ring pulses with the sound, and the space round it bends: the grid, the stars and the comets' tails curve round it.
+The sky's color follows **Tone**, a deep night at its dark end and a pale dawn at its thin end.
 
 ## Modes
 
@@ -35,3 +40,7 @@ The mode sets what kind of node each of the three voices is:
 
 - **Rate** and **Depth** are the chorus's LFO, and **Density** runs from airy at the bottom to thick at the top.
 - **Tone** has its own slider here, where the module ties it to **Haze**.
+- **Orbit** on slider 7 sets the LFO's eccentricity, from a circle at the bottom, a steady chorus, to 0.8 at the top, where each voice whips past the black hole and its pitch bends most there.
+  It glides over a quarter of a second, so moving it never jumps the delays.
+  A patch saved before **Orbit** existed opens with it at the bottom.
+- **Mix** sets how much of the chorus replaces the dry sound, half on a fresh patch.

@@ -2,35 +2,50 @@
 title: RHYTHM
 group: Sequence
 order: 530
-summary: "The gates the channel in focus plays: Picus I with its Feel, Picus II, the Pulse gate sequencer, or the GATE jack."
+summary: "The gates each channel plays: Picus I or Picus II, each with its own Feel, the Pulse gate sequencer, or the GATE jack."
 hue: rhythm
 figures:
   - name: rhythm
-    caption: Picus I, its four stages each reading 1 in 1, with stage B playing.
+    caption: Both channels' rhythms, channel I's Picus I in focus and channel II's Picus II beside it.
   - name: feel-late
-    caption: Feel's Late view, with three steps landing late and step 6 muted.
+    caption: Picus I's Feel on Late, its pod across the sliders, three peas right of their steps' times and step 6 off.
   - name: feel-vel
-    caption: Feel's velocity view, a different velocity on each step.
+    caption: Picus I's Feel on Vel, each pea as large as its step's velocity.
+  - name: rhythm-ch2-feel
+    caption: Picus II's own Feel on Vel, channel II in focus beside channel I's Picus I.
   - name: rhythm-pulse-2
-    caption: Pulse at rest, the two lanes' steps on the grid and channel I's first eight on the columns.
+    caption: "Pulse in channel I's half: its lane in two rows of step pills, steps 1 to 8 on the columns (the row with copper rims), step 3 on x2; Picus II in channel II's half."
   - name: rhythm-pulse
-    caption: Pulse with a step touched, the grid filling the screen and channel I's steps 9 to 16 outlined.
+    caption: "Pulse with RHYTHM pressed again, steps 9 to 16 on the columns: step 9 at Max is tied into step 10, one long pill."
 ---
 
-**RHYTHM** shows whatever plays the gates of the channel in focus, chosen on [SOURCE](../source/), and pressing **RHYTHM** again steps through that source's views.
+**RHYTHM** shows what plays each channel's gates, chosen on [VOICES](../voices/), with the channel in focus outlined and the other's beside it, dimmed, as on [MELODY](../melody/).
+Where both channels play the same source, one picture spans the screen.
+Pressing **RHYTHM** again steps through the views of the source in focus.
 The sources are Picus I, Picus II, Pulse, the GATE jack and the clock.
 
 ## Picus I and Picus II
 
 Picus plays a rhythm in four stages a page, each stage a pair of sliders: **Hits** played over so many **Beats**, read as 3 in 4.
-A stage with 0 beats is off, and one with 0 hits is a rest.
+On the screen each stage is one box over its two sliders, read the same way.
+Each slider runs from 0 to 9: a stage with 0 beats is off, and one with 0 hits is a rest.
 Every hit steps through the pattern on the eight buttons, each a hit, an accent or off.
+Because the pattern runs beside the stages rather than with them, its steps form a chain of their own over the boxes, a bead over each button: a hit copper, an accent white and an off step an outline, with a gold ring round the step playing.
+The chain is as long as the pattern, so the buttons past its end have no bead.
+A fresh pattern runs free across the stages and pages, so its steps play in turn however many hits a round of stages makes, and RUN starts it over.
 Picus has eight pages, A to H, and **SONG** sets the order the pages play in.
+The page on screen shows once, as a letter beside the view's name in the info box, gold while it is the page playing and outlined while you edit another, and both channels' pictures show that page.
 
 <Figure name="rhythm" />
 
-CODER sets **Edit page**, **Hit gate** and **Accent gate**, how long each gate stays open.
-Hold CODER and turn it to set when the melody moves to its next note.
+Above the stages the pattern shows as peas in a pod, the pod as long as the pattern, in the same order as the steps' chain over the stages' sliders.
+Each pea is a step: its size is the step's Vel, it sits right of the faint line that marks its time by as much as its Late, and it is filled like a pie as far as its Chance, so an empty ring never plays.
+A hit is copper and an accent white, as their buttons light, a step that is off is a dash, and a pale gold ring marks the step playing.
+
+CODER sets **Edit page**, **Hit gate** and **Accent gate**, how long each gate stays open, and **Restart**, when the pattern starts over: with each page, with each bar, or **Free**.
+A bar is four beats counted from the page's start, or the whole page where its stages add up to something other than whole bars of four.
+So a 7/8 page of 2, 2 and 3 beats starts its pattern over each time round, with no setting of its own for the meter.
+CODER's last setting, **Melody moves**, sets when the melody moves to its next note.
 
 | Mode | The melody moves on |
 |---|---|
@@ -39,35 +54,45 @@ Hold CODER and turn it to set when the melody moves to its next note.
 | **Each accent** | on every accent |
 | **Each beat** | on the first hit of each beat |
 
-Picus II is a second Picus with its own pages, so the two channels can play different rhythms.
+Picus II is a second Picus with its own pages and its own Feel, so the two channels can play different rhythms with different feels.
 
 ## Feel
 
-Feel shapes Picus I's hits, so a channel on Picus I always plays through it, and settings at rest leave the hits as they are.
-Feel has eight steps a page, and each of Picus I's hits takes the next step.
-Pressing **RHYTHM** again steps through Feel's three views after Picus I's own: Late, Probability and Vel.
+Each Picus has its own Feel, folded into its pattern: every step of the pattern also carries a Late, a Chance and a Vel, and each hit plays the Feel of the step it takes.
+A channel on a Picus always plays through that Picus's Feel, and a Feel at its defaults leaves the hits as they are.
+Pressing **RHYTHM** again on a Picus steps the sliders through its Late, Chance and Vel before going back to its stages.
+On these three views the sliders' section is one large pod, named on a tab at its left, with a pea over each slider and its reading under it.
+Each pea shows only the setting on the sliders: on Vel its size, on Chance how far it is filled, and on Late how far it sits right of the line that marks its step's time.
+A hit's pea is copper, an accent's white and a step that is off a dash, as their buttons light, and the pictures above stay as they are on the Picus view, their strip on top.
 
 | View | Each step sets |
 |---|---|
 | **Late** | how late its hits land, up to 90% of a beat |
-| **Probability** | the chance each of its hits plays |
+| **Chance** | the chance each of its hits plays |
 | **Vel** | its velocity, down to a 2 V gate at the bottom |
 
-The button over a step mutes it, and CODER sets **Edit page** and **Steps on this page**.
+In every view the button over a step sets it to a hit, an accent or off, and on the Feel views CODER sets **Edit page** and **Steps**, the pattern's length.
 
 <Figure name="feel-late" />
 
 <Figure name="feel-vel" />
 
+Picus II's Feel works the same way on channel II's hits, so one channel can take accents and late notes while the other stays even.
+
+<Figure name="rhythm-ch2-feel" />
+
 ## Pulse
 
 Pulse is a gate sequencer with two lanes of 16 steps, channel I's and channel II's.
-Each step is on or off, and its slider sets how long its gate stays open, from a short tick to tied into the next step.
+A step's button steps it through on, x2 and off, where x2 plays two hits within the step, and its slider sets how long its gate stays open, from a short tick to Max.
+A step at Max is tied into the next step that plays: the gate stays open and the melody moves on to the next note without a new attack, so the notes join legato.
 A fresh page plays four on the floor for channel I, and channel II's lane plays the offbeats.
 
 <Figure name="rhythm-pulse-2" />
 
-The grid shows both lanes at once, and the columns edit eight steps of the lane of the channel in focus.
+Pulse takes its channel's half of the screen, as a Picus does, and the other half shows what plays the other channel.
+Its lane shows as two rows of eight step pills, each gate a capsule as long as its width (a gate shorter than a dot a smaller dot), steps tied at Max as one long pill, and each step that plays numbered under it.
+The columns edit the row whose pills have copper rims and whose numbers are bright, and the Rate shows at the half's top right.
 Pressing **RHYTHM** again steps between steps 1 to 8 and steps 9 to 16.
 CODER sets **Page**, from A to H, the length of the channel's lane, and **Rate**, how fast the steps run against the clock, x2 in a fresh patch.
 

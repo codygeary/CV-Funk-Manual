@@ -9,6 +9,8 @@ figures:
     caption: MEMORY on Load, bank A, with A1 loaded and A4 saved, and the loaded slot's summary under the cards.
   - name: memory-sheet
     caption: The sheet for slot A1, opened by moving slider 1, with its instruments, chords, melody, rhythm and effects.
+  - name: memory-sheet-rhythms
+    caption: "Slot A2's sheet: channel I on Pulse as a gate wave, channel II's Interval phrase moving up each pass, and Picus II's hits with an accent, an off hit, a rest and a roll."
   - name: memory-copy
     caption: MEMORY on Copy, ready to pick up a saved slot.
   - name: memory-default
@@ -17,6 +19,7 @@ figures:
 
 **MEMORY** keeps patches in 64 slots, eight banks of eight, and each slot holds the whole patch apart from the slots themselves.
 The slots are saved in the Rack patch with Codon, so saving the Rack patch keeps them.
+A reopened Rack patch comes back on the page and view it was saved on, and if the song was playing, from the top of the section it was playing.
 
 <Figure name="memory" />
 
@@ -35,6 +38,13 @@ Moving a slot's slider opens a sheet of what that slot holds, so you can see a p
 The slider scrolls the sheet, and the sheet closes 3 seconds after the slider stops or when a button is pressed.
 
 <Figure name="memory-sheet" />
+
+So that slots can be told apart at a glance, the sheet draws each channel's melody and rhythm as they play.
+Notes is drawn as its line, and Interval as its phrase played twice, the second time moved by its shift.
+A Picus is drawn as its hits over its beats, with an accent larger, an off hit hollow and a roll as a dash, and Pulse and Clock are drawn as gate waves.
+A channel playing the other's gates shows the other's rhythm, and a melody or rhythm from a jack, which the slot cannot know, is named instead.
+
+<Figure name="memory-sheet-rhythms" />
 
 ## Copy, Move and Delete
 

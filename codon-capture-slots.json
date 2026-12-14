@@ -40,7 +40,7 @@
    "name": "voices-melody",
    "page": "voices",
    "section": "VOICES",
-   "caption": "VOICES with both channels playing: each picture names the channel's instrument, melody and rhythm, and draws its notes.",
+   "caption": "VOICES with both channels playing: each channel's instrument, its mode, and what plays its notes and its gates, over a picture of its notes.",
    "file": "voices-melody.png"
   },
   {
@@ -87,9 +87,9 @@
   },
   {
    "name": "extmod",
-   "page": "ext-mod",
-   "section": "EXT MOD",
-   "caption": "EXT MOD with nothing patched: EXT's meter and scope on the left, a lane each for FM, MOD1 and MOD2 on the right.",
+   "page": "mod",
+   "section": "MOD",
+   "caption": "MOD with nothing patched: EXT's meter and scope on the left, a lane each for MOD and FM on the right.",
    "file": "extmod.png"
   },
   {
@@ -247,6 +247,69 @@
    "file": "fx-chain-merged.png"
   },
   {
+   "name": "fx-chain-ext-joins",
+   "page": "chain",
+   "section": "Sharing an effect",
+   "caption": "EXT joining the channels' HotPot in the last column: one HotPot with three rails, Stir for channel I, Shabu for II and Fan for EXT, after EXT's own Tri-Delay.",
+   "file": "fx-chain-ext-joins.png"
+  },
+  {
+   "name": "fx-recipe-pedalboard",
+   "page": "chains-to-try",
+   "section": "Pedalboard",
+   "caption": "Pedalboard: Fuzzy, Haze and Tri-Delay on channel I; HotPot alone on channel II.",
+   "file": "fx-recipe-pedalboard.png"
+  },
+  {
+   "name": "fx-recipe-one-room",
+   "page": "chains-to-try",
+   "section": "One room",
+   "caption": "One room: both channels into one HotPot in the last column, channel I on Stir and channel II on Shabu.",
+   "file": "fx-recipe-one-room.png"
+  },
+  {
+   "name": "fx-recipe-ambient-pad",
+   "page": "chains-to-try",
+   "section": "Ambient pad",
+   "caption": "Ambient pad: Haze, Dusk and HotPot on Fan on channel I; Tri-Delay on channel II.",
+   "file": "fx-recipe-ambient-pad.png"
+  },
+  {
+   "name": "fx-recipe-bass-grit",
+   "page": "chains-to-try",
+   "section": "Bass grit",
+   "caption": "Bass grit: Tri-Delay and Haze on channel I; Fuzzy on Roundhouse and Tatami on channel II.",
+   "file": "fx-recipe-bass-grit.png"
+  },
+  {
+   "name": "fx-recipe-fuzz-into-grains",
+   "page": "chains-to-try",
+   "section": "Fuzz into grains",
+   "caption": "Fuzz into grains: Fuzzy on Kaleido, Dusk and Tri-Delay on channel I; Haze on channel II.",
+   "file": "fx-recipe-fuzz-into-grains.png"
+  },
+  {
+   "name": "fx-recipe-one-delay",
+   "page": "chains-to-try",
+   "section": "One delay",
+   "caption": "One delay: both channels into one Tri-Delay in the middle column, then HotPot for both.",
+   "file": "fx-recipe-one-delay.png"
+  },
+  {
+   "name": "fx-recipe-fold-and-smear",
+   "page": "chains-to-try",
+   "section": "Fold and smear",
+   "caption": "Fold and smear: Tatami, Haze and Dusk on channel I; Tri-Delay and HotPot on channel II.",
+   "file": "fx-recipe-fold-and-smear.png"
+  },
+  {
+   "name": "fx-recipe-dirty-dub",
+   "page": "chains-to-try",
+   "section": "Dirty dub",
+   "caption": "Dirty dub: Fuzzy on Buzzsaw, Tri-Delay and HotPot on Stir on channel I; Tatami and the same HotPot on Shabu on channel II.",
+   "file": "fx-recipe-dirty-dub.png"
+  },
+  {
    "name": "fx-hotpot",
    "page": "hotpot",
    "section": "HotPot",
@@ -264,7 +327,7 @@
    "name": "fx-haze",
    "page": "haze",
    "section": "Haze",
-   "caption": "Haze's page, its three voices swaying in their haze.",
+   "caption": "Haze's page, its three voices as comets on the LFO's orbit.",
    "file": "fx-haze.png"
   },
   {
@@ -338,18 +401,46 @@
    "file": "fx-tatami.png"
   },
   {
-   "name": "source",
-   "page": "source",
-   "section": "SOURCE",
-   "caption": "SOURCE with channel I on the V/Oct and GATE jacks, and channel II on Interval and Picus II.",
-   "file": "source.png"
+   "name": "fx-dusk-wash",
+   "page": "dusk",
+   "section": "Dusk",
+   "caption": "Dusk on Wash, Glass playing a slow phrase. Each firefly is a fragment, at the pitch it sounds, threaded down to where it was cut from the skyline.",
+   "file": "fx-dusk-wash.png"
   },
   {
-   "name": "source-range",
-   "page": "source",
-   "section": "The columns",
-   "caption": "Channel I's Notes over 3 octaves, and channel II on Harmony, which has no range.",
-   "file": "source-range.png"
+   "name": "fx-dusk-hold",
+   "page": "dusk",
+   "section": "The textures",
+   "caption": "Dusk on Hold, its fragments gathered on the note being held.",
+   "file": "fx-dusk-hold.png"
+  },
+  {
+   "name": "fx-dusk-shimmer",
+   "page": "dusk",
+   "section": "The picture",
+   "caption": "Dusk on Shimmer.",
+   "file": "fx-dusk-shimmer.png"
+  },
+  {
+   "name": "fx-dusk-grain",
+   "page": "dusk",
+   "section": "Sliders",
+   "caption": "Dusk on Grain, its particles too short-lived for many to show in one still.",
+   "file": "fx-dusk-grain.png"
+  },
+  {
+   "name": "pitch",
+   "page": "pitch",
+   "section": "PITCH",
+   "caption": "PITCH with channel I on the V/Oct and GATE jacks, and channel II on Interval and Picus II, an octave down.",
+   "file": "pitch.png"
+  },
+  {
+   "name": "pitch-range",
+   "page": "pitch",
+   "section": "Range",
+   "caption": "Channel I's Notes over 3 octaves, and channel II on Harmony with its Range Off, its notes as they come.",
+   "file": "pitch-range.png"
   },
   {
    "name": "melody-rest",
@@ -359,11 +450,11 @@
    "file": "melody-rest.png"
   },
   {
-   "name": "melody",
+   "name": "melody-short",
    "page": "melody",
    "section": "Notes",
-   "caption": "Notes with a step touched, the page's eight steps filling the screen, each with its semitones as written.",
-   "file": "melody.png"
+   "caption": "A page of five steps, step 2 muted and keeping its outline, steps 6 to 8 off, blank and reading OFF.",
+   "file": "melody-short.png"
   },
   {
    "name": "melody-slide",
@@ -383,29 +474,15 @@
    "name": "melody-interval",
    "page": "melody",
    "section": "Interval",
-   "caption": "Interval, seven steps of a phrase and the shift on slider 8.",
+   "caption": "Interval's phrase about its middle, G#3, which the shift has walked four semitones under Bias; the copper marks show where each step lands.",
    "file": "melody-interval.png"
-  },
-  {
-   "name": "melody-mode-held",
-   "page": "melody",
-   "section": "Interval",
-   "caption": "CODER held on Interval, its three modes round the ring.",
-   "file": "melody-mode-held.png"
   },
   {
    "name": "melody-ch2",
    "page": "melody",
    "section": "Harmony",
-   "caption": "Harmony's Lines view, its sliders grouped as LINE, PITCH and CHANCE.",
+   "caption": "Harmony's lines over the chord, its sliders grouped as LINE, PITCH and CHANCE.",
    "file": "melody-ch2.png"
-  },
-  {
-   "name": "melody-ch2-view",
-   "page": "melody",
-   "section": "Harmony",
-   "caption": "Harmony's Keys view, the notes it plays on a keyboard.",
-   "file": "melody-ch2-view.png"
   },
   {
    "name": "melody-ch2-jack",
@@ -425,42 +502,49 @@
    "name": "quant-2",
    "page": "quant",
    "section": "Scale",
-   "caption": "The Scale view, the scale on its keyboard and its preset, slot and save.",
+   "caption": "The Scale view, Scale I and Scale II side by side, each on its keyboard with its name and count of notes, and each scale's Preset, Recall and Save to under it.",
    "file": "quant-2.png"
   },
   {
    "name": "rhythm",
    "page": "rhythm",
    "section": "Picus I and Picus II",
-   "caption": "Picus I, its four stages each reading 1 in 1, with stage B playing.",
+   "caption": "Both channels' rhythms, channel I's Picus I in focus and channel II's Picus II beside it.",
    "file": "rhythm.png"
   },
   {
    "name": "feel-late",
    "page": "rhythm",
    "section": "Feel",
-   "caption": "Feel's Late view, with three steps landing late and step 6 muted.",
+   "caption": "Picus I's Feel on Late, its pod across the sliders, three peas right of their steps' times and step 6 off.",
    "file": "feel-late.png"
   },
   {
    "name": "feel-vel",
    "page": "rhythm",
    "section": "Feel",
-   "caption": "Feel's velocity view, a different velocity on each step.",
+   "caption": "Picus I's Feel on Vel, each pea as large as its step's velocity.",
    "file": "feel-vel.png"
+  },
+  {
+   "name": "rhythm-ch2-feel",
+   "page": "rhythm",
+   "section": "Feel",
+   "caption": "Picus II's own Feel on Vel, channel II in focus beside channel I's Picus I.",
+   "file": "rhythm-ch2-feel.png"
   },
   {
    "name": "rhythm-pulse-2",
    "page": "rhythm",
    "section": "Pulse",
-   "caption": "Pulse at rest, the two lanes' steps on the grid and channel I's first eight on the columns.",
+   "caption": "Pulse in channel I's half: its lane in two rows of step pills, steps 1 to 8 on the columns (the row with copper rims), step 3 on x2; Picus II in channel II's half.",
    "file": "rhythm-pulse-2.png"
   },
   {
    "name": "rhythm-pulse",
    "page": "rhythm",
    "section": "Pulse",
-   "caption": "Pulse with a step touched, the grid filling the screen and channel I's steps 9 to 16 outlined.",
+   "caption": "Pulse with RHYTHM pressed again, steps 9 to 16 on the columns: step 9 at Max is tied into step 10, one long pill.",
    "file": "rhythm-pulse.png"
   },
   {
@@ -576,6 +660,13 @@
    "file": "memory-sheet.png"
   },
   {
+   "name": "memory-sheet-rhythms",
+   "page": "memory",
+   "section": "Load and save",
+   "caption": "Slot A2's sheet: channel I on Pulse as a gate wave, channel II's Interval phrase moving up each pass, and Picus II's hits with an accent, an off hit, a rest and a roll.",
+   "file": "memory-sheet-rhythms.png"
+  },
+  {
    "name": "memory-copy",
    "page": "memory",
    "section": "Copy, Move and Delete",
@@ -688,13 +779,6 @@
    "file": "slim-harmony.png"
   },
   {
-   "name": "slim-harmony-lines",
-   "page": "slim-pages",
-   "section": "HARMONY",
-   "caption": "HARMONY's Keys view, the notes on a keyboard.",
-   "file": "slim-harmony-lines.png"
-  },
-  {
    "name": "slim-quantizer",
    "page": "slim-pages",
    "section": "QUANT",
@@ -707,6 +791,13 @@
    "section": "QUANT",
    "caption": "QUANT with Notes on the Minor scale, its keyboard showing the notes let through.",
    "file": "slim-quantizer-scale-preset.png"
+  },
+  {
+   "name": "slim-quantizer-chord-idle",
+   "page": "slim-pages",
+   "section": "QUANT",
+   "caption": "Both channels on their V/Oct jacks and channel I on the Minor scale: Chord form grayed, because a scale goes by the root alone.",
+   "file": "slim-quantizer-chord-idle.png"
   },
   {
    "name": "slim-fx-chain-with-effects",
@@ -733,7 +824,7 @@
    "name": "slim-mixer-ext",
    "page": "slim-pages",
    "section": "MIXER",
-   "caption": "MIXER's EXT view: where EXT and FM go, and how much.",
+   "caption": "MIXER's EXT view: where MOD, EXT and FM go, and how much.",
    "file": "slim-mixer-ext.png"
   },
   {
@@ -754,7 +845,7 @@
    "name": "slim-memory-preview",
    "page": "slim-pages",
    "section": "MEMORY",
-   "caption": "CODER pushed once: slot A1's sheet over the rows, with its instrument, what plays it, its effects and its key.",
+   "caption": "CODER pushed once: slot A1's sheet over the rows, with each channel's instrument and mode, the Quantizer, the effect and the key.",
    "file": "slim-memory-preview.png"
   }
  ]

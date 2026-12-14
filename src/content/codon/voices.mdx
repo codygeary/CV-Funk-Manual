@@ -2,14 +2,15 @@
 title: VOICES
 group: Sound
 order: 210
-summary: Both channels side by side, each with its instrument, mode, pitch and glide.
+summary: Both channels side by side, each with its instrument, its mode, and what plays its notes and its gates.
 hue: voices
 figures:
   - name: voices-melody
-    caption: "VOICES with both channels playing: each picture names the channel's instrument, melody and rhythm, and draws its notes."
+    caption: "VOICES with both channels playing: each channel's instrument, its mode, and what plays its notes and its gates, over a picture of its notes."
 ---
 
-**VOICES** shows both channels at once: the first four columns are channel I's and the last four channel II's.
+**VOICES** sets up both channels at once: the first four columns are channel I's and the last four channel II's.
+A fresh Codon plays channel I from Notes and Picus I, and channel II from Interval and Picus II.
 
 <Figure name="voices-melody" />
 
@@ -19,9 +20,10 @@ figures:
 |---|---|
 | **Instrument** | the channel's instrument, one of the eight |
 | **Mode** | the instrument's mode |
-| **Octave**, **Semitone** or **Fine tune** | the channel's pitch, in the step its button picks |
-| **Glide** | how long a note glides to the next |
+| **Melody** | what plays the channel's notes: Harmony, Notes, Interval or the V/Oct jack |
+| **Gates** | what plays its gates: Picus I, Picus II, Pulse, the GATE jack or the clock |
 
-So that one slider reaches the whole range, the button over the pitch column steps what that column sets, from octaves to semitones to fine tuning.
-**Octave** is the one place a channel's octave is set: a sequencer's span, or the fold of the jack and Harmony, is its **Range** on [SOURCE](../source/).
-On VOICES, CODER turns the setting you last touched, so you can move a slider roughly and then set it exactly with CODER.
+CODER turns the instrument of the channel in focus, and an outline marks its column.
+Each melody has a page of its own on [MELODY](../melody/), and each source of gates on [RHYTHM](../rhythm/).
+Where each channel's notes sit, its octave, range, glide and delay, is set on [PITCH](../pitch/).
+[MODEL](../model/) shapes the instrument in focus with its own eight sliders, and its CODER reaches the mode as well.

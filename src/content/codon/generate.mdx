@@ -31,7 +31,9 @@ Pressing **CHORD** again goes to the Progression view, where each chord can be s
 ## How a progression is written
 
 A progression is a whole form, from 4 to 16 chords, written four chords a page from the page CODER is on, over as many pages as it needs, so a 12-bar blues fills three pages.
-The pages a progression fills form a block, marked by a line over their cards, and a block moves as one when you cut or paste it.
+The pages a progression fills form a block, drawn as one card with no gap between its pages, and a block moves as one when you cut or paste it.
+On an empty page, a progression fills that page and the empty pages after it first, and moves the pages after them along only as far as it still needs.
+A progression written past the song's end grows the song to take it, unless you have made your own Song chain.
 The pages are written only when **Family**, **Prog**, **Color** or **Var** turns, never otherwise, so chords you change by hand afterward stay as you set them.
 
 Every chord comes from the scale it lives in, so a family never writes a wrong interval.
@@ -40,10 +42,10 @@ A chord in the key has the key's scale, a chord borrowed from the parallel key h
 
 ## The page band
 
-The band across the top shows eight of the sixteen pages around the one CODER is on, each card listing its four chords, and a skipped chord is drawn dim.
-The page or block CODER is on is outlined, the orange line under a page's letter marks the page playing now, and a line along the top of the cards joins the pages of one block.
-While a loop plays, an orange bar runs along the foot of its pages, filling as each page plays.
-The message line above the band says what the buttons do now, such as "CODER: the page. 1-4: loop it", and what the last press did.
+The band across the top shows eight of the sixteen pages, each card listing its four chords, a skipped chord drawn dim and the chord playing lit gold.
+The block CODER is on stays on the fourth card while the pages move under it a card at each step, and moves to the first or the last cards only at either end, so the pages around it stay in view.
+The page or block CODER is on is outlined, the page playing now has its letter in copper, and the chord playing is lit gold.
+The message line above the band says what the buttons do now, such as "Pick a page with CODER and press play", and what the last press did.
 
 ## The columns
 
@@ -58,6 +60,8 @@ The message line above the band says what the buttons do now, such as "CODER: th
 | **CUT** and **PASTE** | moving pages, on columns 7 and 8 |
 
 On **Manual**, Generate writes nothing and its **Prog**, **Color** and **Var** columns are empty, so the chords are yours to set on the Progression view.
+On an empty page, **Family** reads Manual.
+Because Generate's pages are heard only when the song plays them, its columns take over as soon as a slider moves, on both control modes.
 
 ## The families
 

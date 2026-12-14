@@ -21,9 +21,9 @@
       "job": "Opens LFO: the LFO's wave, rate and depth.",
       "page": "lfo"
     },
-    "EXT MOD": {
-      "job": "Opens EXT MOD: where MOD, EXT and FM go, and how much.",
-      "page": "ext-mod"
+    "MOD": {
+      "job": "Opens MOD: where MOD, EXT and FM go, and how much.",
+      "page": "mod"
     },
     "FX": {
       "job": "Opens FX: the Chain of effects, and each effect's page.",
@@ -110,16 +110,16 @@
       "page": "jacks"
     },
     "FM": {
-      "job": "FM in, to the channels EXT MOD sends it to.",
-      "page": "ext-mod"
+      "job": "FM in, to the channels the MOD page sends it to.",
+      "page": "mod"
     },
-    "MOD": {
-      "job": "Modulation in: stands in for a channel's LFO, Env 1 or Env 2, as EXT MOD sets.",
-      "page": "ext-mod"
+    "MOD jack": {
+      "job": "Modulation in: stands in for a channel's LFO, Env 1 or Env 2, as the MOD page sets.",
+      "page": "mod"
     },
     "EXT": {
       "job": "Audio in, into the mix, an effect or an instrument.",
-      "page": "ext-mod"
+      "page": "mod"
     }
   },
   "byKind": {

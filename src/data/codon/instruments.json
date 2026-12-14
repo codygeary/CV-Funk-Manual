@@ -14,16 +14,16 @@
     ]
   },
   "vega": {
-    "name": "VEGA", "defaultMode": 1, "readMode": 0,
+    "name": "VEGA", "defaultMode": 0, "readMode": 0,
     "modes": ["Panel", "Vega", "Tuba", "Bass"],
     "sliders": [
-      {"name": "B-A mix", "bottom": "0% A", "default": "52% A", "top": "100% A"},
+      {"name": "B-A mix", "bottom": "0% A", "default": "50% A", "top": "100% A"},
       {"name": "Beat", "bottom": "-34.3 cents", "default": "+0.0 cents", "top": "+34.3 cents"},
       {"name": "Grit", "bottom": "x0.25", "default": "x1.00", "top": "x4.00"},
       {"name": "Filter", "bottom": "43 Hz", "default": "235 Hz", "top": "3.0 kHz"},
-      {"name": "Emphasis", "bottom": "0.0", "default": "0.9", "top": "10.0"},
-      {"name": "Filter contour", "bottom": "0%", "default": "93%", "top": "100%"},
-      {"name": "Decay", "bottom": "7 ms", "default": "1.7 s", "top": "2.8 s"},
+      {"name": "Emphasis", "bottom": "0.0", "default": "5.0", "top": "10.0"},
+      {"name": "Filter contour", "bottom": "0%", "default": "60%", "top": "100%"},
+      {"name": "Decay", "bottom": "7 ms", "default": "235 ms", "top": "2.8 s"},
       {"name": "Snarl", "bottom": "0%", "default": "0%", "top": "100%"}
     ]
   },

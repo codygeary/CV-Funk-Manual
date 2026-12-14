@@ -144,6 +144,7 @@ html{scroll-padding-top:20px}
 .cx-feat-shots{display:grid;gap:10px}
 .cx-feat-tiles{display:grid;gap:10px;grid-template-columns:1fr 1fr}
 .cx-feat-tiles.n8{grid-template-columns:repeat(4,1fr)}
+.cx-feat-tiles.n5 figure:last-child{grid-column:1/-1}
 .cx-feat-tiles figure{margin:0}
 .cx-feat-tiles img{display:block;width:100%;height:auto;border-radius:10px;background:#141210;border:1px solid var(--line);box-shadow:0 0 0 3px color-mix(in srgb,var(--hue) 18%,transparent)}
 .cx-feat-tiles figcaption{font:italic 700 12px var(--panel);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-top:6px;text-align:center}

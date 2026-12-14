@@ -13,11 +13,10 @@ const B = (map as { buttons: Record<string, Button> }).buttons;
 const HU = hues as Record<string, string>;
 const RT = ratios as Record<string, { file: string; w: number; h: number }>;
 const pages = new Map((await getCollection('codon')).map((p) => [p.slug, p.data.title]));
-// The panel's two groups, as printed: the sound, then the sequence; I/II and MEMORY by CODER
+// The panel's two pads, as printed: the sound's on top, the sequence's under it
 const GROUPS = [
-  { name: 'The sound', rows: [['VOICES', 'MODEL', 'ENV', 'LFO'], ['EXT MOD', 'FX', 'MIXER', 'VIEW']] },
-  { name: 'The sequence', rows: [['SOURCE', 'MELODY', 'QUANT', 'RHYTHM'], ['RUN', 'CLOCK', 'CHORD', 'SONG']] },
-  { name: 'By CODER', rows: [['I/II', 'MEMORY']] },
+  { name: 'The sound', rows: [['I/II', 'VIEW', 'MIXER'], ['ENV', 'LFO', 'MOD'], ['VOICES', 'MODEL', 'FX']] },
+  { name: 'The sequence', rows: [['QUANT', 'CHORD', 'SONG'], ['SOURCE', 'MELODY', 'RHYTHM'], ['RUN', 'CLOCK', 'MEMORY']] },
 ];
 const id = (b: string) => `mm-${b.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`;
 const first = 'VOICES';

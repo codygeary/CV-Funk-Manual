@@ -7,41 +7,42 @@ hue: melody
 figures:
   - name: melody-rest
     caption: Notes at rest, each column reading its step's degree over the chord and the note it plays, with step 6 muted.
-  - name: melody
-    caption: Notes with a step touched, the page's eight steps filling the screen, each with its semitones as written.
+  - name: melody-short
+    caption: A page of five steps, step 2 muted and keeping its outline, steps 6 to 8 off, blank and reading OFF.
   - name: melody-slide
     caption: The Slide view, with step 3 sliding 60% of its length and step 7 30%.
   - name: melody-ratchet
     caption: The Ratchet view, with step 4 played three times and step 8 twice.
   - name: melody-interval
-    caption: Interval, seven steps of a phrase and the shift on slider 8.
-  - name: melody-mode-held
-    caption: CODER held on Interval, its three modes round the ring.
+    caption: Interval's phrase about its middle, G#3, which the shift has walked four semitones under Bias; the copper marks show where each step lands.
   - name: melody-ch2
-    caption: Harmony's Lines view, its sliders grouped as LINE, PITCH and CHANCE.
-  - name: melody-ch2-view
-    caption: Harmony's Keys view, the notes it plays on a keyboard.
+    caption: Harmony's lines over the chord, its sliders grouped as LINE, PITCH and CHANCE.
   - name: melody-ch2-jack
     caption: V/Oct In, the note on the jack and the note it plays.
 ---
 
-**MELODY** shows whatever plays the notes of the channel in focus, chosen on [SOURCE](../source/), and pressing **MELODY** again steps through that source's views.
+**MELODY** shows whatever plays the notes of the channel in focus, chosen on [VOICES](../voices/), and pressing **MELODY** again steps through that source's views.
 The sources are Notes, Interval, Harmony and the V/Oct jack, and every note they play passes through the channel's Quantizer on [QUANT](../quant/).
 
 ## Notes
 
 Notes is an eight-step sequencer with eight pages, A to H, and **SONG** sets the order the pages play in.
+The page on screen shows once, as a letter beside the view's name in the info box, gold while it is the page playing and outlined while you edit another, and both channels' pictures show that page.
 Each slider sets its step's note, in semitones either way from the middle of the channel's range.
-Its column reads the note it plays now, fitted to the chord, with its degree over the chord and the semitones as written.
+Its column reads the note it plays now, fitted to the chord, and its degree over the chord.
 The button over a step mutes it, and its slider keeps the note for when the step is back on.
+The picture draws each step as a bar up or down from a middle line, the sliders' center, to its slider's place, so the melody keeps its shape whatever the chord, and the picture's top and foot are the ends of the channel's range.
+A copper mark on each bar shows the note the step lands on now, over faint lines at the chord's root (thicker) and fifth (thinner), and the other channel's half shows only its bars.
+Over the picture, at its right, the notes of its foot, its middle (in copper) and its top are named.
 
 <Figure name="melody-rest" />
 
-The page sits beside the other channel's picture at rest, and touching a step slider fills the screen with the page's eight steps.
-
-<Figure name="melody" />
+The page sits beside the other channel's picture, over the eight named columns, and stays that way while you set the steps.
 
 CODER sets **Edit page**, the page the sliders show, and **Steps on this page**, from 1 to 8.
+The steps past that length are off: their columns read OFF and the picture leaves them blank, while a muted step, a rest that still takes its time, keeps its outline.
+
+<Figure name="melody-short" />
 Notes has no mode, so the steps play as written.
 
 ## Slide and Ratchet
@@ -57,23 +58,21 @@ Notes and Interval both have two more views, Slide and Ratchet, each a value for
 ## Interval
 
 Interval walks a seven-step phrase around the keyboard: sliders 1 to 7 are the phrase, each step a pitch up to an octave either way of the middle.
+Each step's value reads as the note it lands on now, since the steps are free and the chord and the shifts so far decide where each one falls.
 Slider 8, **Shift a pass**, moves the whole phrase by up to 12 semitones either way each time round, and its button switches the shift off.
-The buttons over the steps skip them, and the phrase walks inside a window as wide as the channel's range.
+The shift is free too, read in hundredths of a semitone below one, so a small shift drifts the phrase through the scale and its steps change note one at a time, each on its own pass.
+The buttons over the steps switch them off, so the phrase passes them by: an off step reads OFF and the picture leaves it blank.
+The phrase walks inside a window as wide as the channel's range.
+The picture draws each step as a bar up or down from the phrase's middle (Bias plus the shift so far) to its slider's pitch, so the phrase keeps its shape whatever the chord, and the picture's top and foot are a step's reach, an octave either way.
+A copper mark on each bar shows the note the step lands on now, and faint lines mark the chord's root (thicker) and fifth (thinner), so the chords move the lines and the marks rather than the bars.
+The middle and the top and foot are named on the right, and Bias is named there too once the shift has moved the phrase off it.
 
 <Figure name="melody-interval" />
 
 CODER sets **Page** and **Bias**, which leans the walk up or down.
 Interval has eight pages, in step with Notes, so SONG's Notes order arranges both.
 
-Hold CODER and turn it to change what the phrase does at the edge of its window.
-
-| Mode | At the window's edge |
-|---|---|
-| **Wrap** (the default) | the phrase folds back by the window's width |
-| **Bounce** | the shift turns round and walks the other way |
-| **Shuffle** | the phrase wraps, and plays its steps in a new order each pass |
-
-<Figure name="melody-mode-held" />
+The steps always play in order, and when the shift carries the phrase past the edge of its window, the phrase folds back by the window's width.
 
 ## Harmony
 
@@ -94,11 +93,9 @@ Its sliders come in three groups, and the button over each switches its setting 
 
 Follow keeps to the followed note, Counter mirrors the melody about where it has been lately and lands on a chord tone, and Arp walks the chord's tones, starting again on each chord.
 A slider whose setting goes unheard, such as Shape while the line is on Follow, is dimmed.
-Pressing **MELODY** again steps between two views of the line, Lines and Keys.
+The picture draws both channels' lines over the chord's root and fifth, each line ending in the note it plays now, named on the right in its channel's color.
 
 <Figure name="melody-ch2" />
-
-<Figure name="melody-ch2-view" />
 
 ## V/Oct In
 

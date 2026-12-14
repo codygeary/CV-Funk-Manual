@@ -166,6 +166,13 @@ declare module 'astro:content' {
   collection: "codon";
   data: InferEntrySchema<"codon">
 } & { render(): Render[".mdx"] };
+"chains-to-try.mdx": {
+	id: "chains-to-try.mdx";
+  slug: "chains-to-try";
+  body: string;
+  collection: "codon";
+  data: InferEntrySchema<"codon">
+} & { render(): Render[".mdx"] };
 "chord.mdx": {
 	id: "chord.mdx";
   slug: "chord";
@@ -187,16 +194,16 @@ declare module 'astro:content' {
   collection: "codon";
   data: InferEntrySchema<"codon">
 } & { render(): Render[".mdx"] };
-"env.mdx": {
-	id: "env.mdx";
-  slug: "env";
+"dusk.mdx": {
+	id: "dusk.mdx";
+  slug: "dusk";
   body: string;
   collection: "codon";
   data: InferEntrySchema<"codon">
 } & { render(): Render[".mdx"] };
-"ext-mod.mdx": {
-	id: "ext-mod.mdx";
-  slug: "ext-mod";
+"env.mdx": {
+	id: "env.mdx";
+  slug: "env";
   body: string;
   collection: "codon";
   data: InferEntrySchema<"codon">
@@ -299,6 +306,13 @@ declare module 'astro:content' {
   collection: "codon";
   data: InferEntrySchema<"codon">
 } & { render(): Render[".mdx"] };
+"mod.mdx": {
+	id: "mod.mdx";
+  slug: "mod";
+  body: string;
+  collection: "codon";
+  data: InferEntrySchema<"codon">
+} & { render(): Render[".mdx"] };
 "model.mdx": {
 	id: "model.mdx";
   slug: "model";
@@ -323,6 +337,13 @@ declare module 'astro:content' {
 "patch-ideas.mdx": {
 	id: "patch-ideas.mdx";
   slug: "patch-ideas";
+  body: string;
+  collection: "codon";
+  data: InferEntrySchema<"codon">
+} & { render(): Render[".mdx"] };
+"pitch.mdx": {
+	id: "pitch.mdx";
+  slug: "pitch";
   body: string;
   collection: "codon";
   data: InferEntrySchema<"codon">
@@ -372,13 +393,6 @@ declare module 'astro:content' {
 "song.mdx": {
 	id: "song.mdx";
   slug: "song";
-  body: string;
-  collection: "codon";
-  data: InferEntrySchema<"codon">
-} & { render(): Render[".mdx"] };
-"source.mdx": {
-	id: "source.mdx";
-  slug: "source";
   body: string;
   collection: "codon";
   data: InferEntrySchema<"codon">

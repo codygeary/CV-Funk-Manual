@@ -12,12 +12,12 @@
   },
   {
    "id": 7,
-   "tip": "Octave: 0",
+   "tip": "Melody: Jack",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Glide: Off",
+   "tip": "Gates: Jack",
    "about": ""
   },
   {
@@ -32,22 +32,12 @@
   },
   {
    "id": 11,
-   "tip": "Octave: 0",
+   "tip": "Melody: Interval",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Glide: Off",
-   "about": ""
-  },
-  {
-   "id": 18,
-   "tip": "Octave: oct (on)",
-   "about": ""
-  },
-  {
-   "id": 22,
-   "tip": "Octave: oct (on)",
+   "tip": "Gates: Picus II",
    "about": ""
   },
   {
@@ -112,7 +102,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -159,12 +149,12 @@
   },
   {
    "id": 7,
-   "tip": "Octave: 0",
+   "tip": "Melody: Jack",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Glide: Off",
+   "tip": "Gates: Jack",
    "about": ""
   },
   {
@@ -179,22 +169,12 @@
   },
   {
    "id": 11,
-   "tip": "Octave: 0",
+   "tip": "Melody: Interval",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Glide: Off",
-   "about": ""
-  },
-  {
-   "id": 18,
-   "tip": "Octave: oct (on)",
-   "about": ""
-  },
-  {
-   "id": 22,
-   "tip": "Octave: oct (on)",
+   "tip": "Gates: Picus II",
    "about": ""
   },
   {
@@ -259,7 +239,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -306,12 +286,12 @@
   },
   {
    "id": 7,
-   "tip": "Octave: 0",
+   "tip": "Melody: Notes",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Glide: Off",
+   "tip": "Gates: Picus I",
    "about": ""
   },
   {
@@ -326,22 +306,12 @@
   },
   {
    "id": 11,
-   "tip": "Octave: 0",
+   "tip": "Melody: Interval",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Glide: Off",
-   "about": ""
-  },
-  {
-   "id": 18,
-   "tip": "Octave: oct (on)",
-   "about": ""
-  },
-  {
-   "id": 22,
-   "tip": "Octave: oct (on)",
+   "tip": "Gates: Picus II",
    "about": ""
   },
   {
@@ -406,7 +376,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -440,35 +410,55 @@
    "about": ""
   }
  ],
- "source": [
+ "pitch": [
   {
    "id": 5,
-   "tip": "Melody: Jack",
+   "tip": "Octave: 0",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Gates: Jack",
-   "about": ""
-  },
-  {
-   "id": 7,
    "tip": "Range: Off",
    "about": ""
   },
   {
+   "id": 7,
+   "tip": "Glide: Off",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Delay: Off",
+   "about": ""
+  },
+  {
    "id": 9,
-   "tip": "Melody: Interval",
+   "tip": "Octave: -1",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Gates: Picus II",
+   "tip": "Range: 2 oct",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Range: 2 oct",
+   "tip": "Glide: Off",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Delay: Off",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Octave: oct (on)",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Octave: oct (on)",
    "about": ""
   },
   {
@@ -488,7 +478,7 @@
   },
   {
    "id": 51,
-   "tip": "Instrument: OUROS",
+   "tip": "Fine tune: in tune",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -533,7 +523,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -710,7 +700,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -887,7 +877,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -1064,7 +1054,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -1101,7 +1091,7 @@
  "model-coder": [
   {
    "id": 5,
-   "tip": "B-A mix: 52% A",
+   "tip": "B-A mix: 50% A",
    "about": ""
   },
   {
@@ -1121,17 +1111,17 @@
   },
   {
    "id": 9,
-   "tip": "Emphasis: 0.9",
+   "tip": "Emphasis: 5.0",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Filter contour: 93%",
+   "tip": "Filter contour: 60%",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Decay: 1.7 s",
+   "tip": "Decay: 235 ms",
    "about": ""
   },
   {
@@ -1146,7 +1136,7 @@
   },
   {
    "id": 17,
-   "tip": "Osc B interval: 1:1 (preset)",
+   "tip": "Osc B interval: 1:1",
    "about": ""
   },
   {
@@ -1241,7 +1231,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -1418,7 +1408,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -1455,7 +1445,7 @@
  "model-vega-panel": [
   {
    "id": 5,
-   "tip": "B-A mix: 52% A",
+   "tip": "B-A mix: 50% A",
    "about": ""
   },
   {
@@ -1475,17 +1465,17 @@
   },
   {
    "id": 9,
-   "tip": "Emphasis: 0.9",
+   "tip": "Emphasis: 5.0",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Filter contour: 93%",
+   "tip": "Filter contour: 60%",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Decay: 86 ms",
+   "tip": "Decay: 235 ms",
    "about": ""
   },
   {
@@ -1595,7 +1585,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -1772,7 +1762,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -1809,7 +1799,7 @@
  "wave-vega": [
   {
    "id": 5,
-   "tip": "B-A mix: 52% A",
+   "tip": "B-A mix: 50% A",
    "about": ""
   },
   {
@@ -1829,17 +1819,17 @@
   },
   {
    "id": 9,
-   "tip": "Emphasis: 0.9",
+   "tip": "Emphasis: 5.0",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Filter contour: 93%",
+   "tip": "Filter contour: 60%",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Decay: 1.7 s",
+   "tip": "Decay: 235 ms",
    "about": ""
   },
   {
@@ -1854,7 +1844,7 @@
   },
   {
    "id": 17,
-   "tip": "Osc B interval: 1:1 (preset)",
+   "tip": "Osc B interval: 1:1",
    "about": ""
   },
   {
@@ -1949,7 +1939,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -2126,7 +2116,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -2303,7 +2293,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -2480,7 +2470,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -2657,7 +2647,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -2834,7 +2824,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -3011,7 +3001,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -3173,7 +3163,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -3210,7 +3200,7 @@
  "lfo-2": [
   {
    "id": 5,
-   "tip": "B-A mix: 52% A",
+   "tip": "B-A mix: 50% A",
    "about": ""
   },
   {
@@ -3230,17 +3220,17 @@
   },
   {
    "id": 9,
-   "tip": "Emphasis: 0.9",
+   "tip": "Emphasis: 5.0",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Filter contour: 93%",
+   "tip": "Filter contour: 60%",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Decay: 1.7 s",
+   "tip": "Decay: 235 ms",
    "about": ""
   },
   {
@@ -3255,7 +3245,7 @@
   },
   {
    "id": 17,
-   "tip": "Osc B interval: 1:1 (preset)",
+   "tip": "Osc B interval: 1:1",
    "about": ""
   },
   {
@@ -3350,7 +3340,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -3512,7 +3502,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -3674,7 +3664,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -3741,12 +3731,12 @@
   },
   {
    "id": 11,
-   "tip": "EXT stage 1: Haze",
+   "tip": "EXT stage 2: Haze",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "EXT stage 2: none",
+   "tip": "EXT stage 3: none",
    "about": ""
   },
   {
@@ -3781,12 +3771,12 @@
   },
   {
    "id": 22,
-   "tip": "EXT stage 1: Haze on",
+   "tip": "EXT stage 2: Haze on",
    "about": ""
   },
   {
    "id": 23,
-   "tip": "EXT stage 2: empty",
+   "tip": "EXT stage 3: empty",
    "about": ""
   },
   {
@@ -3851,7 +3841,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -3918,12 +3908,12 @@
   },
   {
    "id": 11,
-   "tip": "EXT stage 1: Haze",
+   "tip": "EXT stage 2: Haze",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "EXT stage 2: none",
+   "tip": "EXT stage 3: none",
    "about": ""
   },
   {
@@ -3958,12 +3948,12 @@
   },
   {
    "id": 22,
-   "tip": "EXT stage 1: Haze on",
+   "tip": "EXT stage 2: Haze on",
    "about": ""
   },
   {
    "id": 23,
-   "tip": "EXT stage 2: empty",
+   "tip": "EXT stage 3: empty",
    "about": ""
   },
   {
@@ -4028,7 +4018,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -4095,12 +4085,12 @@
   },
   {
    "id": 11,
-   "tip": "EXT stage 1: Haze",
+   "tip": "EXT stage 2: Haze",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "EXT stage 2: none",
+   "tip": "EXT stage 3: none",
    "about": ""
   },
   {
@@ -4135,12 +4125,12 @@
   },
   {
    "id": 22,
-   "tip": "EXT stage 1: Haze on",
+   "tip": "EXT stage 2: Haze on",
    "about": ""
   },
   {
    "id": 23,
-   "tip": "EXT stage 2: empty",
+   "tip": "EXT stage 3: empty",
    "about": ""
   },
   {
@@ -4205,7 +4195,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -4272,12 +4262,12 @@
   },
   {
    "id": 11,
-   "tip": "EXT stage 1: Haze",
+   "tip": "EXT stage 2: Haze",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "EXT stage 2: none",
+   "tip": "EXT stage 3: none",
    "about": ""
   },
   {
@@ -4312,12 +4302,12 @@
   },
   {
    "id": 22,
-   "tip": "EXT stage 1: Haze on",
+   "tip": "EXT stage 2: Haze on",
    "about": ""
   },
   {
    "id": 23,
-   "tip": "EXT stage 2: empty",
+   "tip": "EXT stage 3: empty",
    "about": ""
   },
   {
@@ -4382,7 +4372,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -4449,12 +4439,12 @@
   },
   {
    "id": 11,
-   "tip": "EXT stage 1: Haze",
+   "tip": "EXT stage 2: Haze",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "EXT stage 2: none",
+   "tip": "EXT stage 3: none",
    "about": ""
   },
   {
@@ -4489,12 +4479,12 @@
   },
   {
    "id": 22,
-   "tip": "EXT stage 1: Haze on",
+   "tip": "EXT stage 2: Haze on",
    "about": ""
   },
   {
    "id": 23,
-   "tip": "EXT stage 2: empty",
+   "tip": "EXT stage 3: empty",
    "about": ""
   },
   {
@@ -4559,7 +4549,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -4626,12 +4616,12 @@
   },
   {
    "id": 11,
-   "tip": "EXT stage 1: Haze",
+   "tip": "EXT stage 2: Haze",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "EXT stage 2: none",
+   "tip": "EXT stage 3: none",
    "about": ""
   },
   {
@@ -4666,12 +4656,12 @@
   },
   {
    "id": 22,
-   "tip": "EXT stage 1: Haze on",
+   "tip": "EXT stage 2: Haze on",
    "about": ""
   },
   {
    "id": 23,
-   "tip": "EXT stage 2: empty",
+   "tip": "EXT stage 3: empty",
    "about": ""
   },
   {
@@ -4736,7 +4726,1600 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "fx-chain-ext-joins": [
+  {
+   "id": 5,
+   "tip": "Ch I stage 1: Tatami",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Ch I stage 2: none",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Ch I stage 3: HotPot Stir",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Ch II stage 1: none",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Ch II stage 2: Haze",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Ch II stage 3: HotPot Shabu",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "EXT stage 2: Tri-Delay",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "EXT stage 3: HotPot Fan",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Ch I stage 1: Tatami on",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Ch I stage 2: empty",
+   "about": ""
+  },
+  {
+   "id": 18,
+   "tip": "Ch I stage 3: HotPot on",
+   "about": ""
+  },
+  {
+   "id": 19,
+   "tip": "Ch II stage 1: empty",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Ch II stage 2: Haze on",
+   "about": ""
+  },
+  {
+   "id": 21,
+   "tip": "Ch II stage 3: HotPot on",
+   "about": ""
+  },
+  {
+   "id": 22,
+   "tip": "EXT stage 2: Tri-Delay on",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "EXT stage 3: HotPot on",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Effects: Tatami",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "fx-recipe-pedalboard": [
+  {
+   "id": 5,
+   "tip": "Ch I stage 1: Fuzzy",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Ch I stage 2: Haze",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Ch I stage 3: Tri-Delay",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Ch II stage 1: none",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Ch II stage 2: none",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Ch II stage 3: HotPot Shabu",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "EXT stage 2: none",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "EXT stage 3: none",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Ch I stage 1: Fuzzy on",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Ch I stage 2: Haze on",
+   "about": ""
+  },
+  {
+   "id": 18,
+   "tip": "Ch I stage 3: Tri-Delay on",
+   "about": ""
+  },
+  {
+   "id": 19,
+   "tip": "Ch II stage 1: empty",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Ch II stage 2: empty",
+   "about": ""
+  },
+  {
+   "id": 21,
+   "tip": "Ch II stage 3: HotPot on",
+   "about": ""
+  },
+  {
+   "id": 22,
+   "tip": "EXT stage 2: empty",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "EXT stage 3: empty",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Effects: Fuzzy",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "fx-recipe-one-room": [
+  {
+   "id": 5,
+   "tip": "Ch I stage 1: Tatami",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Ch I stage 2: Tri-Delay",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Ch I stage 3: HotPot Stir",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Ch II stage 1: none",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Ch II stage 2: Haze",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Ch II stage 3: HotPot Shabu",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "EXT stage 2: none",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "EXT stage 3: none",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Ch I stage 1: Tatami on",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Ch I stage 2: Tri-Delay on",
+   "about": ""
+  },
+  {
+   "id": 18,
+   "tip": "Ch I stage 3: HotPot on",
+   "about": ""
+  },
+  {
+   "id": 19,
+   "tip": "Ch II stage 1: empty",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Ch II stage 2: Haze on",
+   "about": ""
+  },
+  {
+   "id": 21,
+   "tip": "Ch II stage 3: HotPot on",
+   "about": ""
+  },
+  {
+   "id": 22,
+   "tip": "EXT stage 2: empty",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "EXT stage 3: empty",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Effects: Tatami",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "fx-recipe-ambient-pad": [
+  {
+   "id": 5,
+   "tip": "Ch I stage 1: Haze",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Ch I stage 2: Dusk",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Ch I stage 3: HotPot Fan",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Ch II stage 1: none",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Ch II stage 2: Tri-Delay",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Ch II stage 3: none",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "EXT stage 2: none",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "EXT stage 3: none",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Ch I stage 1: Haze on",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Ch I stage 2: Dusk on",
+   "about": ""
+  },
+  {
+   "id": 18,
+   "tip": "Ch I stage 3: HotPot on",
+   "about": ""
+  },
+  {
+   "id": 19,
+   "tip": "Ch II stage 1: empty",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Ch II stage 2: Tri-Delay on",
+   "about": ""
+  },
+  {
+   "id": 21,
+   "tip": "Ch II stage 3: empty",
+   "about": ""
+  },
+  {
+   "id": 22,
+   "tip": "EXT stage 2: empty",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "EXT stage 3: empty",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Effects: Haze",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "fx-recipe-bass-grit": [
+  {
+   "id": 5,
+   "tip": "Ch I stage 1: Tri-Delay",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Ch I stage 2: Haze",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Ch I stage 3: none",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Ch II stage 1: Fuzzy",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Ch II stage 2: Tatami",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Ch II stage 3: none",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "EXT stage 2: none",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "EXT stage 3: none",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Ch I stage 1: Tri-Delay on",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Ch I stage 2: Haze on",
+   "about": ""
+  },
+  {
+   "id": 18,
+   "tip": "Ch I stage 3: empty",
+   "about": ""
+  },
+  {
+   "id": 19,
+   "tip": "Ch II stage 1: Fuzzy on",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Ch II stage 2: Tatami on",
+   "about": ""
+  },
+  {
+   "id": 21,
+   "tip": "Ch II stage 3: empty",
+   "about": ""
+  },
+  {
+   "id": 22,
+   "tip": "EXT stage 2: empty",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "EXT stage 3: empty",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Effects: Delay",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "fx-recipe-fuzz-into-grains": [
+  {
+   "id": 5,
+   "tip": "Ch I stage 1: Fuzzy",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Ch I stage 2: Dusk",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Ch I stage 3: Tri-Delay",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Ch II stage 1: none",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Ch II stage 2: none",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Ch II stage 3: Haze",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "EXT stage 2: none",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "EXT stage 3: none",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Ch I stage 1: Fuzzy on",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Ch I stage 2: Dusk on",
+   "about": ""
+  },
+  {
+   "id": 18,
+   "tip": "Ch I stage 3: Tri-Delay on",
+   "about": ""
+  },
+  {
+   "id": 19,
+   "tip": "Ch II stage 1: empty",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Ch II stage 2: empty",
+   "about": ""
+  },
+  {
+   "id": 21,
+   "tip": "Ch II stage 3: Haze on",
+   "about": ""
+  },
+  {
+   "id": 22,
+   "tip": "EXT stage 2: empty",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "EXT stage 3: empty",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Effects: Fuzzy",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "fx-recipe-one-delay": [
+  {
+   "id": 5,
+   "tip": "Ch I stage 1: Haze",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Ch I stage 2: Tri-Delay",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Ch I stage 3: HotPot Stir",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Ch II stage 1: Tatami",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Ch II stage 2: Tri-Delay",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Ch II stage 3: none",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "EXT stage 2: none",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "EXT stage 3: none",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Ch I stage 1: Haze on",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Ch I stage 2: Tri-Delay on",
+   "about": ""
+  },
+  {
+   "id": 18,
+   "tip": "Ch I stage 3: HotPot on",
+   "about": ""
+  },
+  {
+   "id": 19,
+   "tip": "Ch II stage 1: Tatami on",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Ch II stage 2: Tri-Delay on",
+   "about": ""
+  },
+  {
+   "id": 21,
+   "tip": "Ch II stage 3: empty",
+   "about": ""
+  },
+  {
+   "id": 22,
+   "tip": "EXT stage 2: empty",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "EXT stage 3: empty",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Effects: Haze",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "fx-recipe-fold-and-smear": [
+  {
+   "id": 5,
+   "tip": "Ch I stage 1: Tatami",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Ch I stage 2: Haze",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Ch I stage 3: Dusk",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Ch II stage 1: none",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Ch II stage 2: Tri-Delay",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Ch II stage 3: HotPot Shabu",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "EXT stage 2: none",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "EXT stage 3: none",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Ch I stage 1: Tatami on",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Ch I stage 2: Haze on",
+   "about": ""
+  },
+  {
+   "id": 18,
+   "tip": "Ch I stage 3: Dusk on",
+   "about": ""
+  },
+  {
+   "id": 19,
+   "tip": "Ch II stage 1: empty",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Ch II stage 2: Tri-Delay on",
+   "about": ""
+  },
+  {
+   "id": 21,
+   "tip": "Ch II stage 3: HotPot on",
+   "about": ""
+  },
+  {
+   "id": 22,
+   "tip": "EXT stage 2: empty",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "EXT stage 3: empty",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Effects: Tatami",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "fx-recipe-dirty-dub": [
+  {
+   "id": 5,
+   "tip": "Ch I stage 1: Fuzzy",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Ch I stage 2: Tri-Delay",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Ch I stage 3: HotPot Stir",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Ch II stage 1: none",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Ch II stage 2: Tatami",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Ch II stage 3: HotPot Shabu",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "EXT stage 2: none",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "EXT stage 3: none",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Ch I stage 1: Fuzzy on",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Ch I stage 2: Tri-Delay on",
+   "about": ""
+  },
+  {
+   "id": 18,
+   "tip": "Ch I stage 3: HotPot on",
+   "about": ""
+  },
+  {
+   "id": 19,
+   "tip": "Ch II stage 1: empty",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Ch II stage 2: Tatami on",
+   "about": ""
+  },
+  {
+   "id": 21,
+   "tip": "Ch II stage 3: HotPot on",
+   "about": ""
+  },
+  {
+   "id": 22,
+   "tip": "EXT stage 2: empty",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "EXT stage 3: empty",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Effects: Fuzzy",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -4803,12 +6386,12 @@
   },
   {
    "id": 11,
-   "tip": "EXT stage 1: none",
+   "tip": "EXT stage 2: none",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "EXT stage 2: none",
+   "tip": "EXT stage 3: none",
    "about": ""
   },
   {
@@ -4843,12 +6426,12 @@
   },
   {
    "id": 22,
-   "tip": "EXT stage 1: empty",
+   "tip": "EXT stage 2: empty",
    "about": ""
   },
   {
    "id": 23,
-   "tip": "EXT stage 2: empty",
+   "tip": "EXT stage 3: empty",
    "about": ""
   },
   {
@@ -4913,7 +6496,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -4980,12 +6563,12 @@
   },
   {
    "id": 11,
-   "tip": "EXT stage 1: none",
+   "tip": "EXT stage 2: none",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "EXT stage 2: none",
+   "tip": "EXT stage 3: none",
    "about": ""
   },
   {
@@ -5020,12 +6603,12 @@
   },
   {
    "id": 22,
-   "tip": "EXT stage 1: empty",
+   "tip": "EXT stage 2: empty",
    "about": ""
   },
   {
    "id": 23,
-   "tip": "EXT stage 2: empty",
+   "tip": "EXT stage 3: empty",
    "about": ""
   },
   {
@@ -5090,7 +6673,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -5157,12 +6740,12 @@
   },
   {
    "id": 11,
-   "tip": "EXT stage 1: none",
+   "tip": "EXT stage 2: none",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "EXT stage 2: none",
+   "tip": "EXT stage 3: none",
    "about": ""
   },
   {
@@ -5197,12 +6780,12 @@
   },
   {
    "id": 22,
-   "tip": "EXT stage 1: empty",
+   "tip": "EXT stage 2: empty",
    "about": ""
   },
   {
    "id": 23,
-   "tip": "EXT stage 2: empty",
+   "tip": "EXT stage 3: empty",
    "about": ""
   },
   {
@@ -5267,7 +6850,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -5314,32 +6897,32 @@
   },
   {
    "id": 7,
-   "tip": "Broth (send): 25%",
-   "about": ""
-  },
-  {
-   "id": 8,
    "tip": "MSG (decay): 880 ms",
    "about": ""
   },
   {
-   "id": 9,
+   "id": 8,
    "tip": "Steam (diffusion): 38%",
    "about": ""
   },
   {
-   "id": 10,
+   "id": 9,
    "tip": "Lid (damping): 8.1 kHz",
    "about": ""
   },
   {
-   "id": 11,
+   "id": 10,
    "tip": "Pot (size): 1.00x",
    "about": ""
   },
   {
-   "id": 12,
+   "id": 11,
    "tip": "Spice (cues): 100%",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Broth (wet): 25%",
    "about": ""
   },
   {
@@ -5354,32 +6937,32 @@
   },
   {
    "id": 18,
-   "tip": "Broth (send): none",
-   "about": ""
-  },
-  {
-   "id": 19,
    "tip": "MSG (decay): none",
    "about": ""
   },
   {
-   "id": 20,
+   "id": 19,
    "tip": "Steam (diffusion): none",
    "about": ""
   },
   {
-   "id": 21,
+   "id": 20,
    "tip": "Lid (damping): none",
    "about": ""
   },
   {
-   "id": 22,
+   "id": 21,
    "tip": "Pot (size): none",
    "about": ""
   },
   {
-   "id": 23,
+   "id": 22,
    "tip": "Spice (cues): none",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "Broth (wet): none",
    "about": ""
   },
   {
@@ -5399,7 +6982,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: HotPot",
+   "tip": "Mode: Mirrored",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -5444,7 +7027,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -5491,32 +7074,32 @@
   },
   {
    "id": 7,
-   "tip": "Broth (send): 25%",
-   "about": ""
-  },
-  {
-   "id": 8,
    "tip": "MSG (decay): 880 ms",
    "about": ""
   },
   {
-   "id": 9,
+   "id": 8,
    "tip": "Steam (diffusion): 38%",
    "about": ""
   },
   {
-   "id": 10,
+   "id": 9,
    "tip": "Lid (damping): 8.1 kHz",
    "about": ""
   },
   {
-   "id": 11,
+   "id": 10,
    "tip": "Pot (size): 1.00x",
    "about": ""
   },
   {
-   "id": 12,
+   "id": 11,
    "tip": "Spice (cues): 100%",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Broth (wet): 25%",
    "about": ""
   },
   {
@@ -5531,32 +7114,32 @@
   },
   {
    "id": 18,
-   "tip": "Broth (send): none",
-   "about": ""
-  },
-  {
-   "id": 19,
    "tip": "MSG (decay): none",
    "about": ""
   },
   {
-   "id": 20,
+   "id": 19,
    "tip": "Steam (diffusion): none",
    "about": ""
   },
   {
-   "id": 21,
+   "id": 20,
    "tip": "Lid (damping): none",
    "about": ""
   },
   {
-   "id": 22,
+   "id": 21,
    "tip": "Pot (size): none",
    "about": ""
   },
   {
-   "id": 23,
+   "id": 22,
    "tip": "Spice (cues): none",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "Broth (wet): none",
    "about": ""
   },
   {
@@ -5576,7 +7159,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: HotPot",
+   "tip": "Mode: Mirrored",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -5621,7 +7204,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -5668,32 +7251,32 @@
   },
   {
    "id": 7,
-   "tip": "Broth (send): 90%",
+   "tip": "MSG (decay): 8.8 s",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "MSG (decay): 880 ms",
+   "tip": "Steam (diffusion): 38%",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Steam (diffusion): 90%",
+   "tip": "Lid (damping): 14.8 kHz",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Lid (damping): 8.1 kHz",
-   "about": ""
-  },
-  {
-   "id": 11,
    "tip": "Pot (size): 1.00x",
    "about": ""
   },
   {
+   "id": 11,
+   "tip": "Spice (cues): 100%",
+   "about": ""
+  },
+  {
    "id": 12,
-   "tip": "Spice (cues): 300%",
+   "tip": "Broth (wet): 100%",
    "about": ""
   },
   {
@@ -5708,32 +7291,32 @@
   },
   {
    "id": 18,
-   "tip": "Broth (send): none",
-   "about": ""
-  },
-  {
-   "id": 19,
    "tip": "MSG (decay): none",
    "about": ""
   },
   {
-   "id": 20,
+   "id": 19,
    "tip": "Steam (diffusion): none",
    "about": ""
   },
   {
-   "id": 21,
+   "id": 20,
    "tip": "Lid (damping): none",
    "about": ""
   },
   {
-   "id": 22,
+   "id": 21,
    "tip": "Pot (size): none",
    "about": ""
   },
   {
-   "id": 23,
+   "id": 22,
    "tip": "Spice (cues): none",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "Broth (wet): none",
    "about": ""
   },
   {
@@ -5753,7 +7336,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: HotPot",
+   "tip": "Mode: Mirrored",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -5798,7 +7381,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -5870,7 +7453,7 @@
   },
   {
    "id": 12,
-   "tip": "Circuit: Hornet",
+   "tip": "Mix: Wet",
    "about": ""
   },
   {
@@ -5910,7 +7493,7 @@
   },
   {
    "id": 23,
-   "tip": "Taps 1, 3 spread: none",
+   "tip": "Mix: none",
    "about": ""
   },
   {
@@ -5930,7 +7513,7 @@
   },
   {
    "id": 51,
-   "tip": "Model: Ridges",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -5975,7 +7558,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -6022,32 +7605,32 @@
   },
   {
    "id": 7,
-   "tip": "Broth (send): 90%",
+   "tip": "MSG (decay): 8.8 s",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "MSG (decay): 880 ms",
+   "tip": "Steam (diffusion): 38%",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Steam (diffusion): 90%",
+   "tip": "Lid (damping): 14.8 kHz",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Lid (damping): 8.1 kHz",
-   "about": ""
-  },
-  {
-   "id": 11,
    "tip": "Pot (size): 1.00x",
    "about": ""
   },
   {
+   "id": 11,
+   "tip": "Spice (cues): 100%",
+   "about": ""
+  },
+  {
    "id": 12,
-   "tip": "Spice (cues): 300%",
+   "tip": "Broth (wet): 100%",
    "about": ""
   },
   {
@@ -6062,32 +7645,32 @@
   },
   {
    "id": 18,
-   "tip": "Broth (send): none",
-   "about": ""
-  },
-  {
-   "id": 19,
    "tip": "MSG (decay): none",
    "about": ""
   },
   {
-   "id": 20,
+   "id": 19,
    "tip": "Steam (diffusion): none",
    "about": ""
   },
   {
-   "id": 21,
+   "id": 20,
    "tip": "Lid (damping): none",
    "about": ""
   },
   {
-   "id": 22,
+   "id": 21,
    "tip": "Pot (size): none",
    "about": ""
   },
   {
-   "id": 23,
+   "id": 22,
    "tip": "Spice (cues): none",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "Broth (wet): none",
    "about": ""
   },
   {
@@ -6107,7 +7690,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: HotPot",
+   "tip": "Mode: Mirrored",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -6152,7 +7735,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -6199,32 +7782,32 @@
   },
   {
    "id": 7,
-   "tip": "Broth (send): 90%",
+   "tip": "MSG (decay): 8.8 s",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "MSG (decay): 880 ms",
+   "tip": "Steam (diffusion): 38%",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Steam (diffusion): 90%",
+   "tip": "Lid (damping): 14.8 kHz",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Lid (damping): 8.1 kHz",
-   "about": ""
-  },
-  {
-   "id": 11,
    "tip": "Pot (size): 1.00x",
    "about": ""
   },
   {
+   "id": 11,
+   "tip": "Spice (cues): 100%",
+   "about": ""
+  },
+  {
    "id": 12,
-   "tip": "Spice (cues): 300%",
+   "tip": "Broth (wet): 100%",
    "about": ""
   },
   {
@@ -6239,32 +7822,32 @@
   },
   {
    "id": 18,
-   "tip": "Broth (send): none",
-   "about": ""
-  },
-  {
-   "id": 19,
    "tip": "MSG (decay): none",
    "about": ""
   },
   {
-   "id": 20,
+   "id": 19,
    "tip": "Steam (diffusion): none",
    "about": ""
   },
   {
-   "id": 21,
+   "id": 20,
    "tip": "Lid (damping): none",
    "about": ""
   },
   {
-   "id": 22,
+   "id": 21,
    "tip": "Pot (size): none",
    "about": ""
   },
   {
-   "id": 23,
+   "id": 22,
    "tip": "Spice (cues): none",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "Broth (wet): none",
    "about": ""
   },
   {
@@ -6284,7 +7867,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: HotPot",
+   "tip": "Mode: Mirrored",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -6329,7 +7912,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -6376,32 +7959,32 @@
   },
   {
    "id": 7,
-   "tip": "Broth (send): 90%",
+   "tip": "MSG (decay): 8.8 s",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "MSG (decay): 880 ms",
+   "tip": "Steam (diffusion): 38%",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Steam (diffusion): 90%",
+   "tip": "Lid (damping): 14.8 kHz",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Lid (damping): 8.1 kHz",
-   "about": ""
-  },
-  {
-   "id": 11,
    "tip": "Pot (size): 1.00x",
    "about": ""
   },
   {
+   "id": 11,
+   "tip": "Spice (cues): 100%",
+   "about": ""
+  },
+  {
    "id": 12,
-   "tip": "Spice (cues): 300%",
+   "tip": "Broth (wet): 100%",
    "about": ""
   },
   {
@@ -6416,32 +7999,32 @@
   },
   {
    "id": 18,
-   "tip": "Broth (send): none",
-   "about": ""
-  },
-  {
-   "id": 19,
    "tip": "MSG (decay): none",
    "about": ""
   },
   {
-   "id": 20,
+   "id": 19,
    "tip": "Steam (diffusion): none",
    "about": ""
   },
   {
-   "id": 21,
+   "id": 20,
    "tip": "Lid (damping): none",
    "about": ""
   },
   {
-   "id": 22,
+   "id": 21,
    "tip": "Pot (size): none",
    "about": ""
   },
   {
-   "id": 23,
+   "id": 22,
    "tip": "Spice (cues): none",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "Broth (wet): none",
    "about": ""
   },
   {
@@ -6461,7 +8044,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: HotPot",
+   "tip": "Mode: Mirrored",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -6506,7 +8089,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -6553,32 +8136,32 @@
   },
   {
    "id": 7,
-   "tip": "Broth (send): 90%",
+   "tip": "MSG (decay): 8.8 s",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "MSG (decay): 880 ms",
+   "tip": "Steam (diffusion): 38%",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Steam (diffusion): 90%",
+   "tip": "Lid (damping): 14.8 kHz",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Lid (damping): 8.1 kHz",
-   "about": ""
-  },
-  {
-   "id": 11,
    "tip": "Pot (size): 1.00x",
    "about": ""
   },
   {
+   "id": 11,
+   "tip": "Spice (cues): 100%",
+   "about": ""
+  },
+  {
    "id": 12,
-   "tip": "Spice (cues): 300%",
+   "tip": "Broth (wet): 100%",
    "about": ""
   },
   {
@@ -6593,32 +8176,32 @@
   },
   {
    "id": 18,
-   "tip": "Broth (send): none",
-   "about": ""
-  },
-  {
-   "id": 19,
    "tip": "MSG (decay): none",
    "about": ""
   },
   {
-   "id": 20,
+   "id": 19,
    "tip": "Steam (diffusion): none",
    "about": ""
   },
   {
-   "id": 21,
+   "id": 20,
    "tip": "Lid (damping): none",
    "about": ""
   },
   {
-   "id": 22,
+   "id": 21,
    "tip": "Pot (size): none",
    "about": ""
   },
   {
-   "id": 23,
+   "id": 22,
    "tip": "Spice (cues): none",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "Broth (wet): none",
    "about": ""
   },
   {
@@ -6638,7 +8221,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: HotPot",
+   "tip": "Mode: Mirrored",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -6683,7 +8266,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -6730,32 +8313,32 @@
   },
   {
    "id": 7,
-   "tip": "Broth (send): 0%",
+   "tip": "MSG (decay): 120 ms",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "MSG (decay): 12.0 s",
+   "tip": "Steam (diffusion): 100%",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Steam (diffusion): 38%",
+   "tip": "Lid (damping): 8.1 kHz",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Lid (damping): 1.0 kHz",
+   "tip": "Pot (size): 0.25x",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Pot (size): 10.00x",
+   "tip": "Spice (cues): 300%",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Spice (cues): 100%",
+   "tip": "Broth (wet): 25%",
    "about": ""
   },
   {
@@ -6770,32 +8353,32 @@
   },
   {
    "id": 18,
-   "tip": "Broth (send): none",
-   "about": ""
-  },
-  {
-   "id": 19,
    "tip": "MSG (decay): none",
    "about": ""
   },
   {
-   "id": 20,
+   "id": 19,
    "tip": "Steam (diffusion): none",
    "about": ""
   },
   {
-   "id": 21,
+   "id": 20,
    "tip": "Lid (damping): none",
    "about": ""
   },
   {
-   "id": 22,
+   "id": 21,
    "tip": "Pot (size): none",
    "about": ""
   },
   {
-   "id": 23,
+   "id": 22,
    "tip": "Spice (cues): none",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "Broth (wet): none",
    "about": ""
   },
   {
@@ -6815,7 +8398,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: HotPot",
+   "tip": "Mode: Mirrored",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -6860,7 +8443,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -6907,32 +8490,32 @@
   },
   {
    "id": 7,
-   "tip": "Broth (send): 55%",
+   "tip": "MSG (decay): 2.1 s",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "MSG (decay): 215 ms",
+   "tip": "Steam (diffusion): 20%",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Steam (diffusion): 38%",
+   "tip": "Lid (damping): 8.1 kHz",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Lid (damping): 3.9 kHz",
+   "tip": "Pot (size): 1.31x",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Pot (size): 0.25x",
+   "tip": "Spice (cues): 0%",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Spice (cues): 100%",
+   "tip": "Broth (wet): 25%",
    "about": ""
   },
   {
@@ -6947,32 +8530,32 @@
   },
   {
    "id": 18,
-   "tip": "Broth (send): none",
-   "about": ""
-  },
-  {
-   "id": 19,
    "tip": "MSG (decay): none",
    "about": ""
   },
   {
-   "id": 20,
+   "id": 19,
    "tip": "Steam (diffusion): none",
    "about": ""
   },
   {
-   "id": 21,
+   "id": 20,
    "tip": "Lid (damping): none",
    "about": ""
   },
   {
-   "id": 22,
+   "id": 21,
    "tip": "Pot (size): none",
    "about": ""
   },
   {
-   "id": 23,
+   "id": 22,
    "tip": "Spice (cues): none",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "Broth (wet): none",
    "about": ""
   },
   {
@@ -6992,7 +8575,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: HotPot",
+   "tip": "Mode: Mirrored",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -7037,7 +8620,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -7104,12 +8687,12 @@
   },
   {
    "id": 11,
-   "tip": "Ping-pong: 0%",
+   "tip": "Width: Taps 50%",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Taps 1, 3 spread: 50%",
+   "tip": "Mix: 35%",
    "about": ""
   },
   {
@@ -7144,12 +8727,12 @@
   },
   {
    "id": 22,
-   "tip": "Ping-pong: none",
+   "tip": "Width: none",
    "about": ""
   },
   {
    "id": 23,
-   "tip": "Taps 1, 3 spread: none",
+   "tip": "Mix: none",
    "about": ""
   },
   {
@@ -7169,7 +8752,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: Delay",
+   "tip": "Mode: Free",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -7214,7 +8797,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -7281,12 +8864,12 @@
   },
   {
    "id": 11,
-   "tip": "Ping-pong: 60%",
+   "tip": "Width: Pong 20%",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Taps 1, 3 spread: 85%",
+   "tip": "Mix: 85%",
    "about": ""
   },
   {
@@ -7321,12 +8904,12 @@
   },
   {
    "id": 22,
-   "tip": "Ping-pong: none",
+   "tip": "Width: none",
    "about": ""
   },
   {
    "id": 23,
-   "tip": "Taps 1, 3 spread: none",
+   "tip": "Mix: none",
    "about": ""
   },
   {
@@ -7346,7 +8929,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: Delay",
+   "tip": "Mode: Free",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -7391,7 +8974,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -7458,12 +9041,12 @@
   },
   {
    "id": 11,
-   "tip": "Ping-pong: 60%",
+   "tip": "Width: Pong 20%",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Taps 1, 3 spread: 85%",
+   "tip": "Mix: 85%",
    "about": ""
   },
   {
@@ -7498,12 +9081,12 @@
   },
   {
    "id": 22,
-   "tip": "Ping-pong: none",
+   "tip": "Width: none",
    "about": ""
   },
   {
    "id": 23,
-   "tip": "Taps 1, 3 spread: none",
+   "tip": "Mix: none",
    "about": ""
   },
   {
@@ -7523,7 +9106,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: Delay",
+   "tip": "Mode: Free",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -7568,7 +9151,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -7635,12 +9218,12 @@
   },
   {
    "id": 11,
-   "tip": "Ping-pong: 60%",
+   "tip": "Width: Pong 20%",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Taps 1, 3 spread: 85%",
+   "tip": "Mix: 85%",
    "about": ""
   },
   {
@@ -7675,12 +9258,12 @@
   },
   {
    "id": 22,
-   "tip": "Ping-pong: none",
+   "tip": "Width: none",
    "about": ""
   },
   {
    "id": 23,
-   "tip": "Taps 1, 3 spread: none",
+   "tip": "Mix: none",
    "about": ""
   },
   {
@@ -7700,7 +9283,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: Delay",
+   "tip": "Mode: Free",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -7745,7 +9328,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -7812,12 +9395,12 @@
   },
   {
    "id": 11,
-   "tip": "Ping-pong: 60%",
+   "tip": "Width: Pong 20%",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Taps 1, 3 spread: 85%",
+   "tip": "Mix: 85%",
    "about": ""
   },
   {
@@ -7852,12 +9435,12 @@
   },
   {
    "id": 22,
-   "tip": "Ping-pong: none",
+   "tip": "Width: none",
    "about": ""
   },
   {
    "id": 23,
-   "tip": "Taps 1, 3 spread: none",
+   "tip": "Mix: none",
    "about": ""
   },
   {
@@ -7877,7 +9460,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: Delay",
+   "tip": "Mode: Free",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -7922,7 +9505,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -7989,12 +9572,12 @@
   },
   {
    "id": 11,
-   "tip": "Ping-pong: 60%",
+   "tip": "Width: Pong 20%",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Taps 1, 3 spread: 85%",
+   "tip": "Mix: 85%",
    "about": ""
   },
   {
@@ -8029,12 +9612,12 @@
   },
   {
    "id": 22,
-   "tip": "Ping-pong: none",
+   "tip": "Width: none",
    "about": ""
   },
   {
    "id": 23,
-   "tip": "Taps 1, 3 spread: none",
+   "tip": "Mix: none",
    "about": ""
   },
   {
@@ -8054,7 +9637,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: Delay",
+   "tip": "Mode: Free",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -8099,7 +9682,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -8166,12 +9749,12 @@
   },
   {
    "id": 11,
-   "tip": "Ping-pong: 60%",
+   "tip": "Width: Pong 20%",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Taps 1, 3 spread: 85%",
+   "tip": "Mix: 85%",
    "about": ""
   },
   {
@@ -8206,12 +9789,12 @@
   },
   {
    "id": 22,
-   "tip": "Ping-pong: none",
+   "tip": "Width: none",
    "about": ""
   },
   {
    "id": 23,
-   "tip": "Taps 1, 3 spread: none",
+   "tip": "Mix: none",
    "about": ""
   },
   {
@@ -8231,7 +9814,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: Delay",
+   "tip": "Mode: Free",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -8276,7 +9859,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -8343,12 +9926,12 @@
   },
   {
    "id": 11,
-   "tip": "Ping-pong: 60%",
+   "tip": "Width: Pong 20%",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Taps 1, 3 spread: 85%",
+   "tip": "Mix: 85%",
    "about": ""
   },
   {
@@ -8383,12 +9966,12 @@
   },
   {
    "id": 22,
-   "tip": "Ping-pong: none",
+   "tip": "Width: none",
    "about": ""
   },
   {
    "id": 23,
-   "tip": "Taps 1, 3 spread: none",
+   "tip": "Mix: none",
    "about": ""
   },
   {
@@ -8408,7 +9991,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: Delay",
+   "tip": "Mode: Free",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -8453,7 +10036,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -8520,12 +10103,12 @@
   },
   {
    "id": 11,
-   "tip": "Ping-pong: 60%",
+   "tip": "Width: Pong 20%",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Taps 1, 3 spread: 85%",
+   "tip": "Mix: 85%",
    "about": ""
   },
   {
@@ -8560,12 +10143,12 @@
   },
   {
    "id": 22,
-   "tip": "Ping-pong: none",
+   "tip": "Width: none",
    "about": ""
   },
   {
    "id": 23,
-   "tip": "Taps 1, 3 spread: none",
+   "tip": "Mix: none",
    "about": ""
   },
   {
@@ -8585,7 +10168,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: Delay",
+   "tip": "Mode: Free",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -8630,7 +10213,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -8697,12 +10280,12 @@
   },
   {
    "id": 11,
-   "tip": "Ping-pong: 60%",
+   "tip": "Width: Pong 20%",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Taps 1, 3 spread: 85%",
+   "tip": "Mix: 85%",
    "about": ""
   },
   {
@@ -8737,12 +10320,12 @@
   },
   {
    "id": 22,
-   "tip": "Ping-pong: none",
+   "tip": "Width: none",
    "about": ""
   },
   {
    "id": 23,
-   "tip": "Taps 1, 3 spread: none",
+   "tip": "Mix: none",
    "about": ""
   },
   {
@@ -8762,7 +10345,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: Delay",
+   "tip": "Mode: Free",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -8807,7 +10390,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -8873,6 +10456,16 @@
    "about": ""
   },
   {
+   "id": 11,
+   "tip": "Orbit: Circle",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Mix: 50%",
+   "about": ""
+  },
+  {
    "id": 16,
    "tip": "Rate: none",
    "about": ""
@@ -8903,6 +10496,16 @@
    "about": ""
   },
   {
+   "id": 22,
+   "tip": "Orbit: none",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "Mix: none",
+   "about": ""
+  },
+  {
    "id": 26,
    "tip": "Run / stop",
    "about": ""
@@ -8919,7 +10522,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: Haze",
+   "tip": "Mode: Diffusion",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -8964,7 +10567,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -9030,6 +10633,16 @@
    "about": ""
   },
   {
+   "id": 11,
+   "tip": "Orbit: Circle",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Mix: 50%",
+   "about": ""
+  },
+  {
    "id": 16,
    "tip": "Rate: none",
    "about": ""
@@ -9060,6 +10673,16 @@
    "about": ""
   },
   {
+   "id": 22,
+   "tip": "Orbit: none",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "Mix: none",
+   "about": ""
+  },
+  {
    "id": 26,
    "tip": "Run / stop",
    "about": ""
@@ -9076,7 +10699,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: Haze",
+   "tip": "Mode: Diffusion",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -9121,7 +10744,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -9187,6 +10810,16 @@
    "about": ""
   },
   {
+   "id": 11,
+   "tip": "Orbit: Circle",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Mix: 50%",
+   "about": ""
+  },
+  {
    "id": 16,
    "tip": "Rate: none",
    "about": ""
@@ -9217,6 +10850,16 @@
    "about": ""
   },
   {
+   "id": 22,
+   "tip": "Orbit: none",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "Mix: none",
+   "about": ""
+  },
+  {
    "id": 26,
    "tip": "Run / stop",
    "about": ""
@@ -9233,7 +10876,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: Haze",
+   "tip": "Mode: Diffusion",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -9278,7 +10921,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -9334,8 +10977,13 @@
    "about": ""
   },
   {
-   "id": 12,
+   "id": 11,
    "tip": "Circuit: Kaleido",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Mix: Wet",
    "about": ""
   },
   {
@@ -9359,6 +11007,11 @@
    "about": ""
   },
   {
+   "id": 23,
+   "tip": "Mix: none",
+   "about": ""
+  },
+  {
    "id": 26,
    "tip": "Run / stop",
    "about": ""
@@ -9375,7 +11028,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: Fuzzy",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -9420,7 +11073,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -9476,8 +11129,13 @@
    "about": ""
   },
   {
-   "id": 12,
+   "id": 11,
    "tip": "Circuit: Splutter",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Mix: Wet",
    "about": ""
   },
   {
@@ -9501,6 +11159,11 @@
    "about": ""
   },
   {
+   "id": 23,
+   "tip": "Mix: none",
+   "about": ""
+  },
+  {
    "id": 26,
    "tip": "Run / stop",
    "about": ""
@@ -9517,7 +11180,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: Fuzzy",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -9562,7 +11225,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -9618,8 +11281,13 @@
    "about": ""
   },
   {
-   "id": 12,
+   "id": 11,
    "tip": "Circuit: Rasp",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Mix: Wet",
    "about": ""
   },
   {
@@ -9643,6 +11311,11 @@
    "about": ""
   },
   {
+   "id": 23,
+   "tip": "Mix: none",
+   "about": ""
+  },
+  {
    "id": 26,
    "tip": "Run / stop",
    "about": ""
@@ -9659,7 +11332,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: Fuzzy",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -9704,7 +11377,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -9760,8 +11433,13 @@
    "about": ""
   },
   {
-   "id": 12,
+   "id": 11,
    "tip": "Circuit: Sustainer",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Mix: Wet",
    "about": ""
   },
   {
@@ -9785,6 +11463,11 @@
    "about": ""
   },
   {
+   "id": 23,
+   "tip": "Mix: none",
+   "about": ""
+  },
+  {
    "id": 26,
    "tip": "Run / stop",
    "about": ""
@@ -9801,7 +11484,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: Fuzzy",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -9846,7 +11529,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -9902,8 +11585,13 @@
    "about": ""
   },
   {
-   "id": 12,
+   "id": 11,
    "tip": "Circuit: Kaleido",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Mix: Wet",
    "about": ""
   },
   {
@@ -9927,6 +11615,11 @@
    "about": ""
   },
   {
+   "id": 23,
+   "tip": "Mix: none",
+   "about": ""
+  },
+  {
    "id": 26,
    "tip": "Run / stop",
    "about": ""
@@ -9943,7 +11636,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: Fuzzy",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -9988,7 +11681,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -10044,8 +11737,13 @@
    "about": ""
   },
   {
-   "id": 12,
+   "id": 11,
    "tip": "Circuit: Kaleido",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Mix: Wet",
    "about": ""
   },
   {
@@ -10069,6 +11767,11 @@
    "about": ""
   },
   {
+   "id": 23,
+   "tip": "Mix: none",
+   "about": ""
+  },
+  {
    "id": 26,
    "tip": "Run / stop",
    "about": ""
@@ -10085,7 +11788,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: Fuzzy",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -10130,7 +11833,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -10186,8 +11889,13 @@
    "about": ""
   },
   {
-   "id": 12,
+   "id": 11,
    "tip": "Circuit: Roundhouse",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Mix: Wet",
    "about": ""
   },
   {
@@ -10211,6 +11919,11 @@
    "about": ""
   },
   {
+   "id": 23,
+   "tip": "Mix: none",
+   "about": ""
+  },
+  {
    "id": 26,
    "tip": "Run / stop",
    "about": ""
@@ -10227,7 +11940,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: Fuzzy",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -10272,7 +11985,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -10328,8 +12041,13 @@
    "about": ""
   },
   {
-   "id": 12,
+   "id": 11,
    "tip": "Circuit: Buzzsaw",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Mix: Wet",
    "about": ""
   },
   {
@@ -10353,6 +12071,11 @@
    "about": ""
   },
   {
+   "id": 23,
+   "tip": "Mix: none",
+   "about": ""
+  },
+  {
    "id": 26,
    "tip": "Run / stop",
    "about": ""
@@ -10369,7 +12092,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: Fuzzy",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -10414,7 +12137,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -10470,8 +12193,13 @@
    "about": ""
   },
   {
-   "id": 12,
+   "id": 11,
    "tip": "Circuit: Kaiju",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Mix: Wet",
    "about": ""
   },
   {
@@ -10495,6 +12223,11 @@
    "about": ""
   },
   {
+   "id": 23,
+   "tip": "Mix: none",
+   "about": ""
+  },
+  {
    "id": 26,
    "tip": "Run / stop",
    "about": ""
@@ -10511,7 +12244,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: Fuzzy",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -10556,7 +12289,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -10612,8 +12345,13 @@
    "about": ""
   },
   {
-   "id": 12,
+   "id": 11,
    "tip": "Circuit: Hornet",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Mix: Wet",
    "about": ""
   },
   {
@@ -10637,6 +12375,11 @@
    "about": ""
   },
   {
+   "id": 23,
+   "tip": "Mix: none",
+   "about": ""
+  },
+  {
    "id": 26,
    "tip": "Run / stop",
    "about": ""
@@ -10653,7 +12396,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: Fuzzy",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -10698,7 +12441,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -10754,8 +12497,13 @@
    "about": ""
   },
   {
-   "id": 12,
+   "id": 11,
    "tip": "Circuit: Rasp",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Mix: Wet",
    "about": ""
   },
   {
@@ -10779,6 +12527,11 @@
    "about": ""
   },
   {
+   "id": 23,
+   "tip": "Mix: none",
+   "about": ""
+  },
+  {
    "id": 26,
    "tip": "Run / stop",
    "about": ""
@@ -10795,7 +12548,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: Fuzzy",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -10840,7 +12593,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -10896,8 +12649,13 @@
    "about": ""
   },
   {
-   "id": 12,
+   "id": 11,
    "tip": "Circuit: Rasp",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Mix: Wet",
    "about": ""
   },
   {
@@ -10921,6 +12679,11 @@
    "about": ""
   },
   {
+   "id": 23,
+   "tip": "Mix: none",
+   "about": ""
+  },
+  {
    "id": 26,
    "tip": "Run / stop",
    "about": ""
@@ -10937,7 +12700,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: Fuzzy",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -10982,7 +12745,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -11043,6 +12806,11 @@
    "about": ""
   },
   {
+   "id": 12,
+   "tip": "Mix: Wet",
+   "about": ""
+  },
+  {
    "id": 16,
    "tip": "Shape: none",
    "about": ""
@@ -11068,6 +12836,11 @@
    "about": ""
   },
   {
+   "id": 23,
+   "tip": "Mix: none",
+   "about": ""
+  },
+  {
    "id": 26,
    "tip": "Run / stop",
    "about": ""
@@ -11084,7 +12857,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: Tatami",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -11129,7 +12902,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -11190,6 +12963,11 @@
    "about": ""
   },
   {
+   "id": 12,
+   "tip": "Mix: Wet",
+   "about": ""
+  },
+  {
    "id": 16,
    "tip": "Shape: none",
    "about": ""
@@ -11215,6 +12993,11 @@
    "about": ""
   },
   {
+   "id": 23,
+   "tip": "Mix: none",
+   "about": ""
+  },
+  {
    "id": 26,
    "tip": "Run / stop",
    "about": ""
@@ -11231,7 +13014,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: Tatami",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -11276,7 +13059,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -11337,6 +13120,11 @@
    "about": ""
   },
   {
+   "id": 12,
+   "tip": "Mix: Wet",
+   "about": ""
+  },
+  {
    "id": 16,
    "tip": "Shape: none",
    "about": ""
@@ -11362,6 +13150,11 @@
    "about": ""
   },
   {
+   "id": 23,
+   "tip": "Mix: none",
+   "about": ""
+  },
+  {
    "id": 26,
    "tip": "Run / stop",
    "about": ""
@@ -11378,7 +13171,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: Tatami",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -11423,7 +13216,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -11484,6 +13277,11 @@
    "about": ""
   },
   {
+   "id": 12,
+   "tip": "Mix: Wet",
+   "about": ""
+  },
+  {
    "id": 16,
    "tip": "Shape: none",
    "about": ""
@@ -11509,6 +13307,11 @@
    "about": ""
   },
   {
+   "id": 23,
+   "tip": "Mix: none",
+   "about": ""
+  },
+  {
    "id": 26,
    "tip": "Run / stop",
    "about": ""
@@ -11525,7 +13328,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: Tatami",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -11570,7 +13373,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -11631,6 +13434,11 @@
    "about": ""
   },
   {
+   "id": 12,
+   "tip": "Mix: Wet",
+   "about": ""
+  },
+  {
    "id": 16,
    "tip": "Shape: none",
    "about": ""
@@ -11656,6 +13464,11 @@
    "about": ""
   },
   {
+   "id": 23,
+   "tip": "Mix: none",
+   "about": ""
+  },
+  {
    "id": 26,
    "tip": "Run / stop",
    "about": ""
@@ -11672,7 +13485,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: Tatami",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -11717,7 +13530,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -11778,6 +13591,11 @@
    "about": ""
   },
   {
+   "id": 12,
+   "tip": "Mix: Wet",
+   "about": ""
+  },
+  {
    "id": 16,
    "tip": "Shape: none",
    "about": ""
@@ -11803,6 +13621,11 @@
    "about": ""
   },
   {
+   "id": 23,
+   "tip": "Mix: none",
+   "about": ""
+  },
+  {
    "id": 26,
    "tip": "Run / stop",
    "about": ""
@@ -11819,7 +13642,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: Tatami",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -11864,7 +13687,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -11925,6 +13748,11 @@
    "about": ""
   },
   {
+   "id": 12,
+   "tip": "Mix: Wet",
+   "about": ""
+  },
+  {
    "id": 16,
    "tip": "Shape: none",
    "about": ""
@@ -11950,6 +13778,11 @@
    "about": ""
   },
   {
+   "id": 23,
+   "tip": "Mix: none",
+   "about": ""
+  },
+  {
    "id": 26,
    "tip": "Run / stop",
    "about": ""
@@ -11966,7 +13799,7 @@
   },
   {
    "id": 51,
-   "tip": "Effects: Tatami",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -12011,7 +13844,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -12188,7 +14021,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -12300,7 +14133,7 @@
   },
   {
    "id": 51,
-   "tip": "Model: Ripple",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -12345,7 +14178,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -12457,7 +14290,7 @@
   },
   {
    "id": 51,
-   "tip": "Model: Ripple",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -12502,7 +14335,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -12614,7 +14447,7 @@
   },
   {
    "id": 51,
-   "tip": "Model: Waterfall",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -12659,7 +14492,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -12771,7 +14604,7 @@
   },
   {
    "id": 51,
-   "tip": "Model: Waterfall",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -12816,7 +14649,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -12948,7 +14781,7 @@
   },
   {
    "id": 51,
-   "tip": "Model: Lanes",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -12993,7 +14826,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -13125,7 +14958,7 @@
   },
   {
    "id": 51,
-   "tip": "Model: Lanes",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -13170,7 +15003,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -13292,7 +15125,7 @@
   },
   {
    "id": 51,
-   "tip": "Model: Ridges",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -13337,7 +15170,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -13459,7 +15292,7 @@
   },
   {
    "id": 51,
-   "tip": "Model: Ridges",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -13504,7 +15337,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -13606,7 +15439,7 @@
   },
   {
    "id": 51,
-   "tip": "Model: Flower",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -13651,7 +15484,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -13753,7 +15586,7 @@
   },
   {
    "id": 51,
-   "tip": "Model: Flower",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -13798,7 +15631,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -13870,7 +15703,7 @@
   },
   {
    "id": 51,
-   "tip": "Model: FX",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -13915,7 +15748,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -13987,7 +15820,7 @@
   },
   {
    "id": 51,
-   "tip": "Model: FX",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -14032,7 +15865,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -14104,7 +15937,7 @@
   },
   {
    "id": 51,
-   "tip": "Model: FX",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -14149,7 +15982,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -14221,7 +16054,7 @@
   },
   {
    "id": 51,
-   "tip": "Model: FX",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -14266,7 +16099,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -14338,7 +16171,7 @@
   },
   {
    "id": 51,
-   "tip": "Model: FX",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -14383,7 +16216,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -14455,7 +16288,7 @@
   },
   {
    "id": 51,
-   "tip": "Model: FX",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -14500,7 +16333,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -14572,7 +16405,7 @@
   },
   {
    "id": 51,
-   "tip": "Model: FX",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -14617,7 +16450,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -14689,7 +16522,7 @@
   },
   {
    "id": 51,
-   "tip": "Model: FX",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -14734,7 +16567,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -14806,7 +16639,7 @@
   },
   {
    "id": 51,
-   "tip": "Model: FX",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -14851,7 +16684,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -14918,12 +16751,12 @@
   },
   {
    "id": 11,
-   "tip": "EXT stage 1: none",
+   "tip": "EXT stage 2: none",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "EXT stage 2: none",
+   "tip": "EXT stage 3: none",
    "about": ""
   },
   {
@@ -14958,12 +16791,12 @@
   },
   {
    "id": 22,
-   "tip": "EXT stage 1: empty",
+   "tip": "EXT stage 2: empty",
    "about": ""
   },
   {
    "id": 23,
-   "tip": "EXT stage 2: empty",
+   "tip": "EXT stage 3: empty",
    "about": ""
   },
   {
@@ -15028,7 +16861,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -15185,7 +17018,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -15327,7 +17160,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -15469,7 +17302,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -15503,35 +17336,55 @@
    "about": ""
   }
  ],
- "source-range": [
+ "pitch-range": [
   {
    "id": 5,
-   "tip": "Melody: Notes",
+   "tip": "Octave: 0",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Gates: Jack",
-   "about": ""
-  },
-  {
-   "id": 7,
    "tip": "Range: 3 oct",
    "about": ""
   },
   {
+   "id": 7,
+   "tip": "Glide: Off",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Delay: Off",
+   "about": ""
+  },
+  {
    "id": 9,
-   "tip": "Melody: Harmony",
+   "tip": "Octave: -1",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Gates: Picus II",
+   "tip": "Range: Off",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Range: Off",
+   "tip": "Glide: Off",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Delay: Off",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Octave: oct (on)",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Octave: oct (on)",
    "about": ""
   },
   {
@@ -15551,7 +17404,7 @@
   },
   {
    "id": 51,
-   "tip": "Instrument: VEGA",
+   "tip": "Fine tune: in tune",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -15596,7 +17449,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -15773,7 +17626,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -15950,7 +17803,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -16127,7 +17980,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -16304,7 +18157,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -16341,42 +18194,42 @@
  "melody-interval": [
   {
    "id": 5,
-   "tip": "Step pitch: +0",
+   "tip": "Step pitch: D#3",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Step pitch: +0",
+   "tip": "Step pitch: C3",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Step pitch: +0",
+   "tip": "Step pitch: G3",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Step pitch: +0",
+   "tip": "Step pitch: A#3",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Step pitch: +0",
+   "tip": "Step pitch: D#4",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Step pitch: +0",
+   "tip": "Step pitch: C4",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Step pitch: +0",
+   "tip": "Step pitch: F3",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Shift a pass: 0",
+   "tip": "Shift a pass: -2.0 st",
    "about": ""
   },
   {
@@ -16481,184 +18334,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
-   "about": ""
-  },
-  {
-   "id": 88,
-   "tip": "CLOCK",
-   "about": ""
-  },
-  {
-   "id": 89,
-   "tip": "MELODY",
-   "about": ""
-  },
-  {
-   "id": 90,
-   "tip": "CHORD: progression",
-   "about": ""
-  },
-  {
-   "id": 91,
-   "tip": "RHYTHM",
-   "about": ""
-  },
-  {
-   "id": 93,
-   "tip": "VIEW: visualizer",
-   "about": ""
-  },
-  {
-   "id": 94,
-   "tip": "SONG",
-   "about": ""
-  }
- ],
- "melody-mode-held": [
-  {
-   "id": 5,
-   "tip": "Step pitch: +0",
-   "about": ""
-  },
-  {
-   "id": 6,
-   "tip": "Step pitch: +0",
-   "about": ""
-  },
-  {
-   "id": 7,
-   "tip": "Step pitch: +0",
-   "about": ""
-  },
-  {
-   "id": 8,
-   "tip": "Step pitch: +0",
-   "about": ""
-  },
-  {
-   "id": 9,
-   "tip": "Step pitch: +0",
-   "about": ""
-  },
-  {
-   "id": 10,
-   "tip": "Step pitch: +0",
-   "about": ""
-  },
-  {
-   "id": 11,
-   "tip": "Step pitch: +0",
-   "about": ""
-  },
-  {
-   "id": 12,
-   "tip": "Shift a pass: 0",
-   "about": ""
-  },
-  {
-   "id": 16,
-   "tip": "Step 1 on",
-   "about": ""
-  },
-  {
-   "id": 17,
-   "tip": "Step 2 on",
-   "about": ""
-  },
-  {
-   "id": 18,
-   "tip": "Step 3 on",
-   "about": ""
-  },
-  {
-   "id": 19,
-   "tip": "Step 4 on",
-   "about": ""
-  },
-  {
-   "id": 20,
-   "tip": "Step 5 on",
-   "about": ""
-  },
-  {
-   "id": 21,
-   "tip": "Step 6 on",
-   "about": ""
-  },
-  {
-   "id": 22,
-   "tip": "Step 7 on",
-   "about": ""
-  },
-  {
-   "id": 23,
-   "tip": "Shift on",
-   "about": ""
-  },
-  {
-   "id": 26,
-   "tip": "Run / stop",
-   "about": ""
-  },
-  {
-   "id": 29,
-   "tip": "Channel I / II",
-   "about": ""
-  },
-  {
-   "id": 49,
-   "tip": "MEMORY: save and load",
-   "about": ""
-  },
-  {
-   "id": 51,
-   "tip": "Page: A",
-   "about": "Push: next. Hold and turn: mode"
-  },
-  {
-   "id": 70,
-   "tip": "VOICES: tuning",
-   "about": ""
-  },
-  {
-   "id": 71,
-   "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
-  },
-  {
-   "id": 72,
-   "tip": "ENV: envelopes",
-   "about": ""
-  },
-  {
-   "id": 73,
-   "tip": "LFO",
-   "about": ""
-  },
-  {
-   "id": 74,
-   "tip": "SOURCE: what plays",
-   "about": ""
-  },
-  {
-   "id": 75,
-   "tip": "QUANT: quantizer",
-   "about": ""
-  },
-  {
-   "id": 76,
-   "tip": "FX: effects",
-   "about": ""
-  },
-  {
-   "id": 77,
-   "tip": "MIXER",
-   "about": ""
-  },
-  {
-   "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -16835,7 +18511,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -17012,7 +18688,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -17109,7 +18785,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -17226,7 +18902,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -17273,6 +18949,21 @@
   },
   {
    "id": 7,
+   "tip": "Save to: none",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Preset: Major pentatonic",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Recall: Slot 1",
+   "about": ""
+  },
+  {
+   "id": 10,
    "tip": "Save to: none",
    "about": ""
   },
@@ -17338,7 +19029,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -17515,7 +19206,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -17667,7 +19358,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -17844,7 +19535,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -18011,7 +19702,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -18188,7 +19879,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -18355,7 +20046,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -18522,7 +20213,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -18674,7 +20365,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -18826,7 +20517,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -18978,7 +20669,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -19130,7 +20821,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -19172,7 +20863,7 @@
   },
   {
    "id": 6,
-   "tip": "Progression: Lydian Glow",
+   "tip": "Progression: Dorian Vamp",
    "about": ""
   },
   {
@@ -19297,7 +20988,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -19339,7 +21030,7 @@
   },
   {
    "id": 6,
-   "tip": "Progression: Lydian Glow",
+   "tip": "Progression: Dorian Vamp",
    "about": ""
   },
   {
@@ -19464,7 +21155,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -19506,7 +21197,7 @@
   },
   {
    "id": 6,
-   "tip": "Progression: Lydian Glow",
+   "tip": "Progression: Dorian Vamp",
    "about": ""
   },
   {
@@ -19631,7 +21322,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -19673,12 +21364,12 @@
   },
   {
    "id": 6,
-   "tip": "Chord form: maj",
+   "tip": "Chord form: m",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Chord root: F",
+   "tip": "Chord root: G#",
    "about": ""
   },
   {
@@ -19688,7 +21379,7 @@
   },
   {
    "id": 9,
-   "tip": "Chord root: G",
+   "tip": "Chord root: D#",
    "about": ""
   },
   {
@@ -19698,7 +21389,7 @@
   },
   {
    "id": 11,
-   "tip": "Chord root: F",
+   "tip": "Chord root: G#",
    "about": ""
   },
   {
@@ -19808,7 +21499,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -19985,7 +21676,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -20162,7 +21853,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -20339,7 +22030,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -20516,7 +22207,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -20618,7 +22309,7 @@
   },
   {
    "id": 21,
-   "tip": "Step 6 muted",
+   "tip": "Step 6 on",
    "about": ""
   },
   {
@@ -20693,7 +22384,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -20795,7 +22486,7 @@
   },
   {
    "id": 21,
-   "tip": "Step 6 muted",
+   "tip": "Step 6 on",
    "about": ""
   },
   {
@@ -20870,7 +22561,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -20972,7 +22663,7 @@
   },
   {
    "id": 21,
-   "tip": "Step 6 muted",
+   "tip": "Step 6 on",
    "about": ""
   },
   {
@@ -21047,7 +22738,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -21084,12 +22775,12 @@
  "rhythm-pulse": [
   {
    "id": 5,
-   "tip": "Step 9 length: 50%",
+   "tip": "Step 9 length: 100%",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Step 10 length: 50%",
+   "tip": "Step 10 length: 40%",
    "about": ""
   },
   {
@@ -21224,7 +22915,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -21401,7 +23092,184 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "rhythm-pulse-ch2": [
+  {
+   "id": 5,
+   "tip": "Hits: 1",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Beats: over 1",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Hits: 1",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Beats: over 1",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Hits: 1",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Beats: over 1",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "Hits: 1",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Beats: over 1",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Pulse 1: hit",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Pulse 2: hit",
+   "about": ""
+  },
+  {
+   "id": 18,
+   "tip": "Pulse 3: hit",
+   "about": ""
+  },
+  {
+   "id": 19,
+   "tip": "Pulse 4: hit",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Pulse 5: hit",
+   "about": ""
+  },
+  {
+   "id": 21,
+   "tip": "Pulse 6: hit",
+   "about": ""
+  },
+  {
+   "id": 22,
+   "tip": "Pulse 7: hit",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "Pulse 8: hit",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Edit page: Page A",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -21578,7 +23446,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -21755,7 +23623,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -21932,7 +23800,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -22109,7 +23977,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -22286,7 +24154,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -22463,7 +24331,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -22640,7 +24508,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -22817,7 +24685,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -22994,7 +24862,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -23031,37 +24899,37 @@
  "melody-both-seqs": [
   {
    "id": 5,
-   "tip": "Step pitch: +0",
+   "tip": "Step pitch: G3",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Step pitch: +0",
+   "tip": "Step pitch: G3",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Step pitch: +0",
+   "tip": "Step pitch: G3",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Step pitch: +0",
+   "tip": "Step pitch: G3",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Step pitch: +0",
+   "tip": "Step pitch: G3",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Step pitch: +0",
+   "tip": "Step pitch: G3",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Step pitch: +0",
+   "tip": "Step pitch: G3",
    "about": ""
   },
   {
@@ -23171,7 +25039,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -23348,7 +25216,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -23385,7 +25253,7 @@
  "inst-vega": [
   {
    "id": 5,
-   "tip": "B-A mix: 52% A",
+   "tip": "B-A mix: 50% A",
    "about": ""
   },
   {
@@ -23405,17 +25273,17 @@
   },
   {
    "id": 9,
-   "tip": "Emphasis: 0.9",
+   "tip": "Emphasis: 5.0",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Filter contour: 93%",
+   "tip": "Filter contour: 60%",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Decay: 1.7 s",
+   "tip": "Decay: 235 ms",
    "about": ""
   },
   {
@@ -23430,7 +25298,7 @@
   },
   {
    "id": 17,
-   "tip": "Osc B interval: 1:1 (preset)",
+   "tip": "Osc B interval: 1:1",
    "about": ""
   },
   {
@@ -23525,7 +25393,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -23702,7 +25570,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -23879,7 +25747,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -24056,7 +25924,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -24233,7 +26101,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -24410,7 +26278,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -24587,7 +26455,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -24764,7 +26632,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -24941,7 +26809,7 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
@@ -25118,7 +26986,1954 @@
   },
   {
    "id": 87,
-   "tip": "EXT MOD: EXT, FM, MOD1, MOD2",
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "rhythm-ch2": [
+  {
+   "id": 5,
+   "tip": "Hits: 1",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Beats: over 1",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Hits: 1",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Beats: over 1",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Hits: 1",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Beats: over 1",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "Hits: 1",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Beats: over 1",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Pulse 1: hit",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Pulse 2: hit",
+   "about": ""
+  },
+  {
+   "id": 18,
+   "tip": "Pulse 3: hit",
+   "about": ""
+  },
+  {
+   "id": 19,
+   "tip": "Pulse 4: hit",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Pulse 5: hit",
+   "about": ""
+  },
+  {
+   "id": 21,
+   "tip": "Pulse 6: hit",
+   "about": ""
+  },
+  {
+   "id": 22,
+   "tip": "Pulse 7: hit",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "Pulse 8: hit",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Edit page: Page A",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "rhythm-ch2-feel": [
+  {
+   "id": 5,
+   "tip": "Step velocity: 100%",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Step velocity: 44%",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Step velocity: 68%",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Step velocity: 44%",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Step velocity: 100%",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Step velocity: 44%",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "Step velocity: 68%",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Step velocity: 44%",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Step 1 on",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Step 2 on",
+   "about": ""
+  },
+  {
+   "id": 18,
+   "tip": "Step 3 on",
+   "about": ""
+  },
+  {
+   "id": 19,
+   "tip": "Step 4 on",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Step 5 on",
+   "about": ""
+  },
+  {
+   "id": 21,
+   "tip": "Step 6 on",
+   "about": ""
+  },
+  {
+   "id": 22,
+   "tip": "Step 7 on",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "Step 8 on",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Edit page: Page A",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "rhythm-chain": [
+  {
+   "id": 5,
+   "tip": "Hits: 2",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Beats: over 1",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Hits: 4",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Beats: over 1",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Hits: 1",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Beats: over 1",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "Hits: 1",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Beats: over 1",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Pulse 1: hit",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Pulse 2: accent",
+   "about": ""
+  },
+  {
+   "id": 18,
+   "tip": "Pulse 3: hit",
+   "about": ""
+  },
+  {
+   "id": 19,
+   "tip": "Pulse 4: accent",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Pulse 5: off",
+   "about": ""
+  },
+  {
+   "id": 21,
+   "tip": "Pulse 6: hit",
+   "about": ""
+  },
+  {
+   "id": 22,
+   "tip": "Pulse 7: hit",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "Pulse 8: hit",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Edit page: Page A",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "rhythm-stages": [
+  {
+   "id": 5,
+   "tip": "Hits: 4",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Beats: over 9",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Hits: 4",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Beats: over 4",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Hits: 4",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Beats: over 1",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "Hits: 9",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Beats: over 3",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Pulse 1: hit",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Pulse 2: hit",
+   "about": ""
+  },
+  {
+   "id": 18,
+   "tip": "Pulse 3: hit",
+   "about": ""
+  },
+  {
+   "id": 19,
+   "tip": "Pulse 4: hit",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Pulse 5: hit",
+   "about": ""
+  },
+  {
+   "id": 21,
+   "tip": "Pulse 6: hit",
+   "about": ""
+  },
+  {
+   "id": 22,
+   "tip": "Pulse 7: hit",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "Pulse 8: hit",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Edit page: Page A",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "memory-sheet-rhythms": [
+  {
+   "id": 5,
+   "tip": "Slot A1: saved",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Slot A2: loaded",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Slot A3: empty",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Slot A4: saved",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Slot A5: empty",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Slot A6: empty",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "Slot A7: empty",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Slot A8: empty",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Slot A1: load (hold: save)",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Slot A2: load (hold: save)",
+   "about": ""
+  },
+  {
+   "id": 18,
+   "tip": "Slot A3: empty (hold: save)",
+   "about": ""
+  },
+  {
+   "id": 19,
+   "tip": "Slot A4: load (hold: save)",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Slot A5: empty (hold: save)",
+   "about": ""
+  },
+  {
+   "id": 21,
+   "tip": "Slot A6: empty (hold: save)",
+   "about": ""
+  },
+  {
+   "id": 22,
+   "tip": "Slot A7: empty (hold: save)",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "Slot A8: empty (hold: save)",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Bank: A",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "fx-dusk-wash": [
+  {
+   "id": 5,
+   "tip": "Size: 208 ms",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Density: 48 /s",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Reach: 315 ms",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Spread: 30%",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Feedback: 40%",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Color: Clean",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "Space: 2.3 s",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Mix: 35%",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Size: none",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Density: none",
+   "about": ""
+  },
+  {
+   "id": 18,
+   "tip": "Reach: none",
+   "about": ""
+  },
+  {
+   "id": 19,
+   "tip": "Spread: none",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Feedback: none",
+   "about": ""
+  },
+  {
+   "id": 21,
+   "tip": "Color: none",
+   "about": ""
+  },
+  {
+   "id": 22,
+   "tip": "Space: none",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "Mix: none",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Mode: Wash",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "fx-dusk-grain": [
+  {
+   "id": 5,
+   "tip": "Size: 208 ms",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Density: 48 /s",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Reach: 315 ms",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Spread: 30%",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Feedback: 40%",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Color: Clean",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "Space: 2.3 s",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Mix: 35%",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Size: none",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Density: none",
+   "about": ""
+  },
+  {
+   "id": 18,
+   "tip": "Reach: none",
+   "about": ""
+  },
+  {
+   "id": 19,
+   "tip": "Spread: none",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Feedback: none",
+   "about": ""
+  },
+  {
+   "id": 21,
+   "tip": "Color: none",
+   "about": ""
+  },
+  {
+   "id": 22,
+   "tip": "Space: none",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "Mix: none",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Mode: Grain",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "fx-dusk-hold": [
+  {
+   "id": 5,
+   "tip": "Size: 208 ms",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Density: 48 /s",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Reach: 315 ms",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Spread: 30%",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Feedback: 40%",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Color: Clean",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "Space: 2.3 s",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Mix: 35%",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Size: none",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Density: none",
+   "about": ""
+  },
+  {
+   "id": 18,
+   "tip": "Reach: none",
+   "about": ""
+  },
+  {
+   "id": 19,
+   "tip": "Spread: none",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Feedback: none",
+   "about": ""
+  },
+  {
+   "id": 21,
+   "tip": "Color: none",
+   "about": ""
+  },
+  {
+   "id": 22,
+   "tip": "Space: none",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "Mix: none",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Mode: Hold",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "fx-dusk-shimmer": [
+  {
+   "id": 5,
+   "tip": "Size: 208 ms",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Density: 48 /s",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Reach: 315 ms",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Spread: 30%",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Feedback: 40%",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Color: Clean",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "Space: 2.3 s",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Mix: 35%",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Size: none",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Density: none",
+   "about": ""
+  },
+  {
+   "id": 18,
+   "tip": "Reach: none",
+   "about": ""
+  },
+  {
+   "id": 19,
+   "tip": "Spread: none",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Feedback: none",
+   "about": ""
+  },
+  {
+   "id": 21,
+   "tip": "Color: none",
+   "about": ""
+  },
+  {
+   "id": 22,
+   "tip": "Space: none",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "Mix: none",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Mode: Shimmer",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "melody-short": [
+  {
+   "id": 5,
+   "tip": "Step pitch: E3 (-7)",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Step pitch: C#4 (+2)",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Step pitch: A3 (-3)",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Step pitch: G4 (+6)",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Step pitch: C4 (+0)",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Step pitch: OFF",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "Step pitch: OFF",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Step pitch: OFF",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Step 1 on",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Step 2 muted",
+   "about": ""
+  },
+  {
+   "id": 18,
+   "tip": "Step 3 on",
+   "about": ""
+  },
+  {
+   "id": 19,
+   "tip": "Step 4 on",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Step 5 on",
+   "about": ""
+  },
+  {
+   "id": 21,
+   "tip": "Step 6 on",
+   "about": ""
+  },
+  {
+   "id": 22,
+   "tip": "Step 7 on",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "Step 8 on",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Edit page: Page A",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "melody-interval-off": [
+  {
+   "id": 5,
+   "tip": "Step pitch: G#3",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Step pitch: G#3",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Step pitch: OFF",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Step pitch: G#3",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Step pitch: OFF",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Step pitch: G#3",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "Step pitch: G#3",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Shift a pass: 0",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Step 1 on",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Step 2 on",
+   "about": ""
+  },
+  {
+   "id": 18,
+   "tip": "Step 3 off",
+   "about": ""
+  },
+  {
+   "id": 19,
+   "tip": "Step 4 on",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Step 5 off",
+   "about": ""
+  },
+  {
+   "id": 21,
+   "tip": "Step 6 on",
+   "about": ""
+  },
+  {
+   "id": 22,
+   "tip": "Step 7 on",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "Shift on",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Page: A",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
    "about": ""
   },
   {
