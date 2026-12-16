@@ -453,6 +453,13 @@ declare module 'astro:content' {
   collection: "codon";
   data: InferEntrySchema<"codon">
 } & { render(): Render[".mdx"] };
+"volvox.mdx": {
+	id: "volvox.mdx";
+  slug: "volvox";
+  body: string;
+  collection: "codon";
+  data: InferEntrySchema<"codon">
+} & { render(): Render[".mdx"] };
 "zephyr.mdx": {
 	id: "zephyr.mdx";
   slug: "zephyr";

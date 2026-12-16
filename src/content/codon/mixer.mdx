@@ -2,7 +2,7 @@
 title: MIXER
 group: Sound
 order: 260
-summary: Each channel's level, pan, wet and filter, drawn as pictures of what you hear, with mute, mono, dry and flat.
+summary: Each channel's level, ducking, wet and filter, drawn as pictures of what you hear, with mute, the duck's key, dry and flat.
 hue: mixer
 figures:
   - name: mixer
@@ -19,10 +19,22 @@ Each column is a picture of what it does, rather than a repeat of its slider.
 | Column | Sets | Its button |
 |---|---|---|
 | **Level** | the channel's level, a fader beside its live meter | **Mute** |
-| **Pan** | where the channel sits between left and right | **Mono**, which puts the channel in the middle |
+| **Duck** | how deep the channel dips under its key, Off or down to 30 dB, its track marking the depth and filling with the dip as it happens | the key it ducks under, a duck before its name: **EXT**, the other channel, or **Both** |
 | **Wet** | how much of the channel's whole chain you hear against its dry sound (each effect's own share is its **Mix**), reading no FX while it has none | **Dry**, which takes the effects out |
 | **Filter** | a tone filter: open at the center, darker down and thinner up | **Flat**, which takes the filter out |
 
 A button that is on dims the picture it overrides, so a muted channel's fader shows it is out.
-A muted channel's instrument and effects rest, which spares the processor, while its sequence keeps its place in the song, so the channel comes back in time.
+
+## Ducking
+
+Duck makes room for a kick or another part, the way a side-chained compressor does, with one slider and no threshold, ratio or knee to set.
+EXT as the key dips the channel by how loud EXT is, the whole depth at 5 V, so a kick patched into EXT pumps the channel.
+EXT's own Level can be down to nothing while the kick still keys the duck.
+The other channel as the key dips it the whole depth at the start of each of that channel's notes, even while that channel is muted, so a muted part can work as a ghost kick.
+The dip comes in at once and goes back over an eighth note at the clock's tempo, between 60 and 400 ms, so the pumping breathes with the groove.
+The dip is in the channel's fader, so its spaces hear the channel ducked (a drive such as Fuzzy hears it whole first), and a reverb's tail rings on through the dip.
+Only one channel at a time can duck under the other, because each note of either would dip the other and shared notes would dip both, a wobble rather than room for one.
+So choosing the other channel as a key lets go of this channel as the other's key, which goes back to EXT, and the screen says so.
+Duck's button lights with the dip itself, and its pill, a duck and the key, is filled while the slider is up.
+A muted channel's instrument and effects rest to spare the processor, while its sequence keeps its place in the song, so the channel comes back in time.
 So that an effect is heard at once, a fresh patch's **Wet** is all wet, and a dry channel goes all wet when it gets an effect.

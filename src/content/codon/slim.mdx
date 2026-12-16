@@ -14,7 +14,7 @@ figures:
     caption: "CLOCK patched and no GATE: channel I's Gates on the clock at ×2, its trace running into its instrument."
 ---
 
-**Codon Slim** is Codon's sound in 16 HP of Eurorack: the same two channels, the same eight instruments, the same six effects, the envelopes and the LFO, Harmony, the Quantizer, the mixer and the visualizer.
+**Codon Slim** is Codon's sound in 16 HP of Eurorack: the same two channels, the same eight instruments, the same seven effects, the envelopes and the LFO, Harmony, the Quantizer, the mixer and the visualizer.
 Its channels play from its V/OCT and GATE jacks rather than a sequencer of its own, so the Slim sits beside a sequencer you already have.
 
 <img class="cx-only-light cx-slim-panel" src="../hero/codon-slim-light.webp" width="960" height="1520" alt="Codon Slim's panel, its screen showing the Ridges visualizer" />
@@ -41,18 +41,19 @@ Its channels play from its V/OCT and GATE jacks rather than a sequencer of its o
 Each channel plays its own jacks: channel I plays V/OCT I and GATE I, and channel II plays V/OCT II and GATE II.
 So that one channel can follow the other, [SOURCE](../slim-pages/#source) sets what plays each channel's notes and gates: its own jacks, the other channel's notes and gates, Harmony for its notes, or the clock for its gates.
 
-Harmony plays a line made from the other channel's notes and the chord, so with channel II on Harmony and on channel I's gates, a single sequence on V/OCT I and GATE I gives you a second part on channel II.
+Harmony plays a line made from the other channel's notes and the chord.
+With channel II on Harmony and on channel I's gates, a single sequence on V/OCT I and GATE I gives you a second part on channel II.
 With both channels on Harmony, each answers the other, starting from the chord's root.
 A patch saved before SOURCE came to the Slim loads as it played, each channel's rows set to what its jacks gave it then.
 
 <Figure name="slim-voices-none-patched" />
 
-The envelopes follow each channel's gate, its own GATE jack or the other channel's as ENV's trigger says, because the Slim has no clock of its own.
+Because the Slim has no clock of its own, the envelopes follow each channel's gate: its own GATE jack or the other channel's, as ENV's trigger says.
 
 ## The CLOCK jack
 
 So that the Slim can follow a larger patch, a clock on its **CLOCK** jack sets a beat for the parts that move in time.
-Unpatched, the LFO and Tri-Delay run free, and patched, their modes come back on CODER, as ENV's mode is.
+With **CLOCK** unpatched, the LFO and Tri-Delay run free, and with it patched, their modes come back on CODER, as ENV's mode is.
 The LFO's mode is where it starts over (Free, Each note or Each bar), and Tri-Delay's is its time (Free, Clocked or Triplets), each on the clock's beat.
 With **CLOCK** patched, a channel whose **Gates** is on the clock plays at its own rate from ÷4 to ×4, so Harmony can walk on the clock with no gate from outside, and **Delay** counts the clock's steps.
 
@@ -62,8 +63,9 @@ With **CLOCK** patched, a channel whose **Gates** is on the clock plays at its o
 
 So that the Slim can hang turned over in a case, with its row buttons to the left of the screen, right-click it and choose **Mounted upside down**.
 The screen then lays its rows out the other way round: the rows on top, level with their buttons, and the picture at the foot.
-Each row's value stands on its left, by its button, and its name on its right, while the top row button is still row 1 and each page button keeps its page.
-In VCV Rack the panel turns over too, every name upright, and on the MetaModule the Slim stays upright.
+Each row's value stands on its left, by its button, and its name on its right.
+The top row button is still row 1, and each page button keeps its page.
+In VCV Rack the panel turns over too, every name upright, whereas on the MetaModule the Slim stays upright.
 
 ## What it leaves out
 

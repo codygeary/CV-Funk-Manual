@@ -1,0 +1,68 @@
+---
+title: Volvox
+group: Effects
+order: 470
+summary: A reverb whose tank drifts like water and ages like an old recording, drawn as a Volvox colony under the microscope.
+hue: volvox
+figures:
+  - name: fx-volvox
+    caption: "Volvox with Glass playing a slow phrase: the eight daughter colonies inside are the tank's eight lines, each swelling and glowing with its level."
+  - name: fx-volvox-arriving
+    caption: A note on its way in, with 200 ms of Pre-delay, its wavefronts crossing the water toward the colony.
+  - name: fx-volvox-freeze
+    caption: Freeze on Decay's button, its light white, the colony still and the tank held.
+  - name: fx-volvox-large
+    caption: Volvox at its largest Size, the colony drawn past the edges of the band as under a closer lens.
+  - name: fx-volvox-dust
+    caption: Volvox with Dust at 85%, the micrograph aged to fewer steps of light and a scatter of grain.
+---
+
+Volvox is a reverb whose tank drifts like water as Liquid rises and ages like an old recording as Dust rises.
+
+<Figure name="fx-volvox" />
+
+Volvox's tank is eight delay lines, their lengths taken from the plate in CVfunk's Droplet and rebuilt lean.
+The lines feed each other in two groups of four, one for each side, turned partway toward each other so the tail is wide and joined at the center.
+Each line passes its sound through its own allpass, which spreads every echo into many, so the tail fills in within about 30 ms at the default Size.
+So that Decay and Damp mean the same at every Size, each line's loss is worked out from its length, for the low and the high frequencies apart.
+Volvox also listens partway along each line, so even its largest tank answers within a few milliseconds.
+Before the tank, the sound waits out the pre-delay and passes four allpasses a side, which smear its attack into the tail.
+Volvox plays its tail alone, and Mix blends it with the dry sound.
+
+## Freeze
+
+Decay's button is Freeze in place of its Mod, its tag on the Slim reading Freeze: a press holds the tail as it is, and a second press lets it go.
+While Freeze is on, nothing new enters the tank, the damping and Dust step aside, and the button's light is white.
+A safety eases the loop down if a held tail ever grows too loud.
+
+<Figure name="fx-volvox-freeze" />
+
+## The picture
+
+The picture is a Volvox colony under a dark-field microscope: a hollow sphere of small cells joined by fine bridges, swimming in green water.
+Inside it, eight daughter colonies are the tank's eight lines, and each one swells and glows with its line's level, so the tail's motion shows as light moving between them.
+The colony breathes with the sound coming in, rolls as it swims, faster as Liquid rises, and Freeze stops it.
+While a note waits out the pre-delay, its wavefronts cross the water from the left, and when it reaches the tank a wave of light runs over the cells and swells them.
+Size grows the colony, Liquid lights its gel, and Dust ages the micrograph to fewer steps of light and a scatter of grain.
+On the desktop's narrow band the colony is drawn larger, its top and foot past the edges as under a microscope, and on the Slim it is drawn whole until Size grows it past its box.
+
+<Figure name="fx-volvox-arriving" />
+
+## Sliders
+
+<SliderTable effect="volvox" />
+
+- **Size** scales every line's length, from x0.25, a small, tight space, to x12, a hall whose sound takes 154 ms to go round the tank.
+- **Decay** is the time the tail takes to fall by 60 dB, from 0.2 s to 30 s.
+- **Pre-delay** is how long the sound waits before it reaches the tank, from none to 250 ms.
+- **Liquid** is the tank's own drift: each line's length wanders by a share of itself and each line's allpass sways, so no resonance stands still and rings.
+- Liquid keeps its wander small enough that the pitch never bends, a steady tone wobbling under 2 cents at 40% and about 8 cents at the top, and the tail moves like water rather than like a chorus.
+- **Damp** sets how much sooner the highs fade than the lows, from none at the bottom, every band lasting the whole Decay, to the 6 kHz band fading in about a quarter of it at the top.
+- **Shape** sets the lines' lengths against each other: drawn close together at the bottom for an even, smooth space, Droplet's pattern at the middle, and spread wide and scattered at the top, alternate lines long, for an uneven space.
+- **Dust** is clean at the bottom and ages the tank as it rises: the loop keeps fewer bits, from 16 down to 8, dithered so they hiss softly, and the band narrows.
+- Because Dust's bits are fixed steps in the loop, the tail breaks into grain as it fades.
+- **Mix**, on slider 8, sets how much of Volvox replaces the dry sound, 30% on a fresh patch, reading Dry and Wet at its ends.
+
+<Figure name="fx-volvox-large" />
+
+<Figure name="fx-volvox-dust" />

@@ -249,6 +249,31 @@
   "h": 640,
   "w": 1920
  },
+ "fx-volvox": {
+  "file": "fx-volvox.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "fx-volvox-arriving": {
+  "file": "fx-volvox-arriving.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "fx-volvox-dust": {
+  "file": "fx-volvox-dust.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "fx-volvox-freeze": {
+  "file": "fx-volvox-freeze.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "fx-volvox-large": {
+  "file": "fx-volvox-large.webp",
+  "h": 640,
+  "w": 1920
+ },
  "inst-alloy": {
   "file": "inst-alloy.webp",
   "h": 640,

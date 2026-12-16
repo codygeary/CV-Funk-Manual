@@ -77,10 +77,24 @@
       {"name": "Density", "bottom": "5 /s", "default": "48 /s", "top": "300 /s"},
       {"name": "Reach", "bottom": "20 ms", "default": "315 ms", "top": "3.0 s"},
       {"name": "Spread", "bottom": "0%", "default": "30%", "top": "100%"},
-      {"name": "Feedback", "bottom": "0%", "default": "40%", "top": "Freeze"},
-      {"name": "Color", "bottom": "Clean", "default": "Clean", "top": "100%"},
+      {"name": "Feedback", "bottom": "0%", "default": "40%", "top": "100%"},
+      {"name": "Dust", "bottom": "Clean", "default": "Clean", "top": "100%"},
       {"name": "Space", "bottom": "None", "default": "2.3 s", "top": "9.0 s"},
       {"name": "Mix", "bottom": "Dry", "default": "35%", "top": "Wet"}
+    ]
+  },
+  "volvox": {
+    "name": "Volvox",
+    "modes": ["Volvox"],
+    "sliders": [
+      {"name": "Size", "bottom": "x0.25", "default": "x2.10", "top": "x12.00"},
+      {"name": "Decay", "bottom": "200 ms", "default": "3.1 s", "top": "30.0 s"},
+      {"name": "Pre-delay", "bottom": "None", "default": "None", "top": "250 ms"},
+      {"name": "Liquid", "bottom": "0%", "default": "40%", "top": "100%"},
+      {"name": "Damp", "bottom": "None", "default": "30%", "top": "100%"},
+      {"name": "Shape", "bottom": "Even", "default": "50%", "top": "Wide"},
+      {"name": "Dust", "bottom": "Clean", "default": "Clean", "top": "100%"},
+      {"name": "Mix", "bottom": "Dry", "default": "30%", "top": "Wet"}
     ]
   }
 }

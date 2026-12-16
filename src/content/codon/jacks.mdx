@@ -19,7 +19,8 @@ A gate counts as high above 1 V and as low again below 0.5 V, on every jack that
 | **GATE I** | channel I's gate |
 | **GATE II** | channel II's gate |
 
-Each channel on its jacks plays its own V/OCT and GATE, and so that one pair of cables can play both channels, SOURCE sets a channel to play the other channel's notes and gates.
+Each channel on its jacks plays its own V/OCT and GATE.
+So that one pair of cables can play both channels, SOURCE can set a channel to play the other channel's notes and gates.
 On Codon, a gate and a pitch patched into GATE I and V/OCT I take channel I over at once, its notes played as sent with its Quantizer off.
 Pulling them out gives channel I back its sequence and its Quantizer.
 With CLOCK's **Punch-in** on a pair of jacks, that pair plays over the sequence instead, as [RUN and CLOCK](../clock/#punch-in) describes.
@@ -45,7 +46,8 @@ In an envelope's place, 10 V on MOD is the envelope at its peak, and a voltage b
 | **RESET** | on Codon, a trigger or a gate, as CLOCK's **RESET jack** says: Reset, Run (gate) or Run/Stop |
 
 On **Reset**, a trigger sends the song back to step 1, on **Run (gate)** the song runs while the jack is high, and on **Run/Stop** each trigger starts or stops it.
-On the Slim, a clock on **CLOCK** gives the LFO and Tri-Delay their modes on its beat, and with no GATE patched it plays both channels, as [Codon Slim](../slim/#the-clock-jack) describes.
+On the Slim, a clock on **CLOCK** gives the LFO and Tri-Delay their modes on its beat.
+With no GATE patched, the clock plays both channels, as [Codon Slim](../slim/#the-clock-jack) describes.
 
 ## Out
 

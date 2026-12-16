@@ -25,7 +25,8 @@ A reopened Rack patch comes back on the page and view it was saved on, and if th
 
 ## The page
 
-The eight cards across the top are the bank's eight slots, each showing the two channels' instruments, and the line under them sums up the loaded slot: its melody, its effect, its key and its tempo.
+The eight cards across the top are the bank's eight slots, each showing the two channels' instruments.
+The line under them sums up the loaded slot: its melody, its effect, its key and its tempo.
 CODER picks the bank, from A to H, and the eight buttons are the bank's eight slots, each reading now, saved or empty.
 Pressing **MEMORY** again steps through what a slot's button does: Load, Copy, Move, Delete and Default.
 
@@ -42,7 +43,8 @@ The slider scrolls the sheet, and the sheet closes 3 seconds after the slider st
 So that slots can be told apart at a glance, the sheet draws each channel's melody and rhythm as they play.
 Notes is drawn as its line, and Interval as its phrase played twice, the second time moved by its shift.
 A Picus is drawn as its hits over its beats, with an accent larger, an off hit hollow and a roll as a dash, and Pulse and Clock are drawn as gate waves.
-A channel playing the other's gates shows the other's rhythm, and a melody or rhythm from a jack, which the slot cannot know, is named instead.
+A channel playing the other's gates shows the other's rhythm.
+Because a slot cannot know a melody or rhythm that comes from a jack, the sheet names the jack instead.
 
 <Figure name="memory-sheet-rhythms" />
 
@@ -50,7 +52,7 @@ A channel playing the other's gates shows the other's rhythm, and a melody or rh
 
 On Copy and Move, tap a saved slot to pick it up, and it blinks until you tap where it goes, in this bank or another one CODER turns to.
 Tapping the picked slot again lets it go without copying or moving anything.
-A copy onto a saved slot asks first, with a second tap within 2 seconds, and a move onto a saved slot swaps the two.
+A copy onto a saved slot asks first and needs a second tap within 2 seconds, whereas a move onto a saved slot swaps the two.
 
 <Figure name="memory-copy" />
 

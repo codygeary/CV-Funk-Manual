@@ -23,14 +23,14 @@ const big = [
     tiles: [['inst-ouros', 'Ouros'], ['inst-vega', 'Vega'], ['inst-zephyr', 'Zephyr'], ['inst-mala', 'Mala'], ['inst-flute', 'Flute'], ['inst-twang', 'Twang'], ['inst-glass', 'Glass'], ['inst-alloy', 'Alloy']],
   },
   {
-    hue: H.tridelay, kicker: 'Effects', title: 'Six effects, six small worlds', link: 'chain', more: 'The effects',
+    hue: H.tridelay, kicker: 'Effects', title: 'Seven effects, seven small worlds', link: 'chain', more: 'The effects',
     text: [
       'HotPot places the sound round a listener as a hotpot at a night market, Tri-Delay grows each echo as kelp under water, Haze orbits its chorus voices across the sky, and Tatami folds the wave over a paper floor.',
-      'Dusk breaks the sound into fragments kept in key, drawn as fireflies over a tree line that is the sound itself.',
+      'Dusk breaks the sound into fragments kept in key, drawn as fireflies over a tree line that is the sound itself, and Volvox is a reverb whose tank drifts like water and ages like an old recording, drawn as a colony of algae whose eight daughters glow with the tail.',
       'Every part of each scene means something, so an effect reads at a glance: the kelp stand where the echoes land, and the beams of light are the beats.',
       'Fuzzy simulates eight classic fuzz circuits from their schematics, each with its own pedal, and each channel and EXT run their own rail of effects.',
     ],
-    tiles: [['fx-tridelay', 'Tri-Delay'], ['fx-hotpot', 'HotPot'], ['fx-haze', 'Haze'], ['fx-tatami', 'Tatami'], ['fx-dusk', 'Dusk']],
+    tiles: [['fx-tridelay', 'Tri-Delay'], ['fx-hotpot', 'HotPot'], ['fx-haze', 'Haze'], ['fx-tatami', 'Tatami'], ['fx-dusk', 'Dusk'], ['fx-volvox', 'Volvox']],
     pedals: ['splutter', 'rasp', 'sustainer', 'kaleido', 'roundhouse', 'buzzsaw', 'kaiju', 'hornet'],
   },
   {
@@ -49,11 +49,11 @@ const small = [
   { hue: H.song, title: 'A song in sections', link: 'song', img: 'song', text: 'SONG chains up to 16 sections, each a page of chords with its repeats and transpose, and each can hand the channels a new melody.' },
   { hue: H.view, title: 'Six visualizers', link: 'view', img: 'view-ridges', text: 'VIEW fills the screen with the sound as rings, a spectrum waterfall, a scope for every signal, stacked ridges or a flower for each note.' },
   { hue: H.env, title: 'Modulation on every slider', link: 'model', img: 'model-modulators', text: 'Each channel has two envelopes and an LFO built from five drifting harmonics, and any instrument slider takes one at a press.' },
-  { hue: H.mixer, title: 'A mixer you can see', link: 'mixer', img: 'mixer', text: 'MIXER draws each channel\'s level, pan, wet and filter as pictures of what you hear, with a live meter beside each fader.' },
+  { hue: H.mixer, title: 'A mixer you can see', link: 'mixer', img: 'mixer', text: 'MIXER draws each channel\'s level, ducking, wet and filter as pictures of what you hear, with a live meter beside each fader, and either channel can duck under a kick in EXT or the other channel.' },
   { hue: H.memory, title: '64 patch memories', link: 'memory', img: 'memory-sheet', text: 'MEMORY keeps 64 whole patches, and moving a slot\'s slider opens a sheet of what it holds before you load it.' },
 ];
 ---
-<CodonDoc title="Codon" description="Codon, a CVfunk instrument and sequencer for Eurorack: two channels, eight instruments, six effects and a sequencer that writes its own harmony.">
+<CodonDoc title="Codon" description="Codon, a CVfunk instrument and sequencer for Eurorack: two channels, eight instruments, seven effects and a sequencer that writes its own harmony.">
   <section class="cx-stage">
     <div class="cx-stage-text">
       <p class="cx-stage-eyebrow">CVfunk · Eurorack instrument and sequencer</p>

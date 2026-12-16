@@ -264,7 +264,7 @@
    "name": "fx-recipe-pedalboard",
    "page": "chains-to-try",
    "section": "Pedalboard",
-   "caption": "Pedalboard: Fuzzy, Haze and Tri-Delay on channel I; HotPot alone on channel II.",
+   "caption": "Pedalboard: Fuzzy, Haze and Tri-Delay on channel I, with HotPot alone on channel II.",
    "file": "fx-recipe-pedalboard.png"
   },
   {
@@ -278,21 +278,21 @@
    "name": "fx-recipe-ambient-pad",
    "page": "chains-to-try",
    "section": "Ambient pad",
-   "caption": "Ambient pad: Haze, Dusk and HotPot on Fan on channel I; Tri-Delay on channel II.",
+   "caption": "Ambient pad: Haze, Dusk and HotPot on Fan on channel I, with Tri-Delay on channel II.",
    "file": "fx-recipe-ambient-pad.png"
   },
   {
    "name": "fx-recipe-bass-grit",
    "page": "chains-to-try",
    "section": "Bass grit",
-   "caption": "Bass grit: Tri-Delay and Haze on channel I; Fuzzy on Roundhouse and Tatami on channel II.",
+   "caption": "Bass grit: Tri-Delay and Haze on channel I, with Fuzzy on Roundhouse and Tatami on channel II.",
    "file": "fx-recipe-bass-grit.png"
   },
   {
    "name": "fx-recipe-fuzz-into-grains",
    "page": "chains-to-try",
    "section": "Fuzz into grains",
-   "caption": "Fuzz into grains: Fuzzy on Kaleido, Dusk and Tri-Delay on channel I; Haze on channel II.",
+   "caption": "Fuzz into grains: Fuzzy on Kaleido, Dusk and Tri-Delay on channel I, with Haze on channel II.",
    "file": "fx-recipe-fuzz-into-grains.png"
   },
   {
@@ -306,14 +306,14 @@
    "name": "fx-recipe-fold-and-smear",
    "page": "chains-to-try",
    "section": "Fold and smear",
-   "caption": "Fold and smear: Tatami, Haze and Dusk on channel I; Tri-Delay and HotPot on channel II.",
+   "caption": "Fold and smear: Tatami, Haze and Dusk on channel I, with Tri-Delay and HotPot on channel II.",
    "file": "fx-recipe-fold-and-smear.png"
   },
   {
    "name": "fx-recipe-dirty-dub",
    "page": "chains-to-try",
    "section": "Dirty dub",
-   "caption": "Dirty dub: Fuzzy on Buzzsaw, Tri-Delay and HotPot on Stir on channel I; Tatami and the same HotPot on Shabu on channel II.",
+   "caption": "Dirty dub: Fuzzy on Buzzsaw, Tri-Delay and HotPot on Stir on channel I, with Tatami and the same HotPot on Shabu on channel II.",
    "file": "fx-recipe-dirty-dub.png"
   },
   {
@@ -411,7 +411,7 @@
    "name": "fx-dusk-wash",
    "page": "dusk",
    "section": "Dusk",
-   "caption": "Dusk on Wash, Glass playing a slow phrase. Each firefly is a fragment, at the pitch it sounds, threaded down to where it was cut from the skyline.",
+   "caption": "Dusk on Wash with Glass playing a slow phrase: each firefly is a fragment at the pitch it sounds, threaded down to where it was cut from the skyline.",
    "file": "fx-dusk-wash.png"
   },
   {
@@ -434,6 +434,41 @@
    "section": "Sliders",
    "caption": "Dusk on Grain, its particles too short-lived for many to show in one still.",
    "file": "fx-dusk-grain.png"
+  },
+  {
+   "name": "fx-volvox",
+   "page": "volvox",
+   "section": "Volvox",
+   "caption": "Volvox with Glass playing a slow phrase: the eight daughter colonies inside are the tank's eight lines, each swelling and glowing with its level.",
+   "file": "fx-volvox.png"
+  },
+  {
+   "name": "fx-volvox-arriving",
+   "page": "volvox",
+   "section": "The picture",
+   "caption": "A note on its way in, with 200 ms of Pre-delay, its wavefronts crossing the water toward the colony.",
+   "file": "fx-volvox-arriving.png"
+  },
+  {
+   "name": "fx-volvox-freeze",
+   "page": "volvox",
+   "section": "Freeze",
+   "caption": "Freeze on Decay's button, its light white, the colony still and the tank held.",
+   "file": "fx-volvox-freeze.png"
+  },
+  {
+   "name": "fx-volvox-large",
+   "page": "volvox",
+   "section": "Sliders",
+   "caption": "Volvox at its largest Size, the colony drawn past the edges of the band as under a closer lens.",
+   "file": "fx-volvox-large.png"
+  },
+  {
+   "name": "fx-volvox-dust",
+   "page": "volvox",
+   "section": "Sliders",
+   "caption": "Volvox with Dust at 85%, the micrograph aged to fewer steps of light and a scatter of grain.",
+   "file": "fx-volvox-dust.png"
   },
   {
    "name": "source",
@@ -502,7 +537,7 @@
    "name": "melody-interval",
    "page": "melody",
    "section": "Interval",
-   "caption": "Interval's phrase about its middle, G#3, which the shift has walked four semitones under Bias; the copper trace is what plays.",
+   "caption": "Interval's phrase about its middle, G#3, which the shift has walked four semitones under Bias, with the copper trace showing what plays.",
    "file": "melody-interval.png"
   },
   {
@@ -530,7 +565,7 @@
    "name": "quant",
    "page": "quant",
    "section": "Quantizer",
-   "caption": "The Quantizer view, channel I on Off and channel II on Chord tones, each with its keyboard of the notes let through.",
+   "caption": "The Quantizer view, both channels on Chord, each with its keyboard of the notes let through.",
    "file": "quant.png"
   },
   {
@@ -572,7 +607,7 @@
    "name": "rhythm-pulse-2",
    "page": "rhythm",
    "section": "Pulse",
-   "caption": "Pulse in channel I's half: its lane in two rows of step pills, steps 1 to 8 on the columns (the row with copper rims), step 3 on x2; Picus II in channel II's half.",
+   "caption": "Pulse in channel I's half, its lane in two rows of step pills with steps 1 to 8 on the columns (the row with copper rims) and step 3 on x2, and Picus II in channel II's half.",
    "file": "rhythm-pulse-2.png"
   },
   {
@@ -866,7 +901,7 @@
    "name": "slim-mixer-mix",
    "page": "slim-pages",
    "section": "MIXER",
-   "caption": "MIXER's Mix view, each channel's level, pan, wet and filter, with their toggles.",
+   "caption": "MIXER's Mix view, each channel's level, duck, wet and filter, with their toggles: channel II ducking under channel I's notes.",
    "file": "slim-mixer-mix.png"
   },
   {

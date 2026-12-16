@@ -23,7 +23,7 @@ figures:
     caption: Delete on CUT's slider, page A marked red and asking for a second press.
 ---
 
-**Generate** is CHORD's first view, where chords go in: a family writes a whole progression from music theory onto the pages, and you choose among its progressions, colors and variations by ear.
+**Generate** is CHORD's first view, where a family writes a whole progression from music theory onto the pages and you choose among its progressions, colors and variations by ear.
 Pressing **CHORD** again goes to the Progression view, where each chord can be set by hand, as [CHORD](../chord/) describes.
 
 <Figure name="chord-generate-pages" />
@@ -33,8 +33,9 @@ Pressing **CHORD** again goes to the Progression view, where each chord can be s
 A progression is a whole form, from 4 to 16 chords, written four chords a page from the page CODER is on, over as many pages as it needs, so a 12-bar blues fills three pages.
 The pages a progression fills form a block, drawn as one card with no gap between its pages, and a block moves as one when you cut or paste it.
 On an empty page, a progression fills that page and the empty pages after it first, and moves the pages after them along only as far as it still needs.
-A progression written past the song's end grows the song to take it, unless you have made your own Song chain.
-The pages are written only when **Family**, **Prog**, **Color** or **Var** turns, never otherwise, so chords you change by hand afterward stay as you set them.
+A progression written on an empty page past the pages in use starts right after the last of them, and CODER moves there with it, so the pages stay one run.
+A progression written past the song's end grows the song to take it, each new slot playing its own page, unless you have made your own Song chain.
+The pages are written only when **Family**, **Prog**, **Color** or **Var** turns, so chords you change by hand afterward stay as you set them.
 
 Every chord comes from the scale it lives in, so a family never writes a wrong interval.
 A chord's color, such as a seventh or a ninth, is used only when all its notes are in that chord's scale, and the next plainer form is taken when they are not.
@@ -42,8 +43,9 @@ A chord in the key has the key's scale, a chord borrowed from the parallel key h
 
 ## The page band
 
-The band across the top shows eight of the sixteen pages, each card listing its four chords, a skipped chord drawn dim and the chord playing lit gold.
-The block CODER is on stays on the fourth card while the pages move under it a card at each step, and moves to the first or the last cards only at either end, so the pages around it stay in view.
+The band across the top shows eight of the sixteen pages, each card listing its four chords, with a skipped chord drawn dim.
+So that the pages around it stay in view, the block CODER is on stays on the fourth card while the pages move under it, a card at each step.
+Only at either end does the block move to the first or the last cards.
 The page or block CODER is on is outlined, the page playing now has its letter in copper, and the chord playing is lit gold.
 The message line above the band says what the buttons do now, such as "Pick a page with CODER and press play", and what the last press did.
 
@@ -59,14 +61,14 @@ The message line above the band says what the buttons do now, such as "Pick a pa
 | **Steps** | how many steps each chord of the page CODER is on lasts, from 1 to 16 |
 | **CUT** and **PASTE** | moving pages, on columns 7 and 8 |
 
-On **Manual**, Generate writes nothing and its **Prog**, **Color** and **Var** columns are empty, so the chords are yours to set on the Progression view.
-On an empty page, **Family** reads Manual.
+An empty page's **Family** reads Manual: on **Manual**, Generate writes nothing and its **Prog**, **Color** and **Var** columns are empty, so the chords are yours to set on the Progression view.
 Because Generate's pages are heard only when the song plays them, its columns take over as soon as a slider moves, on both control modes.
 
 ## The families
 
 Each family's progressions are named by their numerals, with a short name for lists and a line on their feel.
-A numeral in lowercase is a minor chord: most minor progressions sit in the key's relative minor, keeping its key signature, while Modal's and Cinematic's are on the key's tonic itself.
+A numeral in lowercase is a minor chord, and most minor progressions sit in the key's relative minor, keeping its key signature.
+Modal's and Cinematic's minor progressions sit on the key's tonic itself.
 A family writes each chord for 4 steps, except Rhythm changes, which moves twice as fast at 2.
 
 ### Diatonic
@@ -233,7 +235,7 @@ The first four act on each page's four chords, the turnarounds and the approach 
 
 **Key** is the song's key, and every family writes from its tonic.
 On **Auto**, Codon reads the key from the chords already written, so the column shows the key it found, such as "Auto D# / Cm", with the progression's name when it knows it.
-Set to a key from C to B, every chord moves into that key, so a whole song can be transposed from one column.
+With **Key** set to a key from C to B, every chord moves into that key, so a whole song can be transposed from one column.
 
 ## Hearing a progression
 

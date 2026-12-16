@@ -34,7 +34,8 @@
       ["fx-haze", "Haze"],
       ["fx-fuzzy", "Fuzzy and its circuit"],
       ["fx-tatami", "Tatami"],
-      ["fx-dusk-wash", "Dusk"]
+      ["fx-dusk-wash", "Dusk"],
+      ["fx-volvox", "Volvox"]
     ]},
     "MIXER": { "hue": "mixer", "page": "mixer", "screens": [
       ["mixer", "Each channel's level, pan, wet and filter"]
