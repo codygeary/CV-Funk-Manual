@@ -2,17 +2,25 @@
 title: VOICES
 group: Sound
 order: 210
-summary: Both channels side by side, each with its instrument, its mode, and what plays its notes and its gates.
+summary: "Each channel's instrument, both side by side: its instrument, its mode, its pitch and its glide."
 hue: voices
 figures:
   - name: voices-melody
-    caption: "VOICES with both channels playing: each channel's instrument, its mode, and what plays its notes and its gates, over a picture of its notes."
+    caption: "Channel I playing a tune on Notes inside its 2-octave window, from C3 to C5."
+  - name: voices-range
+    caption: "Channel I's Notes over 3 octaves, and channel II on Harmony with its Range Off, its notes as they come."
 ---
 
-**VOICES** sets up both channels at once: the first four columns are channel I's and the last four channel II's.
-A fresh Codon plays channel I from Notes and Picus I, and channel II from Interval and Picus II.
+**VOICES** sets each channel's instrument, for both channels at once: the first four columns are channel I's and the last four channel II's, each four under a band that names the instrument in its color.
+Under each channel's name, the picture plots its last notes against the octaves, the newest at the right, on one scale for both channels, and beside the name it says what plays the notes and the gates.
 
 <Figure name="voices-melody" />
+
+A note is thick while its gate is open, a glide is a slope, and a thin line holds the pitch through the rests.
+
+The shaded band is the channel's [Range](../source/#range) window, as many octaves tall as it holds and where the channel's **Octave** puts it.
+
+<Figure name="voices-range" />
 
 ## The columns
 
@@ -20,10 +28,10 @@ A fresh Codon plays channel I from Notes and Picus I, and channel II from Interv
 |---|---|
 | **Instrument** | the channel's instrument, one of the eight |
 | **Mode** | the instrument's mode |
-| **Melody** | what plays the channel's notes: Harmony, Notes, Interval or the V/Oct jack |
-| **Gates** | what plays its gates: Picus I, Picus II, Pulse, the GATE jack or the clock |
+| **Octave**, **Semitone** or **Fine tune** | the channel's pitch, in the step its button picks |
+| **Glide** | how long a note glides to the next |
 
+So that one slider reaches every pitch, the button over **Octave** steps what that column sets, from octaves to semitones to cents and back.
 CODER turns the instrument of the channel in focus, and an outline marks its column.
-Each melody has a page of its own on [MELODY](../melody/), and each source of gates on [RHYTHM](../rhythm/).
-Where each channel's notes sit, its octave, range, glide and delay, is set on [PITCH](../pitch/).
-[MODEL](../model/) shapes the instrument in focus with its own eight sliders, and its CODER reaches the mode as well.
+So that channel II's bass sounds under the melody, a fresh patch sets channel II's **Octave** to −1 and channel I's to 0.
+What plays each channel, and when, is set on [SOURCE](../source/), and [MODEL](../model/) shapes the instrument in focus with its own eight sliders.

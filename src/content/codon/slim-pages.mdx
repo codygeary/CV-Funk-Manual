@@ -3,7 +3,7 @@ title: The Slim's pages
 group: Codon Slim
 order: 720
 module: slim
-summary: "Each of the Slim's pages, its views and its rows: VOICES, MODEL, ENV, LFO, HARMONY, QUANT, FX, MIXER and MEMORY."
+summary: "Each of the Slim's pages, its views and its rows: VOICES, MODEL, ENV, LFO, SOURCE, QUANT, FX, MIXER and MEMORY."
 hue: copper
 figures:
   - name: slim-voices
@@ -20,10 +20,14 @@ figures:
     caption: "LFO: its depth, rate, five harmonics and drift rate, the harmonics' toggles letting them drift."
   - name: slim-lfo-route
     caption: "LFO's Route view, each of the instrument's sliders with its modulator."
+  - name: slim-source
+    caption: "SOURCE at the start: each channel on its own V/OCT and GATE jacks, its signal path running down into its instrument."
+  - name: slim-source-follow
+    caption: "Channel II on Harmony and on channel I's gates, its notes folded into 2 octaves and played two clock steps behind."
   - name: slim-harmony
-    caption: "HARMONY's Lines view, channel II harmonizing channel I."
+    caption: "SOURCE's Harmony view, channel II harmonizing channel I."
   - name: slim-quantizer
-    caption: "QUANT: the channel's Notes, Octaves and Hold, and the chord's root and form."
+    caption: "QUANT: the channel's Notes and Hold, and the chord's root and form."
   - name: slim-quantizer-scale-preset
     caption: "QUANT with Notes on the Minor scale, its keyboard showing the notes let through."
   - name: slim-quantizer-chord-idle
@@ -38,6 +42,8 @@ figures:
     caption: "MIXER's EXT view: where MOD, EXT and FM go, and how much."
   - name: slim-view-ripple-rows
     caption: "MIXER's View view on Ripple, its settings on the rows."
+  - name: slim-view-fx-four
+    caption: "The View on FX: channel I's Dusk, Haze and Tri-Delay, then channel II's HotPot, each as its own page draws it."
   - name: slim-memory
     caption: "MEMORY, bank A, its slots on the rows."
   - name: slim-memory-preview
@@ -49,7 +55,7 @@ The Slim's pages are Codon's, arranged for its rows, so each section here says w
 ## VOICES
 
 VOICES has two views: **Voices**, with each channel's instrument, mode, transpose and glide, and **Tuning**, with each channel's octave, semitone, fine tune and glide.
-The chips over the two pictures say what plays each channel: its V/OCT jack, or a harmony of the other channel.
+The chips over the two pictures say what plays each channel's notes, as SOURCE sets it: its V/OCT jack, a harmony of the other channel, or the other channel's notes.
 
 <Figure name="slim-voices" />
 
@@ -75,22 +81,42 @@ On LFO, holding a harmonic's row lets that harmonic drift, and with **CLOCK** pa
 
 <Figure name="slim-lfo-route" />
 
-## HARMONY
+## SOURCE
 
-HARMONY holds the eight settings of the channel's Harmony, from **Line** to **Passing**, over a picture of both channels' lines on the chord, as on [MELODY](../melody/).
-On the Slim, Harmony plays a channel whose V/OCT jack is empty, so the page also says what each channel is playing.
-With **CLOCK** patched and no GATE patched, CODER on the page sets the channel's clock rate, from ÷4 to ×4, as [Codon Slim](../slim/#the-clock-jack) describes.
+SOURCE sets what plays each channel, as Codon's [SOURCE](../source/) does: channel I's **Melody**, **Gates**, **Range** and **Delay** on the first four rows, and channel II's on the last four.
+A fresh Slim plays each channel from its own V/OCT and GATE jacks, and a channel follows the other only where its rows say so.
+
+| Row | Sets |
+|---|---|
+| **Melody** | what plays the channel's notes: its V/OCT jack, Harmony, or the other channel's notes |
+| **Gates** | what plays its gates: its GATE jack, the other channel's gates, or the clock at a rate from ÷4 to ×4 |
+| **Range** | Off, or how many octaves the notes fold into, from 1 to 4 |
+| **Delay** | how many of the clock's steps late the channel plays its notes and gates, Off or 1 to 8 |
+
+So that a single sequence on V/OCT I and GATE I plays two parts, set channel II's **Melody** to Harmony and its **Gates** to channel I's.
+With the other channel's notes and gates and a **Delay**, channel II plays channel I's line behind it, a canon.
+**Delay** counts the clock on the **CLOCK** jack, so it grays out and waits while **CLOCK** is empty, and the clock in **Gates** does the same.
+
+The picture stands each channel's signal path upright: what plays its notes and what plays its gates at the top, on traces running down into its instrument, which names its mode.
+**Delay** is a capsule across both traces showing its steps, and while the channel's gate is open, its gates' trace and its instrument light up.
+
+<Figure name="slim-source" />
+
+<Figure name="slim-source-follow" />
+
+Pressing **SOURCE** again opens Harmony's eight settings, from **Line** to **Passing**, over a picture of both channels' lines on the chord, as on [MELODY](../melody/).
+The picture says which channel harmonizes which, and while neither channel's **Melody** is on Harmony, it says Harmony is idle.
 
 <Figure name="slim-harmony" />
 
 
 ## QUANT
 
-QUANT sets the channel's Quantizer, **Notes**, **Octaves** and **Hold**, and the chord both channels follow, **Chord root** and **Chord form**, because the Slim has no progression of its own.
+QUANT sets the channel's Quantizer, **Notes** and **Hold**, and the chord both channels follow, **Chord root** and **Chord form**, because the Slim has no progression of its own.
 **Notes** lists the chord's choices first (Off, Roots, Triad, Chord tones, Chord pentatonic and Chord scale), then the 16 scales from Major to Chromatic, each on the chord's root.
 Codon's own [QUANT](../quant/) page explains what each of these choices lets through.
 **Chord form** names the form in full, such as Minor or Dominant 7th.
-So that the page shows what shapes the notes, **Chord root** and **Chord form** gray out while nothing playing goes by them: a scale goes by the root alone, Off by neither, and a channel playing Harmony, whose V/Oct jack is free, by both.
+So that the page shows what shapes the notes, **Chord root** and **Chord form** gray out while nothing playing goes by them: a scale goes by the root alone, Off by neither, and a channel playing Harmony by both.
 
 <Figure name="slim-quantizer" />
 
@@ -104,7 +130,7 @@ FX opens the Chain, with each stage of channel I's, channel II's and EXT's rails
 Pressing **FX** again steps through each effect in use, its settings on the rows, as on [the Chain](../chain/) and each effect's page.
 On an effect's page, CODER sets the effect's mode, and holding one of the last three rows puts the effect into channel I's, channel II's or EXT's rail, or takes it out, as its toggle shows.
 Tri-Delay's modes need a clock, so it runs Free until **CLOCK** is patched.
-The count at the top right is what the instruments and effects cost the processor against the hardware's budget, and it turns vermilion past it.
+The thermometer at the top left shows what the instruments and effects cost the processor: its bulb holds the points spent, a vermilion line across its tube marks the hardware's budget, and the mercury turns vermilion past it.
 
 <Figure name="slim-fx-chain-with-effects" />
 
@@ -114,13 +140,17 @@ The count at the top right is what the instruments and effects cost the processo
 
 MIXER has three views: **Mix**, with each channel's level, pan, wet and filter, **EXT**, with where MOD, EXT and FM go and how much, and **View**, the visualizer.
 The EXT view's rows are the columns of Codon's [MOD](../mod/) page: MOD's **Goes to**, **Replaces** and **Depth**, EXT's **Level**, **Goes to** and **Wet**, and FM's **Depth** and **Goes to**.
-On the Slim the visualizer lives here rather than on a page of its own, with the same pictures as [VIEW](../view/), apart from FX's.
+On the Slim the visualizer lives here rather than on a page of its own, with the same pictures as [VIEW](../view/).
+Its FX picture stacks the effects in use down the screen, up to four with the channel in focus first, each drawn as its own page draws it under a tab naming its channel and the effect.
+With fewer than four effects in use, each grows taller to fill the screen.
 
 <Figure name="slim-mixer-mix" />
 
 <Figure name="slim-mixer-ext" />
 
 <Figure name="slim-view-ripple-rows" />
+
+<Figure name="slim-view-fx-four" />
 
 ## MEMORY
 

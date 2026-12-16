@@ -5,7 +5,7 @@
    "name": "start",
    "page": "quick-start",
    "section": "1. Patch the outputs",
-   "caption": "A fresh Codon on VOICES, both channels and what each plays.",
+   "caption": "A fresh Codon on VOICES, each channel's instrument over its last notes.",
    "file": "start.png"
   },
   {
@@ -40,8 +40,15 @@
    "name": "voices-melody",
    "page": "voices",
    "section": "VOICES",
-   "caption": "VOICES with both channels playing: each channel's instrument, its mode, and what plays its notes and its gates, over a picture of its notes.",
+   "caption": "Channel I playing a tune on Notes inside its 2-octave window, from C3 to C5.",
    "file": "voices-melody.png"
+  },
+  {
+   "name": "voices-range",
+   "page": "voices",
+   "section": "VOICES",
+   "caption": "Channel I's Notes over 3 octaves, and channel II on Harmony with its Range Off, its notes as they come.",
+   "file": "voices-range.png"
   },
   {
    "name": "model",
@@ -429,18 +436,39 @@
    "file": "fx-dusk-grain.png"
   },
   {
-   "name": "pitch",
-   "page": "pitch",
-   "section": "PITCH",
-   "caption": "PITCH with channel I on the V/Oct and GATE jacks, and channel II on Interval and Picus II, an octave down.",
-   "file": "pitch.png"
+   "name": "source",
+   "page": "source",
+   "section": "SOURCE",
+   "caption": "SOURCE with channel I on the V/Oct and GATE jacks and channel II on Interval and Picus II, each running into its instrument.",
+   "file": "source.png"
   },
   {
-   "name": "pitch-range",
-   "page": "pitch",
-   "section": "Range",
-   "caption": "Channel I's Notes over 3 octaves, and channel II on Harmony with its Range Off, its notes as they come.",
-   "file": "pitch-range.png"
+   "name": "source-melody",
+   "page": "source",
+   "section": "SOURCE",
+   "caption": "Channel I playing a tune on Notes and Picus I: its gates' trace and its instrument light while the gate is open.",
+   "file": "source-melody.png"
+  },
+  {
+   "name": "source-delay",
+   "page": "source",
+   "section": "Delay",
+   "caption": "Channel II on channel I's Notes and Picus I, two steps behind: Delay's capsule holds the notes waiting to play.",
+   "file": "source-delay.png"
+  },
+  {
+   "name": "looper",
+   "page": "source",
+   "section": "Looper",
+   "caption": "The Looper with two bars recorded: channel I steps through the notes on Picus I's gates, and the MOD curve stands in for the LFO.",
+   "file": "looper.png"
+  },
+  {
+   "name": "looper-recording",
+   "page": "source",
+   "section": "Recording",
+   "caption": "A pass recording MOD: the new curve bright behind the coral head, the old loop faint ahead of it.",
+   "file": "looper-recording.png"
   },
   {
    "name": "melody-rest",
@@ -474,7 +502,7 @@
    "name": "melody-interval",
    "page": "melody",
    "section": "Interval",
-   "caption": "Interval's phrase about its middle, G#3, which the shift has walked four semitones under Bias; the copper marks show where each step lands.",
+   "caption": "Interval's phrase about its middle, G#3, which the shift has walked four semitones under Bias; the copper trace is what plays.",
    "file": "melody-interval.png"
   },
   {
@@ -490,6 +518,13 @@
    "section": "V/Oct In",
    "caption": "V/Oct In, the note on the jack and the note it plays.",
    "file": "melody-ch2-jack.png"
+  },
+  {
+   "name": "melody-loop",
+   "page": "melody",
+   "section": "Loop",
+   "caption": "Channel I on Loop: the looper's notes and the head where it plays.",
+   "file": "melody-loop.png"
   },
   {
    "name": "quant",
@@ -684,22 +719,22 @@
    "name": "slim-start",
    "page": "slim",
    "section": "The panel",
-   "caption": "The Slim at its start on VOICES: channel I's Ouros plays V/OCT I, and channel II's Vega plays a harmony of channel I.",
+   "caption": "The Slim at its start on VOICES: channel I's Ouros plays V/OCT I, and channel II's Vega plays V/OCT II.",
    "file": "slim-start.png"
   },
   {
    "name": "slim-voices-none-patched",
    "page": "slim",
    "section": "Playing it from the jacks",
-   "caption": "No V/OCT patched: each channel plays a harmony of the other, as the chips over the pictures say.",
+   "caption": "Both channels on Harmony with no V/OCT patched: each plays a harmony of the other, as the chips over the pictures say.",
    "file": "slim-voices-none-patched.png"
   },
   {
-   "name": "slim-harmony-both-patched",
+   "name": "slim-source-clocked",
    "page": "slim",
-   "section": "Playing it from the jacks",
-   "caption": "Both V/OCT jacks patched: Harmony has nothing to play, and its page says so until one is unpatched.",
-   "file": "slim-harmony-both-patched.png"
+   "section": "The CLOCK jack",
+   "caption": "CLOCK patched and no GATE: channel I's Gates on the clock at ×2, its trace running into its instrument.",
+   "file": "slim-source-clocked.png"
   },
   {
    "name": "slim-voices-browsing",
@@ -772,17 +807,31 @@
    "file": "slim-lfo-route.png"
   },
   {
+   "name": "slim-source",
+   "page": "slim-pages",
+   "section": "SOURCE",
+   "caption": "SOURCE at the start: each channel on its own V/OCT and GATE jacks, its signal path running down into its instrument.",
+   "file": "slim-source.png"
+  },
+  {
+   "name": "slim-source-follow",
+   "page": "slim-pages",
+   "section": "SOURCE",
+   "caption": "Channel II on Harmony and on channel I's gates, its notes folded into 2 octaves and played two clock steps behind.",
+   "file": "slim-source-follow.png"
+  },
+  {
    "name": "slim-harmony",
    "page": "slim-pages",
-   "section": "HARMONY",
-   "caption": "HARMONY's Lines view, channel II harmonizing channel I.",
+   "section": "SOURCE",
+   "caption": "SOURCE's Harmony view, channel II harmonizing channel I.",
    "file": "slim-harmony.png"
   },
   {
    "name": "slim-quantizer",
    "page": "slim-pages",
    "section": "QUANT",
-   "caption": "QUANT: the channel's Notes, Octaves and Hold, and the chord's root and form.",
+   "caption": "QUANT: the channel's Notes and Hold, and the chord's root and form.",
    "file": "slim-quantizer.png"
   },
   {
@@ -833,6 +882,13 @@
    "section": "MIXER",
    "caption": "MIXER's View view on Ripple, its settings on the rows.",
    "file": "slim-view-ripple-rows.png"
+  },
+  {
+   "name": "slim-view-fx-four",
+   "page": "slim-pages",
+   "section": "MIXER",
+   "caption": "The View on FX: channel I's Dusk, Haze and Tri-Delay, then channel II's HotPot, each as its own page draws it.",
+   "file": "slim-view-fx-four.png"
   },
   {
    "name": "slim-memory",

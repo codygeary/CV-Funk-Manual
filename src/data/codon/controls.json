@@ -12,12 +12,12 @@
   },
   {
    "id": 7,
-   "tip": "Melody: Jack",
+   "tip": "Octave: 0",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Gates: Jack",
+   "tip": "Glide: Off",
    "about": ""
   },
   {
@@ -32,12 +32,22 @@
   },
   {
    "id": 11,
-   "tip": "Melody: Interval",
+   "tip": "Octave: -1",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Gates: Picus II",
+   "tip": "Glide: Off",
+   "about": ""
+  },
+  {
+   "id": 18,
+   "tip": "Octave: oct (on)",
+   "about": ""
+  },
+  {
+   "id": 22,
+   "tip": "Octave: oct (on)",
    "about": ""
   },
   {
@@ -149,12 +159,12 @@
   },
   {
    "id": 7,
-   "tip": "Melody: Jack",
+   "tip": "Octave: 0",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Gates: Jack",
+   "tip": "Glide: Off",
    "about": ""
   },
   {
@@ -169,12 +179,22 @@
   },
   {
    "id": 11,
-   "tip": "Melody: Interval",
+   "tip": "Octave: -1",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Gates: Picus II",
+   "tip": "Glide: Off",
+   "about": ""
+  },
+  {
+   "id": 18,
+   "tip": "Octave: oct (on)",
+   "about": ""
+  },
+  {
+   "id": 22,
+   "tip": "Octave: oct (on)",
    "about": ""
   },
   {
@@ -286,12 +306,12 @@
   },
   {
    "id": 7,
-   "tip": "Melody: Notes",
+   "tip": "Octave: 0",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Gates: Picus I",
+   "tip": "Glide: Off",
    "about": ""
   },
   {
@@ -306,12 +326,22 @@
   },
   {
    "id": 11,
-   "tip": "Melody: Interval",
+   "tip": "Octave: -1",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Gates: Picus II",
+   "tip": "Glide: Off",
+   "about": ""
+  },
+  {
+   "id": 18,
+   "tip": "Octave: oct (on)",
+   "about": ""
+  },
+  {
+   "id": 22,
+   "tip": "Octave: oct (on)",
    "about": ""
   },
   {
@@ -410,20 +440,20 @@
    "about": ""
   }
  ],
- "pitch": [
+ "source-melody": [
   {
    "id": 5,
-   "tip": "Octave: 0",
+   "tip": "Melody: Notes",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Range: Off",
+   "tip": "Gates: Picus I",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Glide: Off",
+   "tip": "Range: 2 oct",
    "about": ""
   },
   {
@@ -433,32 +463,22 @@
   },
   {
    "id": 9,
-   "tip": "Octave: -1",
+   "tip": "Melody: Interval",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Range: 2 oct",
+   "tip": "Gates: Picus II",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Glide: Off",
+   "tip": "Range: 2 oct",
    "about": ""
   },
   {
    "id": 12,
    "tip": "Delay: Off",
-   "about": ""
-  },
-  {
-   "id": 16,
-   "tip": "Octave: oct (on)",
-   "about": ""
-  },
-  {
-   "id": 20,
-   "tip": "Octave: oct (on)",
    "about": ""
   },
   {
@@ -478,7 +498,281 @@
   },
   {
    "id": 51,
-   "tip": "Fine tune: in tune",
+   "tip": "Melody: Notes",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "source-delay": [
+  {
+   "id": 5,
+   "tip": "Melody: Notes",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Gates: Picus I",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Range: 2 oct",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Delay: Off",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Melody: Notes",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Gates: Picus I",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "Range: Ch I's",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Delay: 2 steps",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Melody: Notes",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "source": [
+  {
+   "id": 5,
+   "tip": "Melody: Jack",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Gates: Jack",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Range: Off",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Delay: Off",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Melody: Interval",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Gates: Picus II",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "Range: 2 oct",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Delay: Off",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Melody: Jack",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -17052,6 +17346,407 @@
    "about": ""
   }
  ],
+ "looper": [
+  {
+   "id": 5,
+   "tip": "Records: Both",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Clears: Both",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Length: 2 bars",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Start: Bar",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Speed: 1×",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Sample: Gate",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "Smooth: 40%",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "From: Loop",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Records: rec",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Clears: clear",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Speed: rev",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Length: 2 bars",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "melody-loop": [
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "I gate: Straight",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "looper-recording": [
+  {
+   "id": 5,
+   "tip": "Records: MOD",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Clears: Both",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Length: 2 bars",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Start: Now",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Speed: 1×",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Sample: Gate",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "Smooth: 40%",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "From: Loop",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Records: rec (on)",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Clears: clear",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Speed: rev",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Length: 2 bars",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
  "clock": [
   {
    "id": 5,
@@ -17336,54 +18031,54 @@
    "about": ""
   }
  ],
- "pitch-range": [
+ "voices-range": [
   {
    "id": 5,
-   "tip": "Octave: 0",
+   "tip": "Instrument: VEGA",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Range: 3 oct",
+   "tip": "Mode: Panel",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Glide: Off",
+   "tip": "Octave: 0",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Delay: Off",
-   "about": ""
-  },
-  {
-   "id": 9,
-   "tip": "Octave: -1",
-   "about": ""
-  },
-  {
-   "id": 10,
-   "tip": "Range: Off",
-   "about": ""
-  },
-  {
-   "id": 11,
    "tip": "Glide: Off",
    "about": ""
   },
   {
-   "id": 12,
-   "tip": "Delay: Off",
+   "id": 9,
+   "tip": "Instrument: VEGA",
    "about": ""
   },
   {
-   "id": 16,
+   "id": 10,
+   "tip": "Mode: Bass",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "Octave: -1",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Glide: Off",
+   "about": ""
+  },
+  {
+   "id": 18,
    "tip": "Octave: oct (on)",
    "about": ""
   },
   {
-   "id": 20,
+   "id": 22,
    "tip": "Octave: oct (on)",
    "about": ""
   },
@@ -17404,7 +18099,7 @@
   },
   {
    "id": 51,
-   "tip": "Fine tune: in tune",
+   "tip": "Instrument: VEGA",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -17486,17 +18181,17 @@
  "melody": [
   {
    "id": 5,
-   "tip": "Step pitch: F3 (-7)",
+   "tip": "Step pitch: D#3 (-7)",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Step pitch: D4 (+2)",
+   "tip": "Step pitch: D#4 (+2)",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Step pitch: G#3 (-3)",
+   "tip": "Step pitch: G3 (-3)",
    "about": ""
   },
   {
@@ -17516,12 +18211,12 @@
   },
   {
    "id": 11,
-   "tip": "Step pitch: F4 (+4)",
+   "tip": "Step pitch: D#4 (+4)",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Step pitch: A#3 (-1)",
+   "tip": "Step pitch: C4 (-1)",
    "about": ""
   },
   {
@@ -17663,17 +18358,17 @@
  "melody-rest": [
   {
    "id": 5,
-   "tip": "Step pitch: F3 (-7)",
+   "tip": "Step pitch: D#3 (-7)",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Step pitch: D4 (+2)",
+   "tip": "Step pitch: D#4 (+2)",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Step pitch: G#3 (-3)",
+   "tip": "Step pitch: G3 (-3)",
    "about": ""
   },
   {
@@ -17693,12 +18388,12 @@
   },
   {
    "id": 11,
-   "tip": "Step pitch: F4 (+4)",
+   "tip": "Step pitch: D#4 (+4)",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Step pitch: A#3 (-1)",
+   "tip": "Step pitch: C4 (-1)",
    "about": ""
   },
   {
@@ -18209,7 +18904,7 @@
   },
   {
    "id": 8,
-   "tip": "Step pitch: A#3",
+   "tip": "Step pitch: G3",
    "about": ""
   },
   {
@@ -18224,7 +18919,184 @@
   },
   {
    "id": 11,
-   "tip": "Step pitch: F3",
+   "tip": "Step pitch: D#3",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Shift a pass: -2.0 st",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Step 1 on",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Step 2 on",
+   "about": ""
+  },
+  {
+   "id": 18,
+   "tip": "Step 3 on",
+   "about": ""
+  },
+  {
+   "id": 19,
+   "tip": "Step 4 on",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Step 5 on",
+   "about": ""
+  },
+  {
+   "id": 21,
+   "tip": "Step 6 on",
+   "about": ""
+  },
+  {
+   "id": 22,
+   "tip": "Step 7 on",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "Shift on",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Page: A",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "melody-interval-busy": [
+  {
+   "id": 5,
+   "tip": "Step pitch: D#3",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Step pitch: C3",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Step pitch: G3",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Step pitch: G3",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Step pitch: D#4",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Step pitch: C4",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "Step pitch: D#3",
    "about": ""
   },
   {
@@ -18822,7 +19694,7 @@
  "quant": [
   {
    "id": 5,
-   "tip": "Snap to: Off",
+   "tip": "Snap to: Chord tones",
    "about": ""
   },
   {
@@ -18857,7 +19729,7 @@
   },
   {
    "id": 51,
-   "tip": "Snap to: Off",
+   "tip": "Snap to: Chord tones",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -24899,37 +25771,37 @@
  "melody-both-seqs": [
   {
    "id": 5,
-   "tip": "Step pitch: G3",
+   "tip": "Step pitch: E3",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Step pitch: G3",
+   "tip": "Step pitch: E3",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Step pitch: G3",
+   "tip": "Step pitch: E3",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Step pitch: G3",
+   "tip": "Step pitch: E3",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Step pitch: G3",
+   "tip": "Step pitch: E3",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Step pitch: G3",
+   "tip": "Step pitch: E3",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Step pitch: G3",
+   "tip": "Step pitch: E3",
    "about": ""
   },
   {
@@ -28616,27 +29488,27 @@
  "melody-short": [
   {
    "id": 5,
-   "tip": "Step pitch: E3 (-7)",
+   "tip": "Step pitch: C3 (-7)",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Step pitch: C#4 (+2)",
+   "tip": "Step pitch: C4 (+2)",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Step pitch: A3 (-3)",
+   "tip": "Step pitch: E3 (-3)",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Step pitch: G4 (+6)",
+   "tip": "Step pitch: E4 (+6)",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Step pitch: C4 (+0)",
+   "tip": "Step pitch: A3 (+0)",
    "about": ""
   },
   {
@@ -28793,12 +29665,12 @@
  "melody-interval-off": [
   {
    "id": 5,
-   "tip": "Step pitch: G#3",
+   "tip": "Step pitch: G3",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Step pitch: G#3",
+   "tip": "Step pitch: G3",
    "about": ""
   },
   {
@@ -28808,7 +29680,7 @@
   },
   {
    "id": 8,
-   "tip": "Step pitch: G#3",
+   "tip": "Step pitch: G3",
    "about": ""
   },
   {
@@ -28818,12 +29690,12 @@
   },
   {
    "id": 10,
-   "tip": "Step pitch: G#3",
+   "tip": "Step pitch: G3",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Step pitch: G#3",
+   "tip": "Step pitch: G3",
    "about": ""
   },
   {

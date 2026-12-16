@@ -28,7 +28,7 @@
     {"kind": "button", "name": "FX", "x": 152.480, "y": 53.467},
     {"kind": "button", "name": "MIXER", "x": 152.480, "y": 30.867},
     {"kind": "button", "name": "VIEW", "x": 140.980, "y": 30.867},
-    {"kind": "button", "name": "PITCH", "x": 129.480, "y": 66.267},
+    {"kind": "button", "name": "SOURCE", "x": 129.480, "y": 66.267},
     {"kind": "button", "name": "MELODY", "x": 140.980, "y": 66.267},
     {"kind": "button", "name": "QUANT", "x": 129.480, "y": 77.568},
     {"kind": "button", "name": "RHYTHM", "x": 152.480, "y": 66.267},

@@ -309,6 +309,16 @@
   "h": 640,
   "w": 1920
  },
+ "looper": {
+  "file": "looper.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "looper-recording": {
+  "file": "looper-recording.webp",
+  "h": 640,
+  "w": 1920
+ },
  "melody-both-seqs": {
   "file": "melody-both-seqs.webp",
   "h": 640,
@@ -331,6 +341,11 @@
  },
  "melody-interval": {
   "file": "melody-interval.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "melody-loop": {
+  "file": "melody-loop.webp",
   "h": 640,
   "w": 1920
  },
@@ -414,16 +429,6 @@
   "h": 640,
   "w": 1920
  },
- "pitch": {
-  "file": "pitch.webp",
-  "h": 640,
-  "w": 1920
- },
- "pitch-range": {
-  "file": "pitch-range.webp",
-  "h": 640,
-  "w": 1920
- },
  "quant": {
   "file": "quant.webp",
   "h": 640,
@@ -489,11 +494,6 @@
   "h": 1640,
   "w": 640
  },
- "slim-harmony-both-patched": {
-  "file": "slim-harmony-both-patched.webp",
-  "h": 1640,
-  "w": 640
- },
  "slim-lfo": {
   "file": "slim-lfo.webp",
   "h": 1640,
@@ -549,8 +549,28 @@
   "h": 1640,
   "w": 640
  },
+ "slim-source": {
+  "file": "slim-source.webp",
+  "h": 1640,
+  "w": 640
+ },
+ "slim-source-clocked": {
+  "file": "slim-source-clocked.webp",
+  "h": 1640,
+  "w": 640
+ },
+ "slim-source-follow": {
+  "file": "slim-source-follow.webp",
+  "h": 1640,
+  "w": 640
+ },
  "slim-start": {
   "file": "slim-start.webp",
+  "h": 1640,
+  "w": 640
+ },
+ "slim-view-fx-four": {
+  "file": "slim-view-fx-four.webp",
   "h": 1640,
   "w": 640
  },
@@ -591,6 +611,21 @@
  },
  "song-3": {
   "file": "song-3.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "source": {
+  "file": "source.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "source-delay": {
+  "file": "source-delay.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "source-melody": {
+  "file": "source-melody.webp",
   "h": 640,
   "w": 1920
  },
@@ -636,6 +671,11 @@
  },
  "voices-melody": {
   "file": "voices-melody.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "voices-range": {
+  "file": "voices-range.webp",
   "h": 640,
   "w": 1920
  },

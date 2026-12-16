@@ -341,13 +341,6 @@ declare module 'astro:content' {
   collection: "codon";
   data: InferEntrySchema<"codon">
 } & { render(): Render[".mdx"] };
-"pitch.mdx": {
-	id: "pitch.mdx";
-  slug: "pitch";
-  body: string;
-  collection: "codon";
-  data: InferEntrySchema<"codon">
-} & { render(): Render[".mdx"] };
 "quant.mdx": {
 	id: "quant.mdx";
   slug: "quant";
@@ -393,6 +386,13 @@ declare module 'astro:content' {
 "song.mdx": {
 	id: "song.mdx";
   slug: "song";
+  body: string;
+  collection: "codon";
+  data: InferEntrySchema<"codon">
+} & { render(): Render[".mdx"] };
+"source.mdx": {
+	id: "source.mdx";
+  slug: "source";
   body: string;
   collection: "codon";
   data: InferEntrySchema<"codon">

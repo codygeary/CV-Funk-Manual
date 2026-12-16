@@ -1,0 +1,98 @@
+---
+title: SOURCE
+group: Sequence
+order: 500
+summary: "What plays each channel: its Melody and its Gates side by side, its Range and its Delay, and the looper on its second view."
+hue: source
+figures:
+  - name: source
+    caption: "SOURCE with channel I on the V/Oct and GATE jacks and channel II on Interval and Picus II, each running into its instrument."
+  - name: source-melody
+    caption: "Channel I playing a tune on Notes and Picus I: its gates' trace and its instrument light while the gate is open."
+  - name: source-delay
+    caption: "Channel II on channel I's Notes and Picus I, two steps behind: Delay's capsule holds the notes waiting to play."
+  - name: looper
+    caption: "The Looper with two bars recorded: channel I steps through the notes on Picus I's gates, and the MOD curve stands in for the LFO."
+  - name: looper-recording
+    caption: "A pass recording MOD: the new curve bright behind the coral head, the old loop faint ahead of it."
+---
+
+**SOURCE** sets what plays each channel, for both channels at once: the first four columns are channel I's and the last four channel II's, each four under a band that names the channel's instrument in its color.
+A fresh Codon plays channel I from Notes and Picus I, and channel II from Interval and Picus II.
+Each source has its pages on [MELODY](../melody/) and [RHYTHM](../rhythm/), the two buttons beside **SOURCE**, and pressing **SOURCE** again opens the [Looper](#looper).
+
+<Figure name="source" />
+
+The picture draws each channel as a small signal path, the way the FX Chain draws its effects.
+What plays the channel's notes and what plays its gates run on copper traces into its instrument, which names its mode.
+While the channel's gate is open, its gates' trace and its instrument light up.
+
+<Figure name="source-melody" />
+
+## The columns
+
+| Column | Sets |
+|---|---|
+| **Melody** | what plays the channel's notes: Harmony, Notes, Interval, the V/Oct jack, the [looper](#looper)'s Loop, or the other channel's notes |
+| **Gates** | what plays its gates: Picus I, Picus II, Pulse, the GATE jack, the clock, the looper's Loop, or the other channel's gates |
+| **Range** | on Notes or Interval, how many octaves a slider's travel spans, from 1 to 4, and on Harmony, the jack or Loop, Off or the octaves its notes fold into, from 1 to 4 |
+| **Delay** | how many clock steps late the channel plays what its sources send, Off or 1 to 8 |
+
+CODER turns the **Melody** of the channel in focus, and an outline marks its column.
+Each channel's jacks play only that channel, so that a channel follows the other only where its **Melody** reads the other channel, such as Ch I, and its **Gates** the other channel's, such as Ch I's.
+A channel following the other plays the other channel's notes as its Quantizer let them through, and its MELODY and RHYTHM buttons open the other channel's pages.
+While a gate and a pitch are patched into GATE I and V/OCT I, channel I plays them with its [Quantizer](../quant/) off, and choosing another **Melody** for it brings its Quantizer back as it was.
+The channel's instrument, its mode, its pitch and its glide are on [VOICES](../voices/).
+
+## Range
+
+A sequencer's melody keeps its shape as its range changes, stretching or narrowing with it, and a fresh channel spans 2 octaves.
+On Harmony or the jack, **Range** folds the notes by octaves into a window that many octaves wide, around C4 or, on Harmony, around Harmony's own **Octave**, and on Off they play as they come.
+When both channels play from one sequencer, channel I's range plays and channel II's column says so.
+VOICES draws each channel's window as a band over its last notes.
+
+## Delay
+
+**Delay** plays the channel's notes and gates that many clock steps after its sources send them, each note as it came, its accent too.
+When channel II follows channel I's notes and gates and only channel II has a **Delay**, channel II plays channel I's melody behind it, a canon.
+Both channels on Notes and one Picus, with a **Delay** on channel II, echo each other the same way.
+Each delayed note passes through the channel's Quantizer again as it plays, so a canon fits the chord under it at that moment.
+While a key or the punched-in jacks play the channel, its notes come at once, and when the clock stops the notes waiting are dropped.
+On the picture, **Delay** is a capsule across both traces that shows its steps, with a dot for each note waiting in it.
+
+<Figure name="source-delay" />
+
+## Looper
+
+The looper records the **V/OCT**, **GATE** and **MOD** jacks in time with the song and plays them back as one loop.
+Pressing **SOURCE** again opens it, and pressing it once more comes back to the channels.
+Channels play the loop's notes with **Loop** in their **Melody** column and its gates with **Loop** in their **Gates** column, so the jacks stay free to play live beside it.
+With **From** on Loop, the [MOD](../mod/) page sends the loop's MOD wherever MOD goes, in place of a channel's LFO or one of its envelopes.
+
+<Figure name="looper" />
+
+| Column | Sets |
+|---|---|
+| **Records** | the tracks a pass records: the notes (V/OCT and GATE), MOD, or both, with the **rec** button over it |
+| **Clears** | the tracks the **clear** button over it empties |
+| **Length** | how long the loop is, 1, 2, 4, 8 or 16 bars of four steps, and CODER turns it |
+| **Start** | when a pass starts after **rec**: at once, on the next bar, or on the first note at the GATE jack |
+| **Speed** | how fast the loop plays, from a quarter to twice as fast, with a **rev** button over it that plays it backwards |
+| **Sample** | how a channel takes the notes: **Free** as played, **Clock** a note a step, **Gate** the next note on each of the channel's own gates |
+| **Smooth** | how much the loop's MOD glides, up to half a second, across the loop's end as well |
+| **From** | what MOD plays: the jack, or the loop |
+
+## Recording
+
+Pressing **rec** arms a pass, which starts as **Start** says and records **Length** bars before it ends by itself.
+Pressing **rec** again ends a pass early, and the old loop plays on where the pass did not reach.
+While a pass records a track, the channels playing that track hear the jacks as they come in, so a phrase sounds as it is played.
+Restarting the song starts a running pass again from the top, and stopping the clock ends it.
+The loop keeps the notes as they were played, so **Sample** and **Speed** can change after a pass without recording again.
+
+<Figure name="looper-recording" />
+
+On **Gate**, a channel whose gates come from Picus or Pulse steps through the loop's notes one at a time, so a played phrase takes on the sequencer's rhythm, and the picture lights the note that channel plays.
+With the channel's gates on **Loop** as well, the notes keep the rhythm they were played in.
+A loop recorded from the jacks plays through the channel's Quantizer like any other source, so set its **Snap to** Off to hear it exactly as it was played.
+The loop is saved with the patch.

@@ -3,15 +3,15 @@ title: Codon Slim
 group: Codon Slim
 order: 700
 module: slim
-summary: "Codon's instruments and effects in 16 HP, played from its jacks: what it has, how its jacks play its two channels, its CLOCK jack, and what it leaves out."
+summary: "Codon's instruments and effects in 16 HP, played from its jacks: what it has, how SOURCE sets what plays its two channels, its CLOCK jack, and what it leaves out."
 hue: copper
 figures:
   - name: slim-start
-    caption: "The Slim at its start on VOICES: channel I's Ouros plays V/OCT I, and channel II's Vega plays a harmony of channel I."
+    caption: "The Slim at its start on VOICES: channel I's Ouros plays V/OCT I, and channel II's Vega plays V/OCT II."
   - name: slim-voices-none-patched
-    caption: "No V/OCT patched: each channel plays a harmony of the other, as the chips over the pictures say."
-  - name: slim-harmony-both-patched
-    caption: "Both V/OCT jacks patched: Harmony has nothing to play, and its page says so until one is unpatched."
+    caption: "Both channels on Harmony with no V/OCT patched: each plays a harmony of the other, as the chips over the pictures say."
+  - name: slim-source-clocked
+    caption: "CLOCK patched and no GATE: channel I's Gates on the clock at ×2, its trace running into its instrument."
 ---
 
 **Codon Slim** is Codon's sound in 16 HP of Eurorack: the same two channels, the same eight instruments, the same six effects, the envelopes and the LFO, Harmony, the Quantizer, the mixer and the visualizer.
@@ -28,7 +28,7 @@ Its channels play from its V/OCT and GATE jacks rather than a sequencer of its o
 | **The row buttons** | a lit button level with each row: a tap puts CODER on that row, and a hold does the row's toggle |
 | **I/II** | over the row buttons: picks the channel the pages set, and lights its lamp |
 | **MEMORY** | at the top of the pad: the patch slots, the row buttons being the slots |
-| **The page buttons** | VOICES, MODEL, ENV, LFO, HARMONY, QUANT, FX and MIXER, each pressed again for the page's next view |
+| **The page buttons** | VOICES, MODEL, ENV, LFO, SOURCE, QUANT, FX and MIXER, each pressed again for the page's next view |
 | **CODER** | its one encoder, under the pad: it turns the row it is on, or the page's own setting |
 | **The jacks** | two rows along the top: FM, MOD, CLOCK, and L and R out in their box, then V/OCT I, GATE I, V/OCT II, GATE II and EXT |
 
@@ -38,16 +38,14 @@ Its channels play from its V/OCT and GATE jacks rather than a sequencer of its o
 
 ## Playing it from the jacks
 
-So that one cable pair can play both channels, channel II plays channel I's jacks until its own are patched: one V/OCT and GATE pair plays both channels together, and a second pair splits them.
-A channel's gate comes from its own GATE jack, or from the other channel's when its own is empty.
+Each channel plays its own jacks: channel I plays V/OCT I and GATE I, and channel II plays V/OCT II and GATE II.
+So that one channel can follow the other, [SOURCE](../slim-pages/#source) sets what plays each channel's notes and gates: its own jacks, the other channel's notes and gates, Harmony for its notes, or the clock for its gates.
 
-A channel with no cable in its V/OCT plays Harmony instead, a line made from the other channel's notes and the chord, so a single sequence on V/OCT I gives you a second part on channel II.
-With neither V/OCT patched, each channel answers the other, starting from the chord's root.
-With both patched, both channels play their jacks and Harmony rests.
+Harmony plays a line made from the other channel's notes and the chord, so with channel II on Harmony and on channel I's gates, a single sequence on V/OCT I and GATE I gives you a second part on channel II.
+With both channels on Harmony, each answers the other, starting from the chord's root.
+A patch saved before SOURCE came to the Slim loads as it played, each channel's rows set to what its jacks gave it then.
 
 <Figure name="slim-voices-none-patched" />
-
-<Figure name="slim-harmony-both-patched" />
 
 The envelopes follow each channel's gate, its own GATE jack or the other channel's as ENV's trigger says, because the Slim has no clock of its own.
 
@@ -56,8 +54,9 @@ The envelopes follow each channel's gate, its own GATE jack or the other channel
 So that the Slim can follow a larger patch, a clock on its **CLOCK** jack sets a beat for the parts that move in time.
 Unpatched, the LFO and Tri-Delay run free, and patched, their modes come back on CODER, as ENV's mode is.
 The LFO's mode is where it starts over (Free, Each note or Each bar), and Tri-Delay's is its time (Free, Clocked or Triplets), each on the clock's beat.
-With **CLOCK** patched and no GATE jack patched, both channels play on the clock, each at its own rate from ÷4 to ×4, so Harmony walks on the clock with no gate from outside.
-On **HARMONY**, CODER on the page sets that rate for the channel in focus, and both channels start on ×1.
+With **CLOCK** patched, a channel whose **Gates** is on the clock plays at its own rate from ÷4 to ×4, so Harmony can walk on the clock with no gate from outside, and **Delay** counts the clock's steps.
+
+<Figure name="slim-source-clocked" />
 
 ## Mounted upside down
 
