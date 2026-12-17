@@ -46,18 +46,18 @@ Size grows the colony, Liquid sets how fast it rolls, and Freeze stops it.
 
 ## Sliders
 
-<SliderTable effect="volvox" />
+<SliderTable effect="volvox">
 
-- **Size** scales every line's length, from x0.25, a small, tight space, to x12, a hall whose sound takes 154 ms to go round the tank.
-- **Decay** is the time the tail takes to fall by 60 dB, from 0.2 s to 30 s.
-- **Pre-delay** is how long the sound waits before it reaches the tank, from none to 250 ms.
-- **Liquid** is the tank's own drift: each line's length wanders by a share of itself and each line's allpass sways, so no resonance stands still and rings.
-- Liquid keeps its wander small enough that the pitch never bends, a steady tone wobbling under 2 cents at 40% and about 8 cents at the top, and the tail moves like water rather than like a chorus.
-- **Damp** sets how much sooner the highs fade than the lows, from none at the bottom, every band lasting the whole Decay, to the 6 kHz band fading in about a quarter of it at the top.
-- **Shape** sets the lines' lengths against each other: drawn close together at the bottom for an even, smooth space, Droplet's pattern at the middle, and spread wide and scattered at the top, alternate lines long, for an uneven space.
-- **Dust** is clean at the bottom and ages the tank as it rises: the loop keeps fewer bits, from 16 down to 8, dithered so they hiss softly, and the band narrows.
-- Because Dust's bits are fixed steps in the loop, the tail breaks into grain as it fades.
-- **Mix**, on slider 8, sets how much of Volvox replaces the dry sound, 30% on a fresh patch, reading Dry and Wet at its ends.
+- Scales every line's length, from a small, tight space to a hall whose sound takes 154 ms to go round the tank.
+- The time the tail takes to fall by 60 dB.
+- How long the sound waits before it reaches the tank.
+- The tank's own drift: each line's length wanders by a share of itself and each line's allpass sways, so no resonance stands still and rings. The wander stays small enough that the pitch never bends and the tail moves like water rather than like a chorus: a steady tone wobbles under 2 cents at 40% and about 8 cents at the top.
+- How much sooner the highs fade than the lows, from none, every band lasting the whole **Decay**, to the 6 kHz band fading in about a quarter of it.
+- The lines' lengths against each other, where **Size** scales them together: close together at the bottom for an even, smooth space, Droplet's pattern at the middle, and spread wide and scattered at the top, alternate lines long, for an uneven space.
+- Clean at the bottom, and as it rises, the tank ages: the loop keeps fewer bits, from 16 down to 8, dithered so they hiss softly, and the band narrows. Because Dust's bits are fixed steps in the loop, the tail breaks into grain as it fades.
+- How much of Volvox replaces the dry sound.
+
+</SliderTable>
 
 <Figure name="fx-volvox-large" />
 

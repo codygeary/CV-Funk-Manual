@@ -20,7 +20,7 @@ figures:
 ---
 
 **RHYTHM** shows what plays each channel's gates, chosen on [SOURCE](../source/), with the channel in focus outlined and the other's beside it, dimmed, as on [MELODY](../melody/).
-The sources are Picus I, Picus II, Pulse, the GATE jack and the clock, and where both channels play the same source, one picture spans the screen.
+The sources are Picus I, Picus II, Pulse, the GATE jack, the clock, the looper's Loop and the other channel's gates, and where both channels play the same source, one picture spans the screen.
 Pressing **RHYTHM** again steps through the views of the source in focus.
 
 ## Picus I and Picus II
@@ -28,26 +28,27 @@ Pressing **RHYTHM** again steps through the views of the source in focus.
 Picus plays a rhythm in four stages a page, each stage a pair of sliders: **Hits** played over so many **Beats**, read as 3 in 4.
 On the screen each stage is one box over its two sliders, read the same way.
 Each slider runs from 0 to 9: a stage with 0 beats is off, and one with 0 hits is a rest.
-Every hit steps through the pattern on the eight buttons, each a hit, an accent or off.
-Because the pattern runs beside the stages rather than with them, its steps form a chain of their own over the boxes, a bead over each button.
+
+Every hit steps through the pattern on the eight buttons, each of which sets its step to a hit, an accent or off.
+Because the pattern runs beside the stages rather than with them, its steps form a chain of their own over the boxes, a bead over each step's button reading hit, accent or off.
 A hit's bead is copper, an accent's white and an off step's an outline, and a gold ring circles the step playing.
 The chain is as long as the pattern, so the buttons past its end have no bead.
 A fresh pattern runs free across the stages and pages, so its steps play in turn however many hits a round of stages makes, and RUN starts it over.
+
 Picus has eight pages, A to H, and **SONG** sets the order the pages play in.
 The screen always shows the page you edit, and both channels' pictures show that page.
-That page's letter sits beside the view's name in the info box, gold while it is the page playing.
-While another page plays, your page's letter is outlined with the playing page's letter in gold beside it.
+That page's letter sits beside the view's name in the info box, gold while it plays, and while another page plays, your page's letter is outlined with the playing page's letter in gold beside it.
 When both channels play one Picus, each half shows its whole picture, and a channel that plays late by its **Delay** lights the stage and step it plays.
 Holding **RHYTHM** for a moment loops the page you are editing with its whole section, as [SONG](../song/#looping-a-section) describes.
 
 <Figure name="rhythm" />
 
 Above the stages, the pattern shows as peas in a pod as long as the pattern, in the same order as the chain of beads over the stages.
-Each pea is a step, sized by the step's Vel and filled like a pie as far as its Chance, so an empty ring never plays.
-A pea sits right of the faint line that marks its step's time by as much as its Late.
+Each pea draws its step's [Feel](#feel): its size is the step's Vel, it is filled like a pie as far as its Chance, so an empty ring never plays, and it sits right of the faint line that marks its step's time by as much as its Late.
 A hit's pea is copper and an accent's white, as their buttons light, an off step is a dash, and a pale gold ring marks the step playing.
 
-CODER sets **Edit page**, **Hit gate** and **Accent gate**, how long each gate stays open, and **Restart**, when the pattern starts over: with each page, with each bar, or **Free**.
+CODER sets **Edit page**, then **Hit gate** and **Accent gate**, how long a hit's gate and an accent's gate stay open.
+Its next setting, **Restart**, sets when the pattern starts over: with each page, with each bar, or **Free**.
 A bar is four beats counted from the page's start, or the whole page where its stages add up to something other than whole bars of four.
 So a 7/8 page of 2, 2 and 3 beats starts its pattern over each time round, with no setting of its own for the meter.
 CODER's last setting, **Melody moves**, sets when the melody moves to its next note.
@@ -101,7 +102,7 @@ Pulse takes its channel's half of the screen, as a Picus does, and the other hal
 Its lane shows as two rows of eight step pills, each gate a capsule as long as its width, and a gate shorter than a dot shows as a smaller dot.
 Steps tied at Max show as one long pill, and each step that plays is numbered under it.
 The columns edit the row with copper rims and bright numbers, and pressing **RHYTHM** again steps between steps 1 to 8 and steps 9 to 16.
-CODER sets **Page**, from A to H, the length of the channel's lane (**I length** or **II length**, up to 16 steps), and **Rate**, how fast the steps run against the clock.
+CODER picks the **Page**, from A to H, and sets the length of the channel's lane (**I length** or **II length**, up to 16 steps) and the **Rate**, how fast the steps run against the clock.
 Rate is x2 in a fresh patch and shows at the half's top right.
 
 <Figure name="rhythm-pulse" />

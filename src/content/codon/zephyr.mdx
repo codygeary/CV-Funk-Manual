@@ -10,7 +10,7 @@ figures:
 ---
 
 Zephyr is an oscillator with three families of waveforms: **Wave set** picks the family and **Shape** the wave within it, and both morph smoothly.
-Its four voices share one six-pole Butterworth filter, swept by its own contour.
+Each of its four voices has its own six-pole Butterworth filter, swept by the voice's own contour.
 With the LFO routed, the left and right sides are read and filtered apart, in antiphase, so the mono oscillator becomes a stereo sound.
 
 <Figure name="inst-zephyr" />
@@ -31,8 +31,15 @@ The mode changes the shape of the wave itself, before it reaches the filter:
 
 ## Sliders
 
-<SliderTable instrument="zephyr" />
+<SliderTable instrument="zephyr">
 
-- **Sync** hard-syncs the wave, from off at the bottom up to four times the note.
-- **Filter sweep** sets how far the contour opens the filter from **Cutoff**, over the **Attack** and **Release** times.
-- **Sub** mixes a sub-oscillator in under the wave, from none at the bottom to its full level at the top.
+- The family of waves, three round the slider, each morphing smoothly into the next: Set A (pulses, saws and arches) at both ends, Set B (built from six harmonics) a third of the way up, and Set C (stacked saws, zigzags and steps) two thirds up.
+- The wave within the set, morphing smoothly from each of its shapes into the next.
+- Hard sync: the wave runs at a multiple of the note and the note restarts it every cycle, so the pitch holds while the tone changes. Off over the first 3% of the travel, then rising from x1 evenly in octaves, gliding rather than stepping.
+- How far each note's envelope opens the filter above **Cutoff**, over the **Attack** and **Release** times.
+- The six-pole filter's cutoff with each note's envelope closed, not following the note's pitch.
+- How long each note's envelope takes to rise, bringing the note in and opening the filter by **Filter sweep**.
+- How long each note's envelope takes to fall after its gate, the note fading and the filter closing together.
+- A sine an octave below the note, mixed in under the wave before the filter, reaching the wave's own height at the top.
+
+</SliderTable>

@@ -3,6 +3,7 @@
 // with its own screens and a way in. The contents stay in the side rail.
 import CodonDoc from '../../layouts/CodonDoc.astro';
 import hues from '../../data/codon/hues.json';
+import landingVersions from '../../data/codon/landing.json';
 
 let base = import.meta.env.BASE_URL;
 if (!base.endsWith('/')) base += '/';
@@ -10,36 +11,41 @@ const H = hues as Record<string, string>;
 const page = (slug: string) => `${base}codon/${slug}/`;
 const shot = (name: string) => `${base}codon/captures-web/${name}.webp`;
 const hero = (name: string) => `${base}codon/hero/${name}.webp`;
-const land = (name: string) => `${base}codon/landing/${name}.webp`;
+const LV = landingVersions as Record<string, string>;
+const land = (name: string) => `${base}codon/landing/${name}.webp?v=${LV[name] ?? ''}`;   // (a changed image, a new URL: no stale copy in a browser's cache)
 
 // The three big features: each a few screens and a way in.
 const big = [
   {
-    hue: H.glass, layout: 'stack', kicker: 'Instruments', title: 'Eight instruments, each drawn as it plays', link: 'instruments', more: 'The instruments',
+    hue: H.glass, layout: 'stack', kicker: 'Instruments', title: 'Eight instruments, eight ways of making sound', link: 'instruments', more: 'The instruments',
     text: [
-      'Each channel plays one of eight instruments: Ouros, Vega, Zephyr, Mala, Flute, Twang, Glass and Alloy, every one a CVfunk design rebuilt as a voice, with its eight best controls on the sliders.',
-      'Each one draws itself on the screen as it sounds, from Glass lighting its 37 bowls to Flute flaring its pipes with the bore and Ouros tracing its wave round a circle.',
+      'Codon\'s eight instruments are eight different ways of making a sound rather than eight presets of one engine, each rebuilt from one of CVfunk\'s modules.',
+      'Vega and Zephyr are subtractive: Vega runs two saws into a transistor ladder modeled on a 1976 bass-pedal synthesizer, and Zephyr morphs between three families of waveforms ahead of a six-pole filter. Ouros and Mala shape a sine from within, Ouros by feeding its phase back into itself until it buzzes and turns metallic, and Mala by grafting harmonics onto the crests of the wave.',
+      'The other four are physical models, each built from the thing that makes its sound. Flute is an air jet blown across a bore that overblows into its upper register, Twang four strings bowed and plucked over one body, Glass the 37 bowls of a glass armonica rubbed by a wet finger, and Alloy a ring of coupled delay lines struck like metal.',
+      'Each keeps its eight most useful controls on the sliders and draws what it is doing on the screen as it plays.',
     ],
     tiles: [['inst-ouros', 'Ouros'], ['inst-vega', 'Vega'], ['inst-zephyr', 'Zephyr'], ['inst-mala', 'Mala'], ['inst-flute', 'Flute'], ['inst-twang', 'Twang'], ['inst-glass', 'Glass'], ['inst-alloy', 'Alloy']],
   },
   {
-    hue: H.tridelay, kicker: 'Effects', title: 'Seven effects, seven small worlds', link: 'chain', more: 'The effects',
+    hue: H.tridelay, kicker: 'Effects', title: 'Seven effects, a chain for each channel', link: 'chain', more: 'The effects',
     text: [
-      'HotPot places the sound round a listener as a hotpot at a night market, Tri-Delay grows each echo as kelp under water, and Haze orbits its chorus voices as comets across the sky.',
-      'Tatami folds the wave on a stomp box feeding a scope, Dusk breaks the sound into fragments kept in key, drawn as fireflies over its skyline, and Volvox is a reverb drawn as a colony of algae.',
-      'Fuzzy simulates eight classic fuzz circuits from their schematics, each with its own pedal.',
-      'Every part of each scene means something, so an effect reads at a glance: the kelp stand where the echoes land, and the beams of light are the beats.',
+      'Each channel and EXT run their own chain of up to three of Codon\'s seven effects, and like the instruments, every effect is a CVfunk design rebuilt from its module.',
+      'Fuzzy and Tatami change the wave itself: Fuzzy simulates eight classic fuzz circuits from their schematics, with a guitar\'s volume knob in front and a battery that can run down, and Tatami is a stereo wavefolder that weaves the wave into new shapes.',
+      'Tri-Delay and Haze work in time, Tri-Delay as an echo with two more taps around each repeat and Haze as a three-voice chorus that thickens into a resonant haze. HotPot and Volvox build the space around the sound: HotPot places each voice around the listener in one shared room, and Volvox is a reverb whose tank drifts like water and ages like an old recording.',
+      'Dusk breaks the sound into fragments, some shifted by octaves and fifths, and because Codon tells it which notes and chords are playing, every fragment lands in key.',
+      'Each effect also draws itself as a scene in which every part means something: Tri-Delay\'s kelp stand where the echoes land, and its beams of light are the beats.',
     ],
-    tiles: [['fx-hotpot', 'HotPot'], ['fx-tridelay', 'Tri-Delay'], ['fx-haze', 'Haze'], ['fx-tatami', 'Tatami'], ['fx-dusk', 'Dusk'], ['fx-volvox', 'Volvox']],
+    tiles: [['fx-tridelay', 'Tri-Delay'], ['fx-hotpot', 'HotPot'], ['fx-haze', 'Haze'], ['fx-fuzzy', 'Fuzzy'], ['fx-tatami', 'Tatami'], ['fx-dusk', 'Dusk'], ['fx-volvox', 'Volvox']],
     pedals: ['splutter', 'rasp', 'sustainer', 'kaleido', 'roundhouse', 'buzzsaw', 'kaiju', 'hornet'],
   },
   {
     hue: H.chord, layout: 'flip', kicker: 'Harmony', title: 'A sequencer that writes its own harmony', link: 'generate', more: 'Generate',
     text: [
-      'Generate writes chord progressions from music theory, 74 of them in seven families from Diatonic to Cinematic, each with its colors and variations, and loops them so you hear one before you keep it.',
+      'Generate writes chord progressions from music theory: 74 in seven families from Diatonic to Cinematic, each in six colors and ten variations, which makes 4,440 progressions in each of the 12 keys, 53,280 in all.',
+      'It loops a progression so you hear it before you keep it, and a song can chain several.',
       'Every note then fits the chords through each channel\'s Quantizer, and a channel on Harmony follows the other channel\'s melody, walks its chords or plays against it.',
     ],
-    shots: [['chord-generate-pages', 'Generate, a Jazz progression over seven pages'], ['melody-ch2-view', 'Harmony following channel I']],
+    shots: [[shot('chord-generate-pages'), 'Generate, a Jazz progression over seven pages'], [land('harmony'), 'Harmony following channel I over the chords']],
   },
 ];
 
@@ -105,7 +111,7 @@ const small = [
         )}
         {f.shots && (
           <div class="cx-feat-shots">
-            {f.shots.map(([s, alt]) => <img src={shot(s)} alt={alt} loading="lazy" />)}
+            {f.shots.map(([src, alt]) => <img src={src} alt={alt} loading="lazy" />)}
           </div>
         )}
       </div>

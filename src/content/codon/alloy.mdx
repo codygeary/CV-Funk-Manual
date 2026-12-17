@@ -10,8 +10,7 @@ figures:
 ---
 
 Alloy is a struck metal built by Karplus-Strong synthesis: each voice is a ring of eight coupled delay nodes, and a strike sets it ringing.
-A damping lowpass in each node's loop darkens the ring without moving its pitch.
-**Shimmer** gives each node its own slow wobble and spreads the nodes across the stereo field.
+A damping lowpass in each node's loop darkens the ring without moving its pitch, while **Shimmer** gives each node its own slow wobble and spreads the nodes across the stereo field.
 A voice sleeps once its whole ring has rung out, and a strike or audio on **EXT** wakes it at once.
 
 <Figure name="inst-alloy" />
@@ -32,6 +31,15 @@ The mode is the shape of the strike that sets the ring going.
 
 ## Sliders
 
-<SliderTable instrument="alloy" />
+<SliderTable instrument="alloy">
 
-- **Shape** moves between cymbal-like chaos and clear metal, **Resonance** sets the ring time, and **Temper** gives a richer, more blended tone.
+- How long the strike lasts: a burst of noise shaped by the mode, from a click at the bottom to 60 periods of the note at the top.
+- Noise fed into every node with the strike, its own in each, through the strike and a short tail after it: a sizzle over the metal.
+- How hard each voice drives a soft saturation on its way out, after the ring: clean at the bottom, crunching more as it rises.
+- A lowpass in each node's loop that darkens the ring without moving its pitch, fully open from 90% of the travel up.
+- Spreads the eight nodes' lengths apart, up to 20% either way at the top: clear metal at the bottom, toward cymbal-like chaos at the top, most of the change in the upper half.
+- How strongly each node is coupled to its two neighbors in the ring, for a richer, more blended tone.
+- The ring time: how much of its sound each node feeds back on every trip round its loop.
+- Each node's own slow wobble in pitch, none in step with another, and the nodes' spread across the stereo field, both growing as it rises. The wobbles quicken with it: 0.13 to 0.53 Hz at the middle, three times that at the top.
+
+</SliderTable>

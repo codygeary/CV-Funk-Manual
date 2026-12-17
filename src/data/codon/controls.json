@@ -7712,82 +7712,82 @@
  "": [
   {
    "id": 5,
-   "tip": "Model: Ridges",
+   "tip": "Impulse: 25%",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Source: Mix",
+   "tip": "Noise: 1%",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Zoom: 50%",
+   "tip": "Crunch: x2.2",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Speed: 50%",
+   "tip": "Damping: 9.0 kHz",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Bloom: 50%",
+   "tip": "Shape: 20%",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Hue: 0°",
+   "tip": "Temper: 30%",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Sync: Free",
+   "tip": "Resonance: 88%",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Mix: Wet",
+   "tip": "Shimmer: 4.0 cents, 60% wide",
    "about": ""
   },
   {
    "id": 16,
-   "tip": "Model mod: none",
+   "tip": "Impulse: none",
    "about": ""
   },
   {
    "id": 17,
-   "tip": "Source mod: none",
+   "tip": "Noise: none",
    "about": ""
   },
   {
    "id": 18,
-   "tip": "Zoom mod: none",
+   "tip": "Crunch: none",
    "about": ""
   },
   {
    "id": 19,
-   "tip": "Speed mod: none",
+   "tip": "Damping: none",
    "about": ""
   },
   {
    "id": 20,
-   "tip": "Bloom mod: none",
+   "tip": "Shape: none",
    "about": ""
   },
   {
    "id": 21,
-   "tip": "Hue mod: none",
+   "tip": "Temper: none",
    "about": ""
   },
   {
    "id": 22,
-   "tip": "Sync mod: none",
+   "tip": "Resonance: none",
    "about": ""
   },
   {
    "id": 23,
-   "tip": "Mix: none",
+   "tip": "Shimmer: none",
    "about": ""
   },
   {
@@ -7807,7 +7807,7 @@
   },
   {
    "id": 51,
-   "tip": "Not used",
+   "tip": "Instrument: ALLOY",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -33516,6 +33516,2241 @@
   {
    "id": 51,
    "tip": "Not used",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "landing-fx-hotpot": [
+  {
+   "id": 5,
+   "tip": "Model: FX",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Effect: HotPot",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Model mod: none",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Effect mod: none",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Not used",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "landing-fx-tridelay": [
+  {
+   "id": 5,
+   "tip": "Model: FX",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Effect: Delay",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Model mod: none",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Effect mod: none",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Not used",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "landing-fx-haze": [
+  {
+   "id": 5,
+   "tip": "Model: FX",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Effect: Haze",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Model mod: none",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Effect mod: none",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Not used",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "landing-fx-fuzzy": [
+  {
+   "id": 5,
+   "tip": "Model: FX",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Effect: Fuzzy",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Model mod: none",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Effect mod: none",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Not used",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "landing-fx-tatami": [
+  {
+   "id": 5,
+   "tip": "Model: FX",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Effect: Tatami",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Model mod: none",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Effect mod: none",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Not used",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "landing-fx-dusk": [
+  {
+   "id": 5,
+   "tip": "Model: FX",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Effect: Dusk",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Model mod: none",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Effect mod: none",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Not used",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "landing-fx-volvox": [
+  {
+   "id": 5,
+   "tip": "Model: FX",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Effect: Volvox",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Model mod: none",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Effect mod: none",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Not used",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "landing-inst-ouros": [
+  {
+   "id": 5,
+   "tip": "Feedback: +24%",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Multiply: x1.00",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Node dist.: 0.00 Hex",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Fb position: +0 deg",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Rotate: +0 deg",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Spread: +72 deg",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "Release: 485 ms",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Attack: 3 ms",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Feedback: none",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Multiply: none",
+   "about": ""
+  },
+  {
+   "id": 18,
+   "tip": "Node dist.: none",
+   "about": ""
+  },
+  {
+   "id": 19,
+   "tip": "Fb position: none",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Rotate: none",
+   "about": ""
+  },
+  {
+   "id": 21,
+   "tip": "Spread: none",
+   "about": ""
+  },
+  {
+   "id": 22,
+   "tip": "Release: none",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "Attack: none",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Instrument: OUROS",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "landing-inst-vega": [
+  {
+   "id": 5,
+   "tip": "B-A mix: 50% A",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Beat: +0.0 cents",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Grit: x1.00",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Filter: 235 Hz",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Emphasis: 5.0",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Filter contour: 60%",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "Decay: 235 ms",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Snarl: 0%",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "B-A mix: none",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Osc B interval: 1:1",
+   "about": ""
+  },
+  {
+   "id": 18,
+   "tip": "Grit: none",
+   "about": ""
+  },
+  {
+   "id": 19,
+   "tip": "Filter: none",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Emphasis: none",
+   "about": ""
+  },
+  {
+   "id": 21,
+   "tip": "Filter contour: none",
+   "about": ""
+  },
+  {
+   "id": 22,
+   "tip": "Decay: none",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "Snarl: none",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Instrument: VEGA",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "landing-inst-zephyr": [
+  {
+   "id": 5,
+   "tip": "Wave set: Set A",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Shape: 8.0 of 16",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Sync: Off",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Filter sweep: +2.0 oct",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Cutoff: 905 Hz",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Attack: 4 ms",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "Release: 453 ms",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Sub: 25%",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Wave set: none",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Shape: none",
+   "about": ""
+  },
+  {
+   "id": 18,
+   "tip": "Sync: none",
+   "about": ""
+  },
+  {
+   "id": 19,
+   "tip": "Filter sweep: none",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Cutoff: none",
+   "about": ""
+  },
+  {
+   "id": 21,
+   "tip": "Attack: none",
+   "about": ""
+  },
+  {
+   "id": 22,
+   "tip": "Release: none",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "Sub: none",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Instrument: ZEPHYR",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "landing-inst-mala": [
+  {
+   "id": 5,
+   "tip": "Heat: 4.0 of 10",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Shape: +0%",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Ratio: x2.00",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Morph: 6.0 of 19",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Spread: 20%",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Detune: 0 cents",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "Release: 453 ms",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "B phase: 0%",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Heat: none",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Shape: none",
+   "about": ""
+  },
+  {
+   "id": 18,
+   "tip": "Ratio: none",
+   "about": ""
+  },
+  {
+   "id": 19,
+   "tip": "Morph: none",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Spread: none",
+   "about": ""
+  },
+  {
+   "id": 21,
+   "tip": "Detune: none",
+   "about": ""
+  },
+  {
+   "id": 22,
+   "tip": "Release: none",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "B phase: none",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Instrument: MALA",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "landing-inst-flute": [
+  {
+   "id": 5,
+   "tip": "Breath: 55%",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Air: 30%",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Chiff: 24 ms",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Wood: 10%",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Edge: 60%",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Bore: 30%",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "Release: 280 ms",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Vibrato: 30%",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Breath: none",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Air: none",
+   "about": ""
+  },
+  {
+   "id": 18,
+   "tip": "Chiff: none",
+   "about": ""
+  },
+  {
+   "id": 19,
+   "tip": "Wood: none",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Edge: none",
+   "about": ""
+  },
+  {
+   "id": 21,
+   "tip": "Bore: none",
+   "about": ""
+  },
+  {
+   "id": 22,
+   "tip": "Release: none",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "Vibrato: none",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Instrument: FLUTE",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "landing-inst-twang": [
+  {
+   "id": 5,
+   "tip": "Bow: No bow",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Pluck level: 38%",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Hardness: 55%",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Tone: 11.7 kHz",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Material: 20%",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Size: 131 Hz",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "Decay: 3.9 s",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Twang bend: 0%",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Bow: none",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Pluck level: none",
+   "about": ""
+  },
+  {
+   "id": 18,
+   "tip": "Hardness: none",
+   "about": ""
+  },
+  {
+   "id": 19,
+   "tip": "Tone: none",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Material: none",
+   "about": ""
+  },
+  {
+   "id": 21,
+   "tip": "Size: none",
+   "about": ""
+  },
+  {
+   "id": 22,
+   "tip": "Decay: none",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "Twang bend: none",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Instrument: TWANG",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "landing-inst-glass": [
+  {
+   "id": 5,
+   "tip": "Rotation: 3.14 Hz",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Water: 85%",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Pressure: x1.00",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Damp: 10%",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Orbit: 0%",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Grain: 1.0 kHz",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "Sustain: 50%",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Axis wobble: 15%",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Rotation: none",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Water: none",
+   "about": ""
+  },
+  {
+   "id": 18,
+   "tip": "Pressure: none",
+   "about": ""
+  },
+  {
+   "id": 19,
+   "tip": "Damp: none",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Orbit: none",
+   "about": ""
+  },
+  {
+   "id": 21,
+   "tip": "Grain: none",
+   "about": ""
+  },
+  {
+   "id": 22,
+   "tip": "Sustain: none",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "Axis wobble: none",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Instrument: GLASS",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "landing-inst-alloy": [
+  {
+   "id": 5,
+   "tip": "Impulse: 25%",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Noise: 1%",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Crunch: x2.2",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Damping: 9.0 kHz",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Shape: 20%",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Temper: 30%",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "Resonance: 88%",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Shimmer: 4.0 cents, 60% wide",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Impulse: none",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Noise: none",
+   "about": ""
+  },
+  {
+   "id": 18,
+   "tip": "Crunch: none",
+   "about": ""
+  },
+  {
+   "id": 19,
+   "tip": "Damping: none",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Shape: none",
+   "about": ""
+  },
+  {
+   "id": 21,
+   "tip": "Temper: none",
+   "about": ""
+  },
+  {
+   "id": 22,
+   "tip": "Resonance: none",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "Shimmer: none",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Instrument: ALLOY",
    "about": "Push: next. Hold and turn: mode"
   },
   {

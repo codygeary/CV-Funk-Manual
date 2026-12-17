@@ -10,7 +10,7 @@ figures:
 ---
 
 Each Ouros voice is three oscillators: a left and a right placed by a node map, and a feedback oscillator that swings the node map itself.
-With **Feedback** at the bottom every voice is a sine, and turning it up bends the wave and adds harmonics.
+With **Feedback** at the center every voice is a sine, and turning it either way bends the wave and adds harmonics.
 
 <Figure name="inst-ouros" />
 
@@ -32,8 +32,15 @@ Every note starts the oscillators' phases afresh, whatever the mode.
 
 ## Sliders
 
-<SliderTable instrument="ouros" />
+<SliderTable instrument="ouros">
 
-- **Multiply** sets the feedback oscillator at a multiple of the note, so whole numbers give in-tune, metallic tones.
-- **Node dist.** and **Fb position** change where and how often the feedback lands in each cycle.
-- **Spread** separates the left and right phases, and **Rotate** turns the node map, for stereo width and motion.
+- How far the feedback oscillator swings the node map, which bends the wave and adds harmonics: none at the center, where every voice is a sine, and below the center the swing is inverted.
+- The feedback oscillator's frequency as a multiple of the note, holding on whole numbers, which give in-tune, metallic tones. The multiple is heard only with **Feedback** away from the center.
+- The node map's distribution, round a circle of stops from Hex through Unison at 1, Bimodal at 2, Trimodal at 3 and Unison again at 4 back to Hex. With **Fb position**, it sets where and how often the feedback lands in each cycle, and at either Unison the left and right sit together. A volt on **EXT** moves it a node.
+- The feedback oscillator's own place on the node map, as **Rotate** and **Spread** set the left and right's: with **Node dist.**, it sets where and how often the feedback lands in each cycle.
+- Turns the node map, the left and right oscillators' places on it moving together, for motion.
+- Separates the left and right phases, for stereo width: the left sits half of it one way from **Rotate** and the right half of it the other.
+- How long each note's envelope takes to fall: after the gate in **Hold**, straight after its rise in **Pluck**, and on every fall in **Loop**.
+- How long each note's envelope takes to rise, on every rise in **Loop**.
+
+</SliderTable>

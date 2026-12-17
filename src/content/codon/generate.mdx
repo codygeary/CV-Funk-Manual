@@ -33,20 +33,20 @@ Pressing **CHORD** again goes to the Progression view, where each chord can be s
 A progression is a whole form, from 4 to 16 chords, written four chords a page from the page CODER is on, over as many pages as it needs, so a 12-bar blues fills three pages.
 The pages a progression fills form a block, drawn as one card with no gap between its pages, and a block moves as one when you cut or paste it.
 On an empty page, a progression fills that page and the empty pages after it first, and moves the pages after them along only as far as it still needs.
-A progression written on an empty page past the pages in use starts right after the last of them, and CODER moves there with it, so the pages stay one run.
-A progression written past the song's end grows the song to take it, each new slot playing its own page, unless you have made your own Song chain.
+If the empty page lies past the pages in use, the progression starts right after the last of them instead, and CODER moves there with it, so the pages stay one run.
+Where the progression runs past the song's end, the song grows to take it, each new slot playing its own page, unless you have made your own Song chain.
 The pages are written only when **Family**, **Prog**, **Color** or **Var** turns, so chords you change by hand afterward stay as you set them.
 
 Every chord comes from the scale it lives in, so a family never writes a wrong interval.
+A chord in the key has the key's scale, and a chord from outside it keeps its source's scale: a borrowed chord has the parallel key's, and a secondary dominant the dominant scale of the chord it leads to.
 A chord's color, such as a seventh or a ninth, is used only when all its notes are in that chord's scale, and the next plainer form is taken when they are not.
-A chord in the key has the key's scale, a chord borrowed from the parallel key has that key's scale, and a secondary dominant has the dominant scale of the chord it leads to.
 
 ## The page band
 
 The band across the top shows seven of the sixteen pages, each card listing its four chords, with a skipped chord drawn dim.
 So that the pages around it stay in view, the block CODER is on stays on the fourth card, the middle one, while the pages move under it, a card at each step.
 Only at either end does the block move to the first or the last cards.
-The page or block CODER is on is outlined, the page playing now has its letter in copper, and the chord playing is lit gold.
+An outline marks the page or block CODER is on, while color marks what plays: the page playing now has its letter in copper, and the chord playing is lit gold.
 What the last press did, such as copying a page, shows for a moment over the band, and while a cut page waits, CODER's card reads **Paste at** and the page where it will land.
 
 ## The columns
@@ -66,9 +66,8 @@ Because Generate's pages are heard only when the song plays them, its columns ta
 
 ## The families
 
-Each family's progressions are named by their numerals, with a short name for lists and a line on their feel.
-A numeral in lowercase is a minor chord, and most minor progressions sit in the key's relative minor, keeping its key signature.
-Modal's and Cinematic's minor progressions sit on the key's tonic itself.
+The tables name each progression by its numerals (a numeral in lowercase is a minor chord), and give it a short name for lists and a line on its feel.
+Most minor progressions sit in the key's relative minor and keep its key signature, whereas Modal's and Cinematic's minor progressions sit on the key's tonic itself.
 A family writes each chord for 4 steps, except Rhythm changes, which moves twice as fast at 2.
 
 ### Diatonic
@@ -209,8 +208,8 @@ The color is laid on every chord the family writes, taking the richest form of t
 
 ## Variation
 
-A variation changes the written progression in one place, so you can try a twist without leaving the progression.
-The first four act on each page's four chords, the turnarounds and the approach on the progression's end, and the borrowed chords where they fall.
+A variation changes one thing about the written progression, so you can try a twist without leaving the progression.
+The variations differ in where they act: the four after **As written** work within each page's four chords, the two turnarounds and **Approach the end** change the progression's end, and the two borrowings change the chord they name wherever it falls.
 
 | Var | What it changes |
 |---|---|
@@ -249,7 +248,7 @@ So that you can hear a progression while choosing it, buttons 1 to 4 loop the bl
 | **bass** | channel I the root and fifth, with channel II quiet |
 
 A second press plays pad, arp or bass in double time, with its button white, and a third press stops the loop, as a second press does for play.
-From stopped, a loop starts the sequencer, and stopping the loop stops it again.
+If the sequencer is stopped, a loop starts it, and stopping the loop stops the sequencer again.
 A page with no chords on it has nothing to loop, so its button says the page is empty.
 
 <Figure name="chord-generate-loop" />

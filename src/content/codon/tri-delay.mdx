@@ -12,8 +12,6 @@ figures:
 Tri-Delay repeats the sound every **Time**, each echo fed back to make the next, so the echoes fall at one, two and three times **Time** and on.
 Two more taps, 1 and 3, read the same echoes a little before and after the main one, so every repeat carries a small accent pattern.
 With **Time spread** at zero those two taps are silent, and Tri-Delay is a plain echo.
-**Width** spreads the echoes and, in its upper half, throws them from side to side.
-**Tone** darkens or thins every repeat while leaving the first echo as it was.
 
 <Figure name="fx-delay-underwater" />
 
@@ -27,14 +25,21 @@ The mode is the time base that **Time** is counted in:
 
 | Mode | Time |
 |---|---|
-| **Free** (the default) | in milliseconds, free of the clock |
-| **Clocked** | in beats of Codon's clock |
-| **Triplets** | in beats of the clock, as triplets |
+| **Free** (the default) | from 10 ms to 3.6 s, free of the clock |
+| **Clocked** | in note lengths on Codon's clock, from 1/32 to 1 bar |
+| **Triplets** | in the same note lengths at two thirds, as triplets |
 
 ## Sliders
 
-<SliderTable effect="tridelay" />
+<SliderTable effect="tridelay">
 
-- **Time spread** moves the two extra taps away from the main one in time.
-- **Width** spreads taps 1 and 3 across the stereo field in its lower half, and in its upper half throws the echoes from side to side, ping-pong.
-- **Mix** sets how much of the echoes replaces the dry sound, a third on a fresh patch.
+- The time between echoes, in the mode's time base.
+- How far the two extra taps, 1 and 3, move away from the main one in time.
+- How much of each echo is fed back to make the next.
+- The level of the two extra taps.
+- Darkens or thins every repeat while leaving the first echo as it was.
+- Smears the repeats through a chain of allpasses in the loop.
+- In its lower half, spreads taps 1 and 3 across the stereo field, and in its upper half, throws the echoes from side to side, ping-pong.
+- How much of the echoes replaces the dry sound.
+
+</SliderTable>

@@ -3,7 +3,8 @@
 // bottom, the default and the top. The data comes from Codon's own build (bench/manual_data.cpp, run by
 // manual_capture.sh into src/data/codon/), so the table changes when the code does. `modes` adds its modes, the
 // default marked. An instrument whose default mode fixes some sliders (Vega's presets) is read on the mode where they
-// all move, and the table says which.
+// all move, and the table says which. A bullet list inside the tag, one item per slider in use, in order, adds what each
+// slider does as a full-width row under its readings.
 import instruments from '../../data/codon/instruments.json';
 import effects from '../../data/codon/effects.json';
 
@@ -12,6 +13,12 @@ const { instrument, effect, modes = false } = Astro.props;
 type Slider = { name: string; bottom: string; default: string; top: string };
 type Unit = { name: string; modes: string[]; defaultMode?: number; readMode?: number; sliders: Slider[] };
 const unit = (instrument ? (instruments as Record<string, Unit>)[instrument] : (effects as Record<string, Unit>)[effect ?? '']) as Unit | undefined;
+const unused = (s: Slider) => /^(not used|-)$/i.test(s.name);
+const listed = Astro.slots.has('default') ? [...(await Astro.slots.render('default')).matchAll(/<li>([\s\S]*?)<\/li>/g)].map((m) => m[1].trim()) : [];
+const inUse = unit ? unit.sliders.filter((s) => !unused(s)).length : 0;
+const does: (string | undefined)[] = [];
+if (unit) { let k = 0; for (const s of unit.sliders) does.push(unused(s) ? undefined : listed[k++]); }
+const mismatch = listed.length > 0 && listed.length !== inUse;
 ---
 {unit ? (
   <>
@@ -26,13 +33,19 @@ const unit = (instrument ? (instruments as Record<string, Unit>)[instrument] : (
     <table class="cx-sliders">
       <thead><tr><th>Slider</th><th>Sets</th><th>Bottom</th><th>Default</th><th>Top</th></tr></thead>
       <tbody>
-        {unit.sliders.map((s, i) => /^(not used|-)$/i.test(s.name) ? (
+        {unit.sliders.map((s, i) => unused(s) ? (
           <tr class="cx-unused"><td>{i + 1}</td><td colspan="4">not used</td></tr>
+        ) : does[i] ? (
+          <>
+            <tr class="cx-has-does"><td>{i + 1}</td><td><b>{s.name}</b></td><td>{s.bottom}</td><td>{s.default}</td><td>{s.top}</td></tr>
+            <tr class="cx-does"><td></td><td colspan="4" set:html={does[i]} /></tr>
+          </>
         ) : (
           <tr><td>{i + 1}</td><td><b>{s.name}</b></td><td>{s.bottom}</td><td>{s.default}</td><td>{s.top}</td></tr>
         ))}
       </tbody>
     </table>
+    {mismatch && <p class="cx-slot-error">[{listed.length} descriptions for {inUse} sliders in use]</p>}
     {unit.readMode !== undefined && unit.readMode !== unit.defaultMode && (
       <p class="cx-table-note">Read on {unit.modes[unit.readMode]}, where every slider moves.</p>
     )}

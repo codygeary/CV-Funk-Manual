@@ -12,14 +12,13 @@ figures:
 ---
 
 **VOICES** sets each channel's instrument, for both channels at once: the first four columns are channel I's and the last four channel II's, each four under a band that names the instrument in its color.
-Under each channel's name, the picture plots its last notes against the octaves, the newest at the right, on one scale for both channels.
-Beside the name, the picture says what plays the channel's notes and gates.
+Under each channel's name, the picture plots the channel's last notes against the octaves, the newest at the right, on one scale for both channels, and beside the name it says what plays the channel's notes and gates.
 
 <Figure name="voices-melody" />
 
-A note is thick while its gate is open, a glide is a slope, and a thin line holds the pitch through the rests.
+The trace is thick while a note's gate is open, slopes through a glide and thins to a line that holds the pitch through the rests.
 
-The shaded band is the channel's [Range](../source/#range) window, as many octaves tall as it holds and where the channel's **Octave** puts it.
+The shaded band is the channel's [Range](../source/#range) window, as many octaves tall as the window holds, at the height where the channel's **Octave** puts it.
 
 <Figure name="voices-range" />
 
@@ -33,7 +32,8 @@ The shaded band is the channel's [Range](../source/#range) window, as many octav
 | **Glide** | how long a note glides to the next |
 
 So that one slider reaches every pitch, the button over **Octave** steps what that column sets, from octaves to semitones to cents and back.
+A fresh patch sets channel II's **Octave** to −1 and channel I's to 0, so that channel II's bass sounds under the melody.
 CODER turns the instrument of the channel in focus, and an outline marks its column.
-So that channel II's bass sounds under the melody, a fresh patch sets channel II's **Octave** to −1 and channel I's to 0.
-What plays each channel, and when, is set on [SOURCE](../source/).
-[MODEL](../model/) shapes the instrument in focus with its own eight sliders.
+
+VOICES sets each channel's instrument and pitch, whereas what plays each channel, and when, is set on [SOURCE](../source/).
+[MODEL](../model/) then shapes the instrument in focus with its own eight sliders.

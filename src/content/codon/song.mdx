@@ -27,15 +27,14 @@ The Song has 16 slots, each with seven rows, and the sliders edit one row across
 | **Transpose** | its transpose |
 | **I Pitch**, **I Gate**, **II Pitch** and **II Gate** | each channel's melody and gates for the slot, as set on SOURCE or another source, with a gate on Off resting the channel |
 
-A section is its page's chords in turn, each for that page's steps, repeated as the slot says, then on to the next slot.
-CODER sets **Row**, **Song length**, how many slots play, and **At the end**: Loop, Hold the last or Stop.
+A section plays its page's chords in turn, each for that page's steps, as many times as the slot's **Repeats** says, and then the song moves on to the next slot.
+Besides **Row**, CODER sets **Song length**, how many slots play, and **At the end**, what the song does after its last slot: Loop, Hold the last or Stop.
 The button over a slot sends the song to that slot at once.
 
 ## The Notes, Picus and Pulse orders
 
 Each sequencer with pages has an order of its own, up to 8 slots, each slot a **Page** and its **Repeats**.
-The Notes order arranges Notes and Interval together, and in a fresh patch it follows the song.
-The Picus and Pulse orders each start on one slot, which loops page A.
+The Notes order arranges Notes and Interval together and in a fresh patch follows the song, whereas the Picus and Pulse orders each start on one slot that loops page A.
 
 <Figure name="song-3" />
 
@@ -44,8 +43,9 @@ The Picus and Pulse orders each start on one slot, which loops page A.
 So that you can hear a page while you work on it, holding **MELODY**, **RHYTHM** or **CHORD** for a moment loops the page you are editing there, with its whole section.
 So that the loop stays in time, it starts at the end of the pass playing: the song then holds that page's section, and the sequencer you are editing plays its page.
 A sequencer on its own order keeps to that order.
+Picking another page to edit moves the loop to it at the end of the pass.
+
 While the section loops, the page's pill in the info box reads LOOP and the page's letter, the info box is framed in gold, and **RUN**'s light breathes.
-Picking another page there moves the loop to it at the end of the pass.
 Pressing any page's button lets the loop go, and the song carries on from the looped section once its pass ends.
 On the page that loops, that press does nothing else, so its view stays as it was.
-Held while the song is stopped, the button starts the song on that section at once, and letting the loop go stops it again.
+Held while the song is stopped, **MELODY**, **RHYTHM** or **CHORD** starts the song on that section at once, and letting the loop go stops it again.

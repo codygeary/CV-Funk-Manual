@@ -24,12 +24,12 @@ Like the instruments, every effect is a CVfunk design, rebuilt from its CVfunk m
 The eight columns are the stages: three for channel I, three for channel II and two for EXT, each group under its own header.
 EXT's two stages are the map's last two columns, so EXT's rail is empty in the map's first column.
 A stage's slider picks its effect, and the button over it skips the stage, so you can hear the chain without it.
-Each effect keeps its own color, on its block in the map, on its column and on its own page.
+
+The map draws each effect as a block in the effect's own color, the same color as on its column and its own page.
 On the desktop, each block shows its effect's glyph and one word: HotPot's rail, Fuzzy's circuit, or the effect's name.
-The wires between the blocks are copper traces, and where rails mix into a shared effect they meet at a via.
+Copper traces join the blocks and meet at a via where rails mix into a shared effect.
 A skipped stage, or one whose effect is in use elsewhere, shows as a small pill with its glyph, and the traces run on under it.
-The rails end in the output mixer, whose three faders stand at the levels of channel I, channel II and EXT on MIXER.
-The mixer's stereo pair runs out to the two jacks, L and R.
+The rails end in the output mixer, whose three faders stand at the levels of channel I, channel II and EXT on MIXER, and the mixer's stereo pair runs out to the two jacks, L and R.
 
 ## Sharing an effect
 
@@ -47,12 +47,11 @@ When both copies are in use and a third column picks the same effect, that stage
 
 ## An effect's own page
 
-Pressing **FX** always opens the Chain, and each press again moves the Chain's ring to the next effect in use, round, as turning CODER does.
-Pushing CODER then opens the effect the ring is on.
-On an effect's page, its picture stands over the columns, which stay up.
-FX on [VIEW](../view/#fx) shows the same picture across the whole screen.
-On an effect's page, pushing CODER steps the effect's mode round, such as Tri-Delay's **Time**, Haze's **Kind** or HotPot's **Motion**.
-Fuzzy and Tatami have no mode, so on their pages the push does nothing.
+To open an effect's own page, bring the Chain's ring to the effect and push CODER.
+Pressing **FX** always opens the Chain, and each press again moves the ring to the next effect in use, round, as turning CODER does.
+On an effect's page, its picture stands over the columns, which stay up, and FX on [VIEW](../view/#fx) shows the same picture across the whole screen.
+
+On an effect's page, pushing CODER steps the effect's mode round, such as Tri-Delay's **Time**, Haze's **Kind** or HotPot's **Motion**, and because Fuzzy and Tatami have no mode, the push does nothing on their pages.
 Turning CODER there goes back to the Chain with the ring on that effect, and pressing **FX** goes back with the ring on the next one.
 The buttons over an effect's sliders route its modulators, as on MODEL: none, the LFO, envelope 1 or envelope 2.
 

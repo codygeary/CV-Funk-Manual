@@ -71,8 +71,7 @@ Pressing **MODEL** again steps the instrument's modes, and CODER on the page set
 ## ENV and LFO
 
 ENV has its Shape and Route views, with the envelopes' mode on CODER, and LFO has the LFO and its Route, as [ENV](../env/) and [LFO](../lfo/) describe.
-On LFO, holding a harmonic's row lets that harmonic drift.
-With **CLOCK** patched, CODER sets where the LFO starts over: Free, Each note or Each bar.
+On LFO, holding a harmonic's row lets that harmonic drift, and with **CLOCK** patched, CODER sets where the LFO starts over: Free, Each note or Each bar.
 
 <Figure name="slim-env-shape" />
 
@@ -95,12 +94,11 @@ A fresh Slim plays each channel from its own V/OCT and GATE jacks, and a channel
 | **Delay** | how many of the clock's steps late the channel plays its notes and gates, Off or 1 to 8 |
 
 So that a single sequence on V/OCT I and GATE I plays two parts, set channel II's **Melody** to Harmony and its **Gates** to channel I's.
-With the other channel's notes and gates and a **Delay**, channel II plays channel I's line behind it, a canon.
+With the other channel's notes and gates instead, and a **Delay**, channel II plays channel I's line behind it as a canon.
 Because **Delay** counts the clock on the **CLOCK** jack, it grays out and waits while **CLOCK** is empty, and the clock in **Gates** does the same.
 
-The picture stands each channel's signal path upright: what plays its notes and what plays its gates at the top, on traces running down into its instrument, which names its mode.
-**Delay** is a capsule across both traces showing its steps.
-While the channel's gate is open, its gates' trace and its instrument light up.
+The picture stands each channel's signal path upright: what plays its notes and what plays its gates sit at the top, on traces running down into its instrument, and the instrument names its mode.
+A **Delay** lies across both traces as a capsule showing its steps, and while the channel's gate is open, its gates' trace and its instrument light up.
 
 <Figure name="slim-source" />
 
@@ -114,9 +112,9 @@ The picture shows which channel harmonizes the other, and shows Harmony idle whi
 ## QUANT
 
 Because the Slim has no progression of its own, QUANT sets the chord both channels follow (**Chord root** and **Chord form**) beside the channel's Quantizer (**Notes** and **Hold**).
+On the screen, **Chord form** names the form in full, such as Minor or Dominant 7th.
 **Notes** lists the chord's choices first (Off, Root + 5th, Triad and Chord), then the 16 scales from Major to Chromatic, each on the chord's root.
 Codon's own [QUANT](../quant/) page explains what each of these choices lets through.
-**Chord form** names the form in full, such as Minor or Dominant 7th.
 So that the page shows what shapes the notes, **Chord root** and **Chord form** gray out while nothing playing goes by them: a scale goes by the root alone, Off by neither, and a channel playing Harmony by both.
 
 <Figure name="slim-quantizer" />
@@ -129,8 +127,8 @@ So that the page shows what shapes the notes, **Chord root** and **Chord form** 
 
 FX opens the Chain, with each stage of channel I's, channel II's and EXT's rails on a row, and CODER browses the effects.
 Pressing **FX** again steps through each effect in use, its settings on the rows, as on [the Chain](../chain/) and each effect's page.
-On an effect's page, CODER sets the effect's mode, and the last three rows are its sends: holding one puts the effect into channel I's, channel II's or EXT's rail, or takes it out, as its toggle shows.
-Tri-Delay's modes need a clock, so it runs Free until **CLOCK** is patched.
+On an effect's page, CODER sets the effect's mode, except that Tri-Delay runs Free until **CLOCK** is patched, because its modes need a clock.
+The last three rows of an effect's page are its sends: holding one puts the effect into channel I's, channel II's or EXT's rail, or takes it out, as its toggle shows.
 The thermometer at the top left shows what the instruments and effects cost the processor, in degrees that are each 1% of the hardware's capacity.
 Its bulb holds the degrees, a vermilion line at the end of its tube marks 100, and the mercury turns vermilion past it.
 
@@ -140,7 +138,7 @@ Its bulb holds the degrees, a vermilion line at the end of its tube marks 100, a
 
 ## MIXER
 
-MIXER has three views: **Mix**, with each channel's level, duck, wet and filter, **EXT**, with where MOD, EXT and FM go and how much, and **View**, the visualizer.
+MIXER has three views: **Mix** holds each channel's level, duck, wet and filter, **EXT** sets where MOD, EXT and FM go and how much, and **View** is the visualizer.
 The EXT view's rows are the columns of Codon's [MOD](../mod/) page: MOD's **Goes to**, **Replaces** and **Depth**, EXT's **Level**, **Goes to** and **Wet**, and FM's **Depth** and **Goes to**.
 On the Slim the visualizer lives here rather than on a page of its own, with the same pictures as [VIEW](../view/).
 Its FX picture stacks the effects in use down the screen, up to four with the channel in focus first, each drawn as its own page draws it under a tab naming its channel and the effect.
