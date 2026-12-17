@@ -154,46 +154,6 @@
   "h": 640,
   "w": 1920
  },
- "fx-fuzzy-pedal-buzzsaw": {
-  "file": "fx-fuzzy-pedal-buzzsaw.webp",
-  "h": 640,
-  "w": 1920
- },
- "fx-fuzzy-pedal-hornet": {
-  "file": "fx-fuzzy-pedal-hornet.webp",
-  "h": 640,
-  "w": 1920
- },
- "fx-fuzzy-pedal-kaiju": {
-  "file": "fx-fuzzy-pedal-kaiju.webp",
-  "h": 640,
-  "w": 1920
- },
- "fx-fuzzy-pedal-kaleido": {
-  "file": "fx-fuzzy-pedal-kaleido.webp",
-  "h": 640,
-  "w": 1920
- },
- "fx-fuzzy-pedal-rasp": {
-  "file": "fx-fuzzy-pedal-rasp.webp",
-  "h": 640,
-  "w": 1920
- },
- "fx-fuzzy-pedal-roundhouse": {
-  "file": "fx-fuzzy-pedal-roundhouse.webp",
-  "h": 640,
-  "w": 1920
- },
- "fx-fuzzy-pedal-splutter": {
-  "file": "fx-fuzzy-pedal-splutter.webp",
-  "h": 640,
-  "w": 1920
- },
- "fx-fuzzy-pedal-sustainer": {
-  "file": "fx-fuzzy-pedal-sustainer.webp",
-  "h": 640,
-  "w": 1920
- },
  "fx-haze": {
   "file": "fx-haze.webp",
   "h": 640,
@@ -666,6 +626,46 @@
  },
  "view-fx-1": {
   "file": "view-fx-1.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "view-fx-fuzzy-buzzsaw": {
+  "file": "view-fx-fuzzy-buzzsaw.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "view-fx-fuzzy-hornet": {
+  "file": "view-fx-fuzzy-hornet.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "view-fx-fuzzy-kaiju": {
+  "file": "view-fx-fuzzy-kaiju.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "view-fx-fuzzy-kaleido": {
+  "file": "view-fx-fuzzy-kaleido.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "view-fx-fuzzy-rasp": {
+  "file": "view-fx-fuzzy-rasp.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "view-fx-fuzzy-roundhouse": {
+  "file": "view-fx-fuzzy-roundhouse.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "view-fx-fuzzy-splutter": {
+  "file": "view-fx-fuzzy-splutter.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "view-fx-fuzzy-sustainer": {
+  "file": "view-fx-fuzzy-sustainer.webp",
   "h": 640,
   "w": 1920
  },

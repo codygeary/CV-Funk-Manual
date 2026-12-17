@@ -144,14 +144,15 @@ html{scroll-padding-top:20px}
 .cx-feat-shots{display:grid;gap:10px}
 .cx-feat-tiles{display:grid;gap:10px;grid-template-columns:1fr 1fr}
 .cx-feat-tiles.n8{grid-template-columns:repeat(4,1fr)}
-.cx-feat-tiles.n5 figure:last-child,.cx-feat-tiles.n6 figure:nth-child(n+5){grid-column:1/-1}
+.cx-feat-tiles.n5 figure:last-child{grid-column:1/-1}
+.cx-strip-title{font:italic 700 12px var(--panel);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
 .cx-feat-tiles figure{margin:0}
 .cx-feat-tiles img{display:block;width:100%;height:auto;border-radius:10px;background:#141210;border:1px solid var(--line);box-shadow:0 0 0 3px color-mix(in srgb,var(--hue) 18%,transparent)}
 .cx-feat-tiles figcaption{font:italic 700 12px var(--panel);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-top:6px;text-align:center}
 .cx-feat-shots img{display:block;width:100%;height:auto;border-radius:10px;background:#141210;border:1px solid var(--line);box-shadow:0 0 0 3px color-mix(in srgb,var(--hue) 18%,transparent)}
 .cx-pedals{display:grid;grid-template-columns:repeat(8,1fr);gap:8px}
 .cx-pedals a{display:flex;flex-direction:column;align-items:center;gap:4px;text-decoration:none;color:var(--muted);font:italic 700 11px var(--panel);text-transform:uppercase;letter-spacing:.06em}
-.cx-pedals img{width:100%;aspect-ratio:1;object-fit:cover;object-position:18% 50%;border-radius:8px;border:1px solid var(--line)}
+.cx-pedals img{width:100%;height:auto;border-radius:8px;border:1px solid var(--line);background:#141210}   /* each pedal whole, cut from VIEW (scripts/codon-landing.py) */
 .cx-pedals a:hover{color:var(--ink)}
 .cx-more{max-width:1180px;margin:60px 0 0;padding-top:40px;border-top:1px solid var(--line)}
 .cx-more h2,.cx-begin h2{font:italic 700 clamp(22px,2.2vw,28px) var(--panel);margin:0 0 18px}
