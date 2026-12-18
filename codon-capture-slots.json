@@ -124,7 +124,7 @@
    "name": "view-lanes",
    "page": "view",
    "section": "Lanes",
-   "caption": "Lanes, a scope for each channel, EXT, the envelope, the LFO and the mix.",
+   "caption": "Lanes, a scope for each channel, EXT, the envelopes, the LFO and the mix.",
    "file": "view-lanes.png"
   },
   {

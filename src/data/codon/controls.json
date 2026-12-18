@@ -7712,82 +7712,82 @@
  "": [
   {
    "id": 5,
-   "tip": "Impulse: 25%",
+   "tip": "Ch II Line: Arp",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Noise: 1%",
+   "tip": "Ch II Length: 4 notes",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Crunch: x2.2",
+   "tip": "Ch II Shape: Up",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Damping: 9.0 kHz",
+   "tip": "Ch II Tones: Own",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Shape: 20%",
+   "tip": "Ch II Octave: 0",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Temper: 30%",
+   "tip": "Ch II Root: 0%",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Resonance: 88%",
+   "tip": "Ch II Random: 0%",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Shimmer: 4.0 cents, 60% wide",
+   "tip": "Ch II Passing: 0%",
    "about": ""
   },
   {
    "id": 16,
-   "tip": "Impulse: none",
+   "tip": "Step 1 on",
    "about": ""
   },
   {
    "id": 17,
-   "tip": "Noise: none",
+   "tip": "Step 2 on",
    "about": ""
   },
   {
    "id": 18,
-   "tip": "Crunch: none",
+   "tip": "Step 3 on",
    "about": ""
   },
   {
    "id": 19,
-   "tip": "Damping: none",
+   "tip": "Step 4 on",
    "about": ""
   },
   {
    "id": 20,
-   "tip": "Shape: none",
+   "tip": "Step 5 on",
    "about": ""
   },
   {
    "id": 21,
-   "tip": "Temper: none",
+   "tip": "Step 6 on",
    "about": ""
   },
   {
    "id": 22,
-   "tip": "Resonance: none",
+   "tip": "Step 7 on",
    "about": ""
   },
   {
    "id": 23,
-   "tip": "Shimmer: none",
+   "tip": "Step 8 on",
    "about": ""
   },
   {
@@ -7807,7 +7807,7 @@
   },
   {
    "id": 51,
-   "tip": "Instrument: ALLOY",
+   "tip": "II Follows: Ch I",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -15962,22 +15962,12 @@
  "view-fx-rows": [
   {
    "id": 5,
-   "tip": "Model: FX",
-   "about": ""
-  },
-  {
-   "id": 6,
-   "tip": "Effect: Fuzzy",
+   "tip": "Model: Fuzzy",
    "about": ""
   },
   {
    "id": 16,
    "tip": "Model mod: none",
-   "about": ""
-  },
-  {
-   "id": 17,
-   "tip": "Effect mod: none",
    "about": ""
   },
   {
@@ -16083,18 +16073,8 @@
    "about": ""
   },
   {
-   "id": 6,
-   "tip": "Effect: none routed",
-   "about": ""
-  },
-  {
    "id": 16,
    "tip": "Model mod: none",
-   "about": ""
-  },
-  {
-   "id": 17,
-   "tip": "Effect mod: none",
    "about": ""
   },
   {
@@ -16196,22 +16176,12 @@
  "view-fx-1": [
   {
    "id": 5,
-   "tip": "Model: FX",
-   "about": ""
-  },
-  {
-   "id": 6,
-   "tip": "Effect: Fuzzy",
+   "tip": "Model: Fuzzy",
    "about": ""
   },
   {
    "id": 16,
    "tip": "Model mod: none",
-   "about": ""
-  },
-  {
-   "id": 17,
-   "tip": "Effect mod: none",
    "about": ""
   },
   {
@@ -16313,22 +16283,12 @@
  "view-fx-2": [
   {
    "id": 5,
-   "tip": "Model: FX",
-   "about": ""
-  },
-  {
-   "id": 6,
-   "tip": "Effect: Delay",
+   "tip": "Model: Delay",
    "about": ""
   },
   {
    "id": 16,
    "tip": "Model mod: none",
-   "about": ""
-  },
-  {
-   "id": 17,
-   "tip": "Effect mod: none",
    "about": ""
   },
   {
@@ -16430,22 +16390,12 @@
  "view-fx-3": [
   {
    "id": 5,
-   "tip": "Model: FX",
-   "about": ""
-  },
-  {
-   "id": 6,
-   "tip": "Effect: Haze",
+   "tip": "Model: Haze",
    "about": ""
   },
   {
    "id": 16,
    "tip": "Model mod: none",
-   "about": ""
-  },
-  {
-   "id": 17,
-   "tip": "Effect mod: none",
    "about": ""
   },
   {
@@ -16547,22 +16497,12 @@
  "view-fx-4": [
   {
    "id": 5,
-   "tip": "Model: FX",
-   "about": ""
-  },
-  {
-   "id": 6,
-   "tip": "Effect: Tatami",
+   "tip": "Model: Tatami",
    "about": ""
   },
   {
    "id": 16,
    "tip": "Model mod: none",
-   "about": ""
-  },
-  {
-   "id": 17,
-   "tip": "Effect mod: none",
    "about": ""
   },
   {
@@ -16664,22 +16604,12 @@
  "view-fx-5": [
   {
    "id": 5,
-   "tip": "Model: FX",
-   "about": ""
-  },
-  {
-   "id": 6,
-   "tip": "Effect: HotPot",
+   "tip": "Model: HotPot",
    "about": ""
   },
   {
    "id": 16,
    "tip": "Model mod: none",
-   "about": ""
-  },
-  {
-   "id": 17,
-   "tip": "Effect mod: none",
    "about": ""
   },
   {
@@ -16781,22 +16711,12 @@
  "view-fx-two-hotpots-rows": [
   {
    "id": 5,
-   "tip": "Model: FX",
-   "about": ""
-  },
-  {
-   "id": 6,
-   "tip": "Effect: HotPot II",
+   "tip": "Model: HotPot II",
    "about": ""
   },
   {
    "id": 16,
    "tip": "Model mod: none",
-   "about": ""
-  },
-  {
-   "id": 17,
-   "tip": "Effect mod: none",
    "about": ""
   },
   {
@@ -16898,22 +16818,12 @@
  "view-fx-two-hotpots": [
   {
    "id": 5,
-   "tip": "Model: FX",
-   "about": ""
-  },
-  {
-   "id": 6,
-   "tip": "Effect: HotPot II",
+   "tip": "Model: HotPot II",
    "about": ""
   },
   {
    "id": 16,
    "tip": "Model mod: none",
-   "about": ""
-  },
-  {
-   "id": 17,
-   "tip": "Effect mod: none",
    "about": ""
   },
   {
@@ -29488,22 +29398,12 @@
  "view-fx-dusk": [
   {
    "id": 5,
-   "tip": "Model: FX",
-   "about": ""
-  },
-  {
-   "id": 6,
-   "tip": "Effect: Dusk",
+   "tip": "Model: Dusk",
    "about": ""
   },
   {
    "id": 16,
    "tip": "Model mod: none",
-   "about": ""
-  },
-  {
-   "id": 17,
-   "tip": "Effect mod: none",
    "about": ""
   },
   {
@@ -32544,22 +32444,12 @@
  "view-fx-volvox": [
   {
    "id": 5,
-   "tip": "Model: FX",
-   "about": ""
-  },
-  {
-   "id": 6,
-   "tip": "Effect: Volvox",
+   "tip": "Model: Volvox",
    "about": ""
   },
   {
    "id": 16,
    "tip": "Model mod: none",
-   "about": ""
-  },
-  {
-   "id": 17,
-   "tip": "Effect mod: none",
    "about": ""
   },
   {
@@ -32661,22 +32551,12 @@
  "view-fx-fuzzy-splutter": [
   {
    "id": 5,
-   "tip": "Model: FX",
-   "about": ""
-  },
-  {
-   "id": 6,
-   "tip": "Effect: Fuzzy",
+   "tip": "Model: Fuzzy",
    "about": ""
   },
   {
    "id": 16,
    "tip": "Model mod: none",
-   "about": ""
-  },
-  {
-   "id": 17,
-   "tip": "Effect mod: none",
    "about": ""
   },
   {
@@ -32778,22 +32658,12 @@
  "view-fx-fuzzy-rasp": [
   {
    "id": 5,
-   "tip": "Model: FX",
-   "about": ""
-  },
-  {
-   "id": 6,
-   "tip": "Effect: Fuzzy",
+   "tip": "Model: Fuzzy",
    "about": ""
   },
   {
    "id": 16,
    "tip": "Model mod: none",
-   "about": ""
-  },
-  {
-   "id": 17,
-   "tip": "Effect mod: none",
    "about": ""
   },
   {
@@ -32895,22 +32765,12 @@
  "view-fx-fuzzy-sustainer": [
   {
    "id": 5,
-   "tip": "Model: FX",
-   "about": ""
-  },
-  {
-   "id": 6,
-   "tip": "Effect: Fuzzy",
+   "tip": "Model: Fuzzy",
    "about": ""
   },
   {
    "id": 16,
    "tip": "Model mod: none",
-   "about": ""
-  },
-  {
-   "id": 17,
-   "tip": "Effect mod: none",
    "about": ""
   },
   {
@@ -33012,22 +32872,12 @@
  "view-fx-fuzzy-kaleido": [
   {
    "id": 5,
-   "tip": "Model: FX",
-   "about": ""
-  },
-  {
-   "id": 6,
-   "tip": "Effect: Fuzzy",
+   "tip": "Model: Fuzzy",
    "about": ""
   },
   {
    "id": 16,
    "tip": "Model mod: none",
-   "about": ""
-  },
-  {
-   "id": 17,
-   "tip": "Effect mod: none",
    "about": ""
   },
   {
@@ -33129,22 +32979,12 @@
  "view-fx-fuzzy-roundhouse": [
   {
    "id": 5,
-   "tip": "Model: FX",
-   "about": ""
-  },
-  {
-   "id": 6,
-   "tip": "Effect: Fuzzy",
+   "tip": "Model: Fuzzy",
    "about": ""
   },
   {
    "id": 16,
    "tip": "Model mod: none",
-   "about": ""
-  },
-  {
-   "id": 17,
-   "tip": "Effect mod: none",
    "about": ""
   },
   {
@@ -33246,22 +33086,12 @@
  "view-fx-fuzzy-buzzsaw": [
   {
    "id": 5,
-   "tip": "Model: FX",
-   "about": ""
-  },
-  {
-   "id": 6,
-   "tip": "Effect: Fuzzy",
+   "tip": "Model: Fuzzy",
    "about": ""
   },
   {
    "id": 16,
    "tip": "Model mod: none",
-   "about": ""
-  },
-  {
-   "id": 17,
-   "tip": "Effect mod: none",
    "about": ""
   },
   {
@@ -33363,22 +33193,12 @@
  "view-fx-fuzzy-kaiju": [
   {
    "id": 5,
-   "tip": "Model: FX",
-   "about": ""
-  },
-  {
-   "id": 6,
-   "tip": "Effect: Fuzzy",
+   "tip": "Model: Fuzzy",
    "about": ""
   },
   {
    "id": 16,
    "tip": "Model mod: none",
-   "about": ""
-  },
-  {
-   "id": 17,
-   "tip": "Effect mod: none",
    "about": ""
   },
   {
@@ -33480,22 +33300,12 @@
  "view-fx-fuzzy-hornet": [
   {
    "id": 5,
-   "tip": "Model: FX",
-   "about": ""
-  },
-  {
-   "id": 6,
-   "tip": "Effect: Fuzzy",
+   "tip": "Model: Fuzzy",
    "about": ""
   },
   {
    "id": 16,
    "tip": "Model mod: none",
-   "about": ""
-  },
-  {
-   "id": 17,
-   "tip": "Effect mod: none",
    "about": ""
   },
   {
@@ -33597,22 +33407,12 @@
  "landing-fx-hotpot": [
   {
    "id": 5,
-   "tip": "Model: FX",
-   "about": ""
-  },
-  {
-   "id": 6,
-   "tip": "Effect: HotPot",
+   "tip": "Model: HotPot",
    "about": ""
   },
   {
    "id": 16,
    "tip": "Model mod: none",
-   "about": ""
-  },
-  {
-   "id": 17,
-   "tip": "Effect mod: none",
    "about": ""
   },
   {
@@ -33714,22 +33514,12 @@
  "landing-fx-tridelay": [
   {
    "id": 5,
-   "tip": "Model: FX",
-   "about": ""
-  },
-  {
-   "id": 6,
-   "tip": "Effect: Delay",
+   "tip": "Model: Delay",
    "about": ""
   },
   {
    "id": 16,
    "tip": "Model mod: none",
-   "about": ""
-  },
-  {
-   "id": 17,
-   "tip": "Effect mod: none",
    "about": ""
   },
   {
@@ -33831,22 +33621,12 @@
  "landing-fx-haze": [
   {
    "id": 5,
-   "tip": "Model: FX",
-   "about": ""
-  },
-  {
-   "id": 6,
-   "tip": "Effect: Haze",
+   "tip": "Model: Haze",
    "about": ""
   },
   {
    "id": 16,
    "tip": "Model mod: none",
-   "about": ""
-  },
-  {
-   "id": 17,
-   "tip": "Effect mod: none",
    "about": ""
   },
   {
@@ -33948,22 +33728,12 @@
  "landing-fx-fuzzy": [
   {
    "id": 5,
-   "tip": "Model: FX",
-   "about": ""
-  },
-  {
-   "id": 6,
-   "tip": "Effect: Fuzzy",
+   "tip": "Model: Fuzzy",
    "about": ""
   },
   {
    "id": 16,
    "tip": "Model mod: none",
-   "about": ""
-  },
-  {
-   "id": 17,
-   "tip": "Effect mod: none",
    "about": ""
   },
   {
@@ -34065,22 +33835,12 @@
  "landing-fx-tatami": [
   {
    "id": 5,
-   "tip": "Model: FX",
-   "about": ""
-  },
-  {
-   "id": 6,
-   "tip": "Effect: Tatami",
+   "tip": "Model: Tatami",
    "about": ""
   },
   {
    "id": 16,
    "tip": "Model mod: none",
-   "about": ""
-  },
-  {
-   "id": 17,
-   "tip": "Effect mod: none",
    "about": ""
   },
   {
@@ -34182,22 +33942,12 @@
  "landing-fx-dusk": [
   {
    "id": 5,
-   "tip": "Model: FX",
-   "about": ""
-  },
-  {
-   "id": 6,
-   "tip": "Effect: Dusk",
+   "tip": "Model: Dusk",
    "about": ""
   },
   {
    "id": 16,
    "tip": "Model mod: none",
-   "about": ""
-  },
-  {
-   "id": 17,
-   "tip": "Effect mod: none",
    "about": ""
   },
   {
@@ -34299,22 +34049,12 @@
  "landing-fx-volvox": [
   {
    "id": 5,
-   "tip": "Model: FX",
-   "about": ""
-  },
-  {
-   "id": 6,
-   "tip": "Effect: Volvox",
+   "tip": "Model: Volvox",
    "about": ""
   },
   {
    "id": 16,
    "tip": "Model mod: none",
-   "about": ""
-  },
-  {
-   "id": 17,
-   "tip": "Effect mod: none",
    "about": ""
   },
   {
@@ -35149,12 +34889,12 @@
   },
   {
    "id": 10,
-   "tip": "Bore: 30%",
+   "tip": "Bore: 60%",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Release: 280 ms",
+   "tip": "Release: 4.0 s",
    "about": ""
   },
   {
@@ -35751,6 +35491,183 @@
   {
    "id": 51,
    "tip": "Instrument: ALLOY",
+   "about": "Push: next. Hold and turn: mode"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: tuning",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Twice: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "landing-harmony": [
+  {
+   "id": 5,
+   "tip": "Ch II Line: Arp",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Ch II Length: 4 notes",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Ch II Shape: Up",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Ch II Tones: Own",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Ch II Octave: 0",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Ch II Root: 0%",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "Ch II Random: 0%",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Ch II Passing: 0%",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Step 1 on",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Step 2 on",
+   "about": ""
+  },
+  {
+   "id": 18,
+   "tip": "Step 3 on",
+   "about": ""
+  },
+  {
+   "id": 19,
+   "tip": "Step 4 on",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Step 5 on",
+   "about": ""
+  },
+  {
+   "id": 21,
+   "tip": "Step 6 on",
+   "about": ""
+  },
+  {
+   "id": 22,
+   "tip": "Step 7 on",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "Step 8 on",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "II Follows: Ch I",
    "about": "Push: next. Hold and turn: mode"
   },
   {
