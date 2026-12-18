@@ -82,9 +82,8 @@
       ["chord-long-edit", "Edit: a long progression"]
     ]},
     "SONG": { "hue": "song", "page": "song", "screens": [
-      ["song", "The song's arrangement"],
-      ["song-2", "The arrangement's next view"],
-      ["song-3", "The arrangement's third view"]
+      ["song", "Slots: the song as a timeline, the sequencers' lanes under it"],
+      ["song-2", "A Pattern: a sequencer's order under the song"]
     ]},
     "I/II": { "hue": "copper", "page": "two-channels", "screens": [
       ["melody-ch2", "MELODY with Channel II in focus"]

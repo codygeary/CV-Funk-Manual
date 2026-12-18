@@ -24088,82 +24088,72 @@
  "song": [
   {
    "id": 5,
-   "tip": "Song 1: Section A",
+   "tip": "Section: B",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Song 2: Section B",
+   "tip": "Repeats: x2",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Song 3: Section C",
+   "tip": "Transpose: 0",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Song 4: Section D",
+   "tip": "Rate: x1",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Song 5: Section E",
+   "tip": "Ch I: 0 oct",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Song 6: Section F",
+   "tip": "Ch II: 0 oct",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Song 7: Section G",
+   "tip": "Slot 2: Cut",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Song 8: Section H",
+   "tip": "Clip empty: Paste",
    "about": ""
   },
   {
    "id": 16,
-   "tip": "Song: go to slot 1 now",
+   "tip": "Section: loop",
    "about": ""
   },
   {
    "id": 17,
-   "tip": "Song: go to slot 2 now",
-   "about": ""
-  },
-  {
-   "id": 18,
-   "tip": "Song: go to slot 3 now",
-   "about": ""
-  },
-  {
-   "id": 19,
-   "tip": "Song: go to slot 4 now",
+   "tip": "Repeats: fill",
    "about": ""
   },
   {
    "id": 20,
-   "tip": "Song: go to slot 5 now",
+   "tip": "Ch I: plays (on)",
    "about": ""
   },
   {
    "id": 21,
-   "tip": "Song: go to slot 6 now",
+   "tip": "Ch II: plays (on)",
    "about": ""
   },
   {
    "id": 22,
-   "tip": "Song: go to slot 7 now",
+   "tip": "Slot 2: cut (on)",
    "about": ""
   },
   {
    "id": 23,
-   "tip": "Song: go to slot 8 now",
+   "tip": "Clip empty: paste",
    "about": ""
   },
   {
@@ -24183,7 +24173,7 @@
   },
   {
    "id": 51,
-   "tip": "Row: Section",
+   "tip": "F  C: G  D#",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -24265,82 +24255,7 @@
  "song-2": [
   {
    "id": 5,
-   "tip": "Song 9: Section I",
-   "about": ""
-  },
-  {
-   "id": 6,
-   "tip": "Song 10: Section J",
-   "about": ""
-  },
-  {
-   "id": 7,
-   "tip": "Song 11: Section K",
-   "about": ""
-  },
-  {
-   "id": 8,
-   "tip": "Song 12: Section L",
-   "about": ""
-  },
-  {
-   "id": 9,
-   "tip": "Song 13: Section M",
-   "about": ""
-  },
-  {
-   "id": 10,
-   "tip": "Song 14: Section N",
-   "about": ""
-  },
-  {
-   "id": 11,
-   "tip": "Song 15: Section O",
-   "about": ""
-  },
-  {
-   "id": 12,
-   "tip": "Song 16: Section P",
-   "about": ""
-  },
-  {
-   "id": 16,
-   "tip": "Song: go to slot 9 now",
-   "about": ""
-  },
-  {
-   "id": 17,
-   "tip": "Song: go to slot 10 now",
-   "about": ""
-  },
-  {
-   "id": 18,
-   "tip": "Song: go to slot 11 now",
-   "about": ""
-  },
-  {
-   "id": 19,
-   "tip": "Song: go to slot 12 now",
-   "about": ""
-  },
-  {
-   "id": 20,
-   "tip": "Song: go to slot 13 now",
-   "about": ""
-  },
-  {
-   "id": 21,
-   "tip": "Song: go to slot 14 now",
-   "about": ""
-  },
-  {
-   "id": 22,
-   "tip": "Song: go to slot 15 now",
-   "about": ""
-  },
-  {
-   "id": 23,
-   "tip": "Song: go to slot 16 now",
+   "tip": "1st: follows",
    "about": ""
   },
   {
@@ -24360,184 +24275,7 @@
   },
   {
    "id": 51,
-   "tip": "Row: Section",
-   "about": "Push: next. Hold and turn: mode"
-  },
-  {
-   "id": 70,
-   "tip": "VOICES: tuning",
-   "about": ""
-  },
-  {
-   "id": 71,
-   "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
-  },
-  {
-   "id": 72,
-   "tip": "ENV: envelopes",
-   "about": ""
-  },
-  {
-   "id": 73,
-   "tip": "LFO",
-   "about": ""
-  },
-  {
-   "id": 74,
-   "tip": "SOURCE: what plays",
-   "about": ""
-  },
-  {
-   "id": 75,
-   "tip": "QUANT: quantizer",
-   "about": ""
-  },
-  {
-   "id": 76,
-   "tip": "FX: effects",
-   "about": ""
-  },
-  {
-   "id": 77,
-   "tip": "MIXER",
-   "about": ""
-  },
-  {
-   "id": 87,
-   "tip": "MOD: EXT, FM and MOD in",
-   "about": ""
-  },
-  {
-   "id": 88,
-   "tip": "CLOCK",
-   "about": ""
-  },
-  {
-   "id": 89,
-   "tip": "MELODY",
-   "about": ""
-  },
-  {
-   "id": 90,
-   "tip": "CHORD: progression",
-   "about": ""
-  },
-  {
-   "id": 91,
-   "tip": "RHYTHM",
-   "about": ""
-  },
-  {
-   "id": 93,
-   "tip": "VIEW: visualizer",
-   "about": ""
-  },
-  {
-   "id": 94,
-   "tip": "SONG",
-   "about": ""
-  }
- ],
- "song-3": [
-  {
-   "id": 5,
-   "tip": "Notes 1: Page A (song)",
-   "about": ""
-  },
-  {
-   "id": 6,
-   "tip": "Notes 2: Page B (song)",
-   "about": ""
-  },
-  {
-   "id": 7,
-   "tip": "Notes 3: Page C (song)",
-   "about": ""
-  },
-  {
-   "id": 8,
-   "tip": "Notes 4: Page D (song)",
-   "about": ""
-  },
-  {
-   "id": 9,
-   "tip": "Notes 5: Page E (song)",
-   "about": ""
-  },
-  {
-   "id": 10,
-   "tip": "Notes 6: Page F (song)",
-   "about": ""
-  },
-  {
-   "id": 11,
-   "tip": "Notes 7: Page G (song)",
-   "about": ""
-  },
-  {
-   "id": 12,
-   "tip": "Notes 8: Page H (song)",
-   "about": ""
-  },
-  {
-   "id": 16,
-   "tip": "Notes: go to slot 1 now",
-   "about": ""
-  },
-  {
-   "id": 17,
-   "tip": "Notes: go to slot 2 now",
-   "about": ""
-  },
-  {
-   "id": 18,
-   "tip": "Notes: go to slot 3 now",
-   "about": ""
-  },
-  {
-   "id": 19,
-   "tip": "Notes: go to slot 4 now",
-   "about": ""
-  },
-  {
-   "id": 20,
-   "tip": "Notes: go to slot 5 now",
-   "about": ""
-  },
-  {
-   "id": 21,
-   "tip": "Notes: go to slot 6 now",
-   "about": ""
-  },
-  {
-   "id": 22,
-   "tip": "Notes: go to slot 7 now",
-   "about": ""
-  },
-  {
-   "id": 23,
-   "tip": "Notes: go to slot 8 now",
-   "about": ""
-  },
-  {
-   "id": 26,
-   "tip": "Run / stop",
-   "about": ""
-  },
-  {
-   "id": 29,
-   "tip": "Channel I / II",
-   "about": ""
-  },
-  {
-   "id": 49,
-   "tip": "MEMORY: save and load",
-   "about": ""
-  },
-  {
-   "id": 51,
-   "tip": "Row: Page",
+   "tip": "F  C: G  D#",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -25681,37 +25419,37 @@
  "melody-both-seqs": [
   {
    "id": 5,
-   "tip": "Step pitch: E3",
+   "tip": "Step pitch: F4",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Step pitch: E3",
+   "tip": "Step pitch: F4",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Step pitch: E3",
+   "tip": "Step pitch: F4",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Step pitch: E3",
+   "tip": "Step pitch: F4",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Step pitch: E3",
+   "tip": "Step pitch: F4",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Step pitch: E3",
+   "tip": "Step pitch: F4",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Step pitch: E3",
+   "tip": "Step pitch: F4",
    "about": ""
   },
   {
@@ -29505,27 +29243,27 @@
  "melody-short": [
   {
    "id": 5,
-   "tip": "Step pitch: E3 (-7)",
+   "tip": "Step pitch: F#3 (-7)",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Step pitch: E4 (+2)",
+   "tip": "Step pitch: F#4 (+2)",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Step pitch: G3 (-3)",
+   "tip": "Step pitch: A3 (-3)",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Step pitch: G4 (+6)",
+   "tip": "Step pitch: A4 (+6)",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Step pitch: C4 (+0)",
+   "tip": "Step pitch: D4 (+0)",
    "about": ""
   },
   {
@@ -29682,12 +29420,12 @@
  "melody-interval-off": [
   {
    "id": 5,
-   "tip": "Step pitch: A#3",
+   "tip": "Step pitch: D#4",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Step pitch: A#3",
+   "tip": "Step pitch: D#4",
    "about": ""
   },
   {
@@ -29697,7 +29435,7 @@
   },
   {
    "id": 8,
-   "tip": "Step pitch: A#3",
+   "tip": "Step pitch: D#4",
    "about": ""
   },
   {
@@ -29707,12 +29445,12 @@
   },
   {
    "id": 10,
-   "tip": "Step pitch: A#3",
+   "tip": "Step pitch: D#4",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Step pitch: A#3",
+   "tip": "Step pitch: D#4",
    "about": ""
   },
   {
@@ -29859,42 +29597,42 @@
  "melody-other-page": [
   {
    "id": 5,
-   "tip": "Step pitch: A#3 (+5)",
+   "tip": "Step pitch: E4 (+5)",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Step pitch: A#3 (+2)",
+   "tip": "Step pitch: E4 (+2)",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Step pitch: F3 (-1)",
+   "tip": "Step pitch: C4 (-1)",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Step pitch: D3 (-5)",
+   "tip": "Step pitch: G3 (-5)",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Step pitch: F3 (-1)",
+   "tip": "Step pitch: C4 (-1)",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Step pitch: A#3 (+2)",
+   "tip": "Step pitch: E4 (+2)",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Step pitch: D4 (+6)",
+   "tip": "Step pitch: G4 (+6)",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Step pitch: G3 (+0)",
+   "tip": "Step pitch: C4 (+0)",
    "about": ""
   },
   {
@@ -30036,37 +29774,37 @@
  "melody-interval-other-page": [
   {
    "id": 5,
-   "tip": "Step pitch: D3",
+   "tip": "Step pitch: A#3",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Step pitch: D3",
+   "tip": "Step pitch: A#3",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Step pitch: D3",
+   "tip": "Step pitch: A#3",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Step pitch: D3",
+   "tip": "Step pitch: A#3",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Step pitch: D3",
+   "tip": "Step pitch: A#3",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Step pitch: D3",
+   "tip": "Step pitch: A#3",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Step pitch: D3",
+   "tip": "Step pitch: A#3",
    "about": ""
   },
   {
@@ -30390,42 +30128,42 @@
  "melody-loop-cued": [
   {
    "id": 5,
-   "tip": "Step pitch: C#4 (+5)",
+   "tip": "Step pitch: G#4 (+5)",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Step pitch: C#4 (+2)",
+   "tip": "Step pitch: G#4 (+2)",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Step pitch: A#3 (-1)",
+   "tip": "Step pitch: F4 (-1)",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Step pitch: F3 (-5)",
+   "tip": "Step pitch: C4 (-5)",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Step pitch: A#3 (-1)",
+   "tip": "Step pitch: F4 (-1)",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Step pitch: C#4 (+2)",
+   "tip": "Step pitch: G#4 (+2)",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Step pitch: F4 (+6)",
+   "tip": "Step pitch: C5 (+6)",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Step pitch: A#3 (+0)",
+   "tip": "Step pitch: F4 (+0)",
    "about": ""
   },
   {
@@ -30567,42 +30305,42 @@
  "melody-loop-held": [
   {
    "id": 5,
-   "tip": "Step pitch: F4 (+5)",
+   "tip": "Step pitch: E4 (+5)",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Step pitch: F4 (+2)",
+   "tip": "Step pitch: E4 (+2)",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Step pitch: D4 (-1)",
+   "tip": "Step pitch: C4 (-1)",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Step pitch: A3 (-5)",
+   "tip": "Step pitch: G3 (-5)",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Step pitch: D4 (-1)",
+   "tip": "Step pitch: C4 (-1)",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Step pitch: F4 (+2)",
+   "tip": "Step pitch: E4 (+2)",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Step pitch: A4 (+6)",
+   "tip": "Step pitch: G4 (+6)",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Step pitch: D4 (+0)",
+   "tip": "Step pitch: C4 (+0)",
    "about": ""
   },
   {
@@ -31205,42 +30943,42 @@
  "melody-same-seq": [
   {
    "id": 5,
-   "tip": "Step pitch: G#3 (-7)",
+   "tip": "Step pitch: D#4 (+0)",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Step pitch: G#4 (+2)",
+   "tip": "Step pitch: D#4 (+0)",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Step pitch: C4 (-3)",
+   "tip": "Step pitch: D#4 (+0)",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Step pitch: C5 (+6)",
+   "tip": "Step pitch: D#4 (+0)",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Step pitch: F4 (+0)",
+   "tip": "Step pitch: D#4 (+0)",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Step pitch: C4 (-5)",
+   "tip": "Step pitch: D#4 (+0)",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Step pitch: G#4 (+4)",
+   "tip": "Step pitch: D#4 (+0)",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Step pitch: F4 (-1)",
+   "tip": "Step pitch: D#4 (+0)",
    "about": ""
   },
   {
@@ -31300,7 +31038,7 @@
   },
   {
    "id": 51,
-   "tip": "Edit page: Page A",
+   "tip": "Edit page: Page B",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -31382,7 +31120,7 @@
  "rhythm-same-picus": [
   {
    "id": 5,
-   "tip": "Hits: 2",
+   "tip": "Hits: 1",
    "about": ""
   },
   {
@@ -31392,7 +31130,7 @@
   },
   {
    "id": 7,
-   "tip": "Hits: 4",
+   "tip": "Hits: 1",
    "about": ""
   },
   {
@@ -31427,7 +31165,7 @@
   },
   {
    "id": 17,
-   "tip": "Pulse 2: accent",
+   "tip": "Pulse 2: hit",
    "about": ""
   },
   {
@@ -31437,12 +31175,12 @@
   },
   {
    "id": 19,
-   "tip": "Pulse 4: accent",
+   "tip": "Pulse 4: hit",
    "about": ""
   },
   {
    "id": 20,
-   "tip": "Pulse 5: off",
+   "tip": "Pulse 5: hit",
    "about": ""
   },
   {
@@ -31477,7 +31215,7 @@
   },
   {
    "id": 51,
-   "tip": "Edit page: Page A",
+   "tip": "Edit page: Page E",
    "about": "Push: next. Hold and turn: mode"
   },
   {

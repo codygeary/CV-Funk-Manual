@@ -1,9 +1,8 @@
 {
   "_note": "Codon's own colors (src/CodonPalette.h): the panel buttons' page hues, the instruments' gems, the effects' hues. Light theme text uses them mixed toward ink (codon.css).",
   "copper": "#d69258",
-  "voices": "#d69258", "model": "#d69258", "env": "#e2705c", "lfo": "#48b6aa", "source": "#9e76d6", "harmony": "#9e76d6",
-  "quant": "#5888de", "fx": "#cc62a8", "mixer": "#deb040", "extmod": "#70ba60", "clock": "#baa07c", "melody": "#ec8c3c",
-  "chord": "#b080e8", "rhythm": "#e86078", "pulse": "#40c4dc", "view": "#78d0a0", "song": "#c4c470", "memory": "#808c9e",
-  "ouros": "#b2453f", "vega": "#4c6cc4", "zephyr": "#5fa47e", "mala": "#d69a3c", "flute": "#7cb7c3", "twang": "#c96a3b", "glass": "#9671bf", "alloy": "#c26a8d",
-  "hotpot": "#ff7a7a", "tridelay": "#a3a3ff", "haze": "#e19bf2", "fuzzy": "#ff29e2", "tatami": "#ffa3c8", "dusk": "#3ca4fc", "volvox": "#28ff8c"
+  "voices": "#d69258", "model": "#d69258", "env": "#ab9b8f", "lfo": "#82a8bc", "source": "#b57d61", "harmony": "#b57d61", "quant": "#c1beac", "fx": "#a17d6d", "mixer": "#e9e0cf", "extmod": "#a7c5a0", "clock": "#9d827d", "melody": "#f7bb9f",
+  "chord": "#d2874a", "rhythm": "#ead166", "pulse": "#cbb178", "view": "#9886ad", "song": "#f7e7bf", "memory": "#eaeff5",
+  "ouros": "#86a645", "vega": "#6185c8", "zephyr": "#e8b12d", "mala": "#d85d47", "flute": "#aa75b6", "twang": "#0fb6ac", "glass": "#aad9f2", "alloy": "#df6287",
+  "hotpot": "#ff893b", "tridelay": "#43d5dc", "haze": "#9d9eff", "fuzzy": "#f9e03f", "tatami": "#ff9fc4", "dusk": "#e068d8", "volvox": "#82f06a"
 }

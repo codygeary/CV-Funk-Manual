@@ -2,45 +2,84 @@
 title: SONG
 group: Sequence
 order: 560
-summary: "The arrangement: the song's sections in order, with each slot's repeats, transpose and sources, and the pages the sequencers play."
+summary: "The arrangement: the song as a timeline of sections, each slot's repeats, transpose, rate and channels, and the patterns the sequencers play under it."
 hue: song
 figures:
   - name: song
-    caption: The Song view, slots 1 to 8 with each slot's rows, Section in hand.
-  - name: song-3
-    caption: The Notes order, its eight slots each playing a page.
+    caption: "Slots, the song playing: B on the second of its two passes, the lanes of the sequencers in use under the blocks, and the chords of the slot under the cursor on CODER's card."
+  - name: song-2
+    caption: "Notes' Pattern, its cursor a box round Notes' lane under the slot: Notes follows the song, so its first slider reads follows, and raising it gives Notes an order of its own."
 ---
 
-**SONG** sets the arrangement: the order the sections play in, and the page each sequencer plays.
-Pressing **SONG** again steps through its views: Song 1-8 and Song 9-16, then the Notes, Picus and Pulse orders.
+**SONG** sets the arrangement: the sections in the order they play, and the patterns each sequencer plays under them.
+Its screen is a timeline read from left to right, with a block for each slot of the song and a lane under it for each sequencer in use.
+Pressing **SONG** opens **Slots**, and pressing it again steps through a **Pattern** for each sequencer in use and then back to Slots.
 
-## The Song
+## The timeline
 
-The Song has 16 slots, each with seven rows, and the sliders edit one row across eight slots at once, the row that CODER's first setting, **Row**, picks.
+Each block is one slot of the song, up to 64 of them, and it reads as the letter of its section and its repeats, such as D x4.
+A block is as wide as one pass of its section: a section of 16 steps is as wide as one of CHORD's cards, a section twice as long is twice as wide, and the repeats never widen it.
+So that you can count a section's chords and see why its block is as wide as it is, its chords show in two shades by turns, each as wide as it plays.
+The block playing is lit in SONG's color, and the counter along a block's foot has a segment for each repeat: the passes played fill, and the one playing fills as it plays.
+A slot whose section has no chords is drawn hollow, because the song passes it by.
+
+**End** follows the last slot and says what the song does when it gets there: it loops back to a slot, holds the last, or stops.
+Slots past End stay on the timeline, dimmed, and come back when End moves past them again.
+
+On every view, CODER moves a cursor along the song, slot by slot and then onto End, and the timeline slides to keep the cursor in view.
+Pushing CODER jumps to End, and pushing it again goes back to the slot you left.
+CODER's card shows the chords of the slot under the cursor, two to a row in the order they play, with the chord playing lit while that slot plays.
 
 <Figure name="song" />
 
-| Row | Each slot's |
-|---|---|
-| **Section** | the section it plays, one of CHORD's pages A to P |
-| **Repeats** | how many times it plays |
-| **Transpose** | its transpose |
-| **I Pitch**, **I Gate**, **II Pitch** and **II Gate** | each channel's melody and gates for the slot, as set on SOURCE or another source, with a gate on Off resting the channel |
+## Slots
 
-A section plays its page's chords in turn, each for that page's steps, as many times as the slot's **Repeats** says, and then the song moves on to the next slot.
-Besides **Row**, CODER sets **Song length**, how many slots play, and **At the end**, what the song does after its last slot: Loop, Hold the last or Stop.
-The button over a slot sends the song to that slot at once.
+On Slots, the cursor is a box round the slot's block, and the columns set that slot, each button giving its column a second job:
 
-## The Notes, Picus and Pulse orders
+| Column | Sets | Its button |
+|---|---|---|
+| **Section** | the section the slot plays, one of CHORD's pages | loops the slot |
+| **Repeats** | how many times the slot plays, x1 to x8, or at its foot End: the song ends at this slot | a fill on the slot's last repeat, then on every repeat, then off |
+| **Transpose** | the slot's transpose | |
+| **Rate** | the slot's clock, at half, the same or twice the speed | |
+| **Ch I** and **Ch II** | each channel's octave in the slot, up to two either way | the channel plays or rests in the slot |
+| **Cut** | Cut, Copy or Delete | takes the slot out to the clip, copies it, or deletes it after asking for a second press |
+| **Paste** | | puts the clip in at the cursor |
 
-Each sequencer with pages has an order of its own, up to 8 slots, each slot a **Page** and its **Repeats**.
-The Notes order arranges Notes and Interval together and in a fresh patch follows the song, whereas the Picus and Pulse orders each start on one slot that loops page A.
+A fill plays over the last chord of the slot's section: Picus plays twice its hits, and each step of Pulse that is on plays twice.
 
-<Figure name="song-3" />
+With the cursor on End, the columns set the song's end instead.
+Moving **New slot** adds a slot on that section, so that you can write the song by typing its sections in at End.
+Raising **Repeats** brings back the slots kept past End, **At the end** picks Loop, Hold the last or Stop, and **Loop to** picks the slot that Loop goes back to.
+
+## The patterns
+
+Under the song is a lane for each sequencer that a channel plays: Notes (Interval too, on Notes' pages), Picus I, Picus II and Pulse.
+Each lane shows what its sequencer plays during a block's pass, a page a cell as long as it plays on the blocks' scale, with the page playing lit and each round of the pattern in its own tone.
+Under the slot playing, the lanes show the pass playing, and under the others, their first pass.
+
+So that a pattern longer than a section plays whole, the patterns run straight through the song, across its sections.
+They start over from their first page and step at the song's top and at the slot that Loop goes back to, so every pass from there sounds the same.
+With End on Loop to 3, for example, slots 1 and 2 play once as an intro, and the patterns start fresh at slot 3 each time round.
+A sequencer that follows the song plays, for each section, the page with that section's letter, and starts it over at each section.
+Notes steps on its gates, so its lane is drawn at one of its steps a clock step.
+
+## Pattern
+
+Each Pattern is drawn as Slots is, and its cursor is a box round its sequencer's lane under the slot, or round the lane's end in End's column.
+
+<Figure name="song-2" />
+
+The eight sliders are the sequencer's order, from the 1st page on the left to the 8th, each slider picking a page from A to H.
+The slider after the last page reads End, and raising it adds a page to the order.
+Pulling a slider to its foot ends the order there, and pulling the first one to its foot makes the sequencer follow the song.
+Each slider's button steps that page's repeats: x1, x2, x4.
+An order loops round, and Picus II follows the song until you give it an order of its own.
 
 ## Looping a section
 
 So that you can hear a page while you work on it, holding **MELODY**, **RHYTHM** or **CHORD** for a moment loops the page you are editing there, with its whole section.
+On Slots, the button on **Section** loops the slot under the cursor in the same way.
 So that the loop stays in time, it starts at the end of the pass playing: the song then holds that page's section, and the sequencer you are editing plays its page.
 A sequencer on its own order keeps to that order.
 Picking another page to edit moves the loop to it at the end of the pass.

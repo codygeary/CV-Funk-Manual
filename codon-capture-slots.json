@@ -704,16 +704,16 @@
   {
    "name": "song",
    "page": "song",
-   "section": "The Song",
-   "caption": "The Song view, slots 1 to 8 with each slot's rows, Section in hand.",
+   "section": "The timeline",
+   "caption": "Slots, the song playing: B on the second of its two passes, the lanes of the sequencers in use under the blocks, and the chords of the slot under the cursor on CODER's card.",
    "file": "song.png"
   },
   {
-   "name": "song-3",
+   "name": "song-2",
    "page": "song",
-   "section": "The Notes, Picus and Pulse orders",
-   "caption": "The Notes order, its eight slots each playing a page.",
-   "file": "song-3.png"
+   "section": "Pattern",
+   "caption": "Notes' Pattern, its cursor a box round Notes' lane under the slot: Notes follows the song, so its first slider reads follows, and raising it gives Notes an order of its own.",
+   "file": "song-2.png"
   },
   {
    "name": "memory",
