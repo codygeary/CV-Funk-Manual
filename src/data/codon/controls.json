@@ -72,13 +72,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -219,13 +219,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -366,13 +366,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -448,37 +448,37 @@
   },
   {
    "id": 6,
-   "tip": "Gates: Picus I",
+   "tip": "Gates: Picus",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Range: 2 oct",
+   "tip": "Degree: Off",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "LFO: Free",
+   "tip": "Delay: Off",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Melody: Interval",
+   "tip": "Melody: Penta",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Gates: Picus II",
+   "tip": "Gates: Picus",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Range: 2 oct",
+   "tip": "Degree: Off",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "LFO: Free",
+   "tip": "Delay: Off",
    "about": ""
   },
   {
@@ -503,13 +503,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -585,17 +585,17 @@
   },
   {
    "id": 6,
-   "tip": "Gates: Picus I",
+   "tip": "Gates: Picus",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Range: 2 oct",
+   "tip": "Degree: Off",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "LFO: Free",
+   "tip": "Delay: Off",
    "about": ""
   },
   {
@@ -605,17 +605,17 @@
   },
   {
    "id": 10,
-   "tip": "Gates: Picus I",
+   "tip": "Gates: Picus",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Range: Ch I's",
+   "tip": "Degree: Off",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "LFO: Free",
+   "tip": "Delay: 2 steps",
    "about": ""
   },
   {
@@ -640,13 +640,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -717,42 +717,42 @@
  "source": [
   {
    "id": 5,
-   "tip": "Melody: Jack",
+   "tip": "Melody: V/Oct In",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Gates: Jack",
+   "tip": "Gates: Gate In",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Range: Off",
+   "tip": "Degree: Off",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "LFO: Free",
+   "tip": "Delay: Off",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Melody: Interval",
+   "tip": "Melody: Penta",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Gates: Picus II",
+   "tip": "Gates: Picus",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Range: 2 oct",
+   "tip": "Degree: Off",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "LFO: Free",
+   "tip": "Delay: Off",
    "about": ""
   },
   {
@@ -772,18 +772,18 @@
   },
   {
    "id": 51,
-   "tip": "Melody: Jack",
+   "tip": "Melody: V/Oct In",
    "about": "Push: next. Hold and turn: mode"
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -954,13 +954,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -1131,13 +1131,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -1308,13 +1308,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -1485,13 +1485,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -1662,13 +1662,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -1839,13 +1839,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -2016,13 +2016,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -2193,13 +2193,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -2370,13 +2370,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -2547,13 +2547,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -2724,13 +2724,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -2901,13 +2901,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -3078,13 +3078,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -3255,13 +3255,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -3412,18 +3412,18 @@
   },
   {
    "id": 51,
-   "tip": "Not used",
+   "tip": "Mode: Free",
    "about": "Push: next. Hold and turn: mode"
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -3594,13 +3594,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -3751,18 +3751,18 @@
   },
   {
    "id": 51,
-   "tip": "Not used",
+   "tip": "Mode: Free",
    "about": "Push: next. Hold and turn: mode"
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -3913,18 +3913,18 @@
   },
   {
    "id": 51,
-   "tip": "Not used",
+   "tip": "Mode: Free",
    "about": "Push: next. Hold and turn: mode"
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -4000,7 +4000,7 @@
   },
   {
    "id": 6,
-   "tip": "Ch I stage 2: Tri-Delay",
+   "tip": "Ch I stage 2: Echo",
    "about": ""
   },
   {
@@ -4040,7 +4040,7 @@
   },
   {
    "id": 17,
-   "tip": "Ch I stage 2: Tri-Delay on",
+   "tip": "Ch I stage 2: Echo on",
    "about": ""
   },
   {
@@ -4095,13 +4095,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -4177,7 +4177,7 @@
   },
   {
    "id": 6,
-   "tip": "Ch I stage 2: Tri-Delay",
+   "tip": "Ch I stage 2: Echo",
    "about": ""
   },
   {
@@ -4217,7 +4217,7 @@
   },
   {
    "id": 17,
-   "tip": "Ch I stage 2: Tri-Delay on",
+   "tip": "Ch I stage 2: Echo on",
    "about": ""
   },
   {
@@ -4272,13 +4272,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -4354,7 +4354,7 @@
   },
   {
    "id": 6,
-   "tip": "Ch I stage 2: Tri-Delay",
+   "tip": "Ch I stage 2: Echo",
    "about": ""
   },
   {
@@ -4394,7 +4394,7 @@
   },
   {
    "id": 17,
-   "tip": "Ch I stage 2: Tri-Delay on",
+   "tip": "Ch I stage 2: Echo on",
    "about": ""
   },
   {
@@ -4449,13 +4449,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -4531,7 +4531,7 @@
   },
   {
    "id": 6,
-   "tip": "Ch I stage 2: Tri-Delay",
+   "tip": "Ch I stage 2: Echo",
    "about": ""
   },
   {
@@ -4571,7 +4571,7 @@
   },
   {
    "id": 17,
-   "tip": "Ch I stage 2: Tri-Delay on",
+   "tip": "Ch I stage 2: Echo on",
    "about": ""
   },
   {
@@ -4621,18 +4621,18 @@
   },
   {
    "id": 51,
-   "tip": "Effects: Delay",
+   "tip": "Effects: Echo",
    "about": "Push: next. Hold and turn: mode"
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -4708,7 +4708,7 @@
   },
   {
    "id": 6,
-   "tip": "Ch I stage 2: Tri-Delay",
+   "tip": "Ch I stage 2: Echo",
    "about": ""
   },
   {
@@ -4748,7 +4748,7 @@
   },
   {
    "id": 17,
-   "tip": "Ch I stage 2: Tri-Delay on",
+   "tip": "Ch I stage 2: Echo on",
    "about": ""
   },
   {
@@ -4803,13 +4803,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -4885,7 +4885,7 @@
   },
   {
    "id": 6,
-   "tip": "Ch I stage 2: Tri-Delay",
+   "tip": "Ch I stage 2: Echo",
    "about": ""
   },
   {
@@ -4925,7 +4925,7 @@
   },
   {
    "id": 17,
-   "tip": "Ch I stage 2: Tri-Delay on",
+   "tip": "Ch I stage 2: Echo on",
    "about": ""
   },
   {
@@ -4980,13 +4980,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -5087,7 +5087,7 @@
   },
   {
    "id": 11,
-   "tip": "EXT stage 2: Tri-Delay",
+   "tip": "EXT stage 2: Echo",
    "about": ""
   },
   {
@@ -5127,7 +5127,7 @@
   },
   {
    "id": 22,
-   "tip": "EXT stage 2: Tri-Delay on",
+   "tip": "EXT stage 2: Echo on",
    "about": ""
   },
   {
@@ -5157,13 +5157,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -5244,7 +5244,7 @@
   },
   {
    "id": 7,
-   "tip": "Ch I stage 3: Tri-Delay",
+   "tip": "Ch I stage 3: Echo",
    "about": ""
   },
   {
@@ -5284,7 +5284,7 @@
   },
   {
    "id": 18,
-   "tip": "Ch I stage 3: Tri-Delay on",
+   "tip": "Ch I stage 3: Echo on",
    "about": ""
   },
   {
@@ -5334,13 +5334,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -5416,7 +5416,7 @@
   },
   {
    "id": 6,
-   "tip": "Ch I stage 2: Tri-Delay",
+   "tip": "Ch I stage 2: Echo",
    "about": ""
   },
   {
@@ -5456,7 +5456,7 @@
   },
   {
    "id": 17,
-   "tip": "Ch I stage 2: Tri-Delay on",
+   "tip": "Ch I stage 2: Echo on",
    "about": ""
   },
   {
@@ -5511,13 +5511,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -5608,7 +5608,7 @@
   },
   {
    "id": 9,
-   "tip": "Ch II stage 2: Tri-Delay",
+   "tip": "Ch II stage 2: Echo",
    "about": ""
   },
   {
@@ -5648,7 +5648,7 @@
   },
   {
    "id": 20,
-   "tip": "Ch II stage 2: Tri-Delay on",
+   "tip": "Ch II stage 2: Echo on",
    "about": ""
   },
   {
@@ -5688,13 +5688,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -5765,7 +5765,7 @@
  "fx-recipe-bass-grit": [
   {
    "id": 5,
-   "tip": "Ch I stage 1: Tri-Delay",
+   "tip": "Ch I stage 1: Echo",
    "about": ""
   },
   {
@@ -5805,7 +5805,7 @@
   },
   {
    "id": 16,
-   "tip": "Ch I stage 1: Tri-Delay on",
+   "tip": "Ch I stage 1: Echo on",
    "about": ""
   },
   {
@@ -5860,18 +5860,18 @@
   },
   {
    "id": 51,
-   "tip": "Effects: Delay",
+   "tip": "Effects: Echo",
    "about": "Push: next. Hold and turn: mode"
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -5952,7 +5952,7 @@
   },
   {
    "id": 7,
-   "tip": "Ch I stage 3: Tri-Delay",
+   "tip": "Ch I stage 3: Echo",
    "about": ""
   },
   {
@@ -5992,7 +5992,7 @@
   },
   {
    "id": 18,
-   "tip": "Ch I stage 3: Tri-Delay on",
+   "tip": "Ch I stage 3: Echo on",
    "about": ""
   },
   {
@@ -6042,13 +6042,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -6124,7 +6124,7 @@
   },
   {
    "id": 6,
-   "tip": "Ch I stage 2: Tri-Delay",
+   "tip": "Ch I stage 2: Echo",
    "about": ""
   },
   {
@@ -6139,7 +6139,7 @@
   },
   {
    "id": 9,
-   "tip": "Ch II stage 2: Tri-Delay",
+   "tip": "Ch II stage 2: Echo",
    "about": ""
   },
   {
@@ -6164,7 +6164,7 @@
   },
   {
    "id": 17,
-   "tip": "Ch I stage 2: Tri-Delay on",
+   "tip": "Ch I stage 2: Echo on",
    "about": ""
   },
   {
@@ -6179,7 +6179,7 @@
   },
   {
    "id": 20,
-   "tip": "Ch II stage 2: Tri-Delay on",
+   "tip": "Ch II stage 2: Echo on",
    "about": ""
   },
   {
@@ -6219,13 +6219,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -6316,7 +6316,7 @@
   },
   {
    "id": 9,
-   "tip": "Ch II stage 2: Tri-Delay",
+   "tip": "Ch II stage 2: Echo",
    "about": ""
   },
   {
@@ -6356,7 +6356,7 @@
   },
   {
    "id": 20,
-   "tip": "Ch II stage 2: Tri-Delay on",
+   "tip": "Ch II stage 2: Echo on",
    "about": ""
   },
   {
@@ -6396,13 +6396,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -6478,7 +6478,7 @@
   },
   {
    "id": 6,
-   "tip": "Ch I stage 2: Tri-Delay",
+   "tip": "Ch I stage 2: Echo",
    "about": ""
   },
   {
@@ -6518,7 +6518,7 @@
   },
   {
    "id": 17,
-   "tip": "Ch I stage 2: Tri-Delay on",
+   "tip": "Ch I stage 2: Echo on",
    "about": ""
   },
   {
@@ -6573,13 +6573,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -6750,13 +6750,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -6927,13 +6927,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -7104,13 +7104,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -7281,13 +7281,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -7458,13 +7458,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -7635,13 +7635,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -7812,13 +7812,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -7989,13 +7989,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -8166,13 +8166,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -8343,13 +8343,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -8520,13 +8520,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -8697,13 +8697,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -8874,13 +8874,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -9051,13 +9051,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -9228,13 +9228,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -9405,13 +9405,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -9582,13 +9582,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -9759,13 +9759,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -9936,13 +9936,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -10113,13 +10113,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -10290,13 +10290,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -10467,13 +10467,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -10644,13 +10644,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -10821,13 +10821,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -10998,13 +10998,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -11175,13 +11175,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -11267,7 +11267,7 @@
   },
   {
    "id": 8,
-   "tip": "Level: 70%",
+   "tip": "Level: 50%",
    "about": ""
   },
   {
@@ -11322,18 +11322,18 @@
   },
   {
    "id": 51,
-   "tip": "Not used",
+   "tip": "Turn: back to Chain",
    "about": "Push: next. Hold and turn: mode"
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -11419,7 +11419,7 @@
   },
   {
    "id": 8,
-   "tip": "Level: 70%",
+   "tip": "Level: 50%",
    "about": ""
   },
   {
@@ -11474,18 +11474,18 @@
   },
   {
    "id": 51,
-   "tip": "Not used",
+   "tip": "Turn: back to Chain",
    "about": "Push: next. Hold and turn: mode"
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -11571,7 +11571,7 @@
   },
   {
    "id": 8,
-   "tip": "Level: 70%",
+   "tip": "Level: 50%",
    "about": ""
   },
   {
@@ -11626,18 +11626,18 @@
   },
   {
    "id": 51,
-   "tip": "Not used",
+   "tip": "Turn: back to Chain",
    "about": "Push: next. Hold and turn: mode"
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -11723,7 +11723,7 @@
   },
   {
    "id": 8,
-   "tip": "Level: 70%",
+   "tip": "Level: 50%",
    "about": ""
   },
   {
@@ -11778,18 +11778,18 @@
   },
   {
    "id": 51,
-   "tip": "Not used",
+   "tip": "Turn: back to Chain",
    "about": "Push: next. Hold and turn: mode"
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -11875,7 +11875,7 @@
   },
   {
    "id": 8,
-   "tip": "Level: 70%",
+   "tip": "Level: 50%",
    "about": ""
   },
   {
@@ -11930,18 +11930,18 @@
   },
   {
    "id": 51,
-   "tip": "Not used",
+   "tip": "Turn: back to Chain",
    "about": "Push: next. Hold and turn: mode"
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -12027,7 +12027,7 @@
   },
   {
    "id": 8,
-   "tip": "Level: 70%",
+   "tip": "Level: 50%",
    "about": ""
   },
   {
@@ -12082,18 +12082,18 @@
   },
   {
    "id": 51,
-   "tip": "Not used",
+   "tip": "Turn: back to Chain",
    "about": "Push: next. Hold and turn: mode"
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -12179,7 +12179,7 @@
   },
   {
    "id": 8,
-   "tip": "Level: 70%",
+   "tip": "Level: 50%",
    "about": ""
   },
   {
@@ -12234,18 +12234,18 @@
   },
   {
    "id": 51,
-   "tip": "Not used",
+   "tip": "Turn: back to Chain",
    "about": "Push: next. Hold and turn: mode"
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -12331,7 +12331,7 @@
   },
   {
    "id": 8,
-   "tip": "Level: 70%",
+   "tip": "Level: 50%",
    "about": ""
   },
   {
@@ -12386,18 +12386,18 @@
   },
   {
    "id": 51,
-   "tip": "Not used",
+   "tip": "Turn: back to Chain",
    "about": "Push: next. Hold and turn: mode"
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -12483,7 +12483,7 @@
   },
   {
    "id": 8,
-   "tip": "Level: 70%",
+   "tip": "Level: 50%",
    "about": ""
   },
   {
@@ -12538,18 +12538,18 @@
   },
   {
    "id": 51,
-   "tip": "Not used",
+   "tip": "Turn: back to Chain",
    "about": "Push: next. Hold and turn: mode"
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -12635,7 +12635,7 @@
   },
   {
    "id": 8,
-   "tip": "Level: 70%",
+   "tip": "Level: 50%",
    "about": ""
   },
   {
@@ -12690,18 +12690,18 @@
   },
   {
    "id": 51,
-   "tip": "Not used",
+   "tip": "Turn: back to Chain",
    "about": "Push: next. Hold and turn: mode"
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -12787,7 +12787,7 @@
   },
   {
    "id": 8,
-   "tip": "Level: 70%",
+   "tip": "Level: 50%",
    "about": ""
   },
   {
@@ -12842,18 +12842,18 @@
   },
   {
    "id": 51,
-   "tip": "Not used",
+   "tip": "Turn: back to Chain",
    "about": "Push: next. Hold and turn: mode"
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -12939,7 +12939,7 @@
   },
   {
    "id": 8,
-   "tip": "Level: 70%",
+   "tip": "Level: 50%",
    "about": ""
   },
   {
@@ -12994,18 +12994,18 @@
   },
   {
    "id": 51,
-   "tip": "Not used",
+   "tip": "Turn: back to Chain",
    "about": "Push: next. Hold and turn: mode"
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -13100,6 +13100,11 @@
    "about": ""
   },
   {
+   "id": 11,
+   "tip": "Level: 60%",
+   "about": ""
+  },
+  {
    "id": 12,
    "tip": "Mix: Wet",
    "about": ""
@@ -13130,6 +13135,11 @@
    "about": ""
   },
   {
+   "id": 22,
+   "tip": "Level: none",
+   "about": ""
+  },
+  {
    "id": 23,
    "tip": "Mix: none",
    "about": ""
@@ -13151,18 +13161,18 @@
   },
   {
    "id": 51,
-   "tip": "Not used",
+   "tip": "Turn: back to Chain",
    "about": "Push: next. Hold and turn: mode"
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -13257,6 +13267,11 @@
    "about": ""
   },
   {
+   "id": 11,
+   "tip": "Level: 60%",
+   "about": ""
+  },
+  {
    "id": 12,
    "tip": "Mix: Wet",
    "about": ""
@@ -13287,6 +13302,11 @@
    "about": ""
   },
   {
+   "id": 22,
+   "tip": "Level: none",
+   "about": ""
+  },
+  {
    "id": 23,
    "tip": "Mix: none",
    "about": ""
@@ -13308,18 +13328,18 @@
   },
   {
    "id": 51,
-   "tip": "Not used",
+   "tip": "Turn: back to Chain",
    "about": "Push: next. Hold and turn: mode"
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -13414,6 +13434,11 @@
    "about": ""
   },
   {
+   "id": 11,
+   "tip": "Level: 60%",
+   "about": ""
+  },
+  {
    "id": 12,
    "tip": "Mix: Wet",
    "about": ""
@@ -13444,6 +13469,11 @@
    "about": ""
   },
   {
+   "id": 22,
+   "tip": "Level: none",
+   "about": ""
+  },
+  {
    "id": 23,
    "tip": "Mix: none",
    "about": ""
@@ -13465,18 +13495,18 @@
   },
   {
    "id": 51,
-   "tip": "Not used",
+   "tip": "Turn: back to Chain",
    "about": "Push: next. Hold and turn: mode"
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -13571,6 +13601,11 @@
    "about": ""
   },
   {
+   "id": 11,
+   "tip": "Level: 60%",
+   "about": ""
+  },
+  {
    "id": 12,
    "tip": "Mix: Wet",
    "about": ""
@@ -13601,6 +13636,11 @@
    "about": ""
   },
   {
+   "id": 22,
+   "tip": "Level: none",
+   "about": ""
+  },
+  {
    "id": 23,
    "tip": "Mix: none",
    "about": ""
@@ -13622,18 +13662,18 @@
   },
   {
    "id": 51,
-   "tip": "Not used",
+   "tip": "Turn: back to Chain",
    "about": "Push: next. Hold and turn: mode"
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -13728,6 +13768,11 @@
    "about": ""
   },
   {
+   "id": 11,
+   "tip": "Level: 60%",
+   "about": ""
+  },
+  {
    "id": 12,
    "tip": "Mix: Wet",
    "about": ""
@@ -13758,6 +13803,11 @@
    "about": ""
   },
   {
+   "id": 22,
+   "tip": "Level: none",
+   "about": ""
+  },
+  {
    "id": 23,
    "tip": "Mix: none",
    "about": ""
@@ -13779,18 +13829,18 @@
   },
   {
    "id": 51,
-   "tip": "Not used",
+   "tip": "Turn: back to Chain",
    "about": "Push: next. Hold and turn: mode"
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -13885,6 +13935,11 @@
    "about": ""
   },
   {
+   "id": 11,
+   "tip": "Level: 60%",
+   "about": ""
+  },
+  {
    "id": 12,
    "tip": "Mix: Wet",
    "about": ""
@@ -13915,6 +13970,11 @@
    "about": ""
   },
   {
+   "id": 22,
+   "tip": "Level: none",
+   "about": ""
+  },
+  {
    "id": 23,
    "tip": "Mix: none",
    "about": ""
@@ -13936,18 +13996,18 @@
   },
   {
    "id": 51,
-   "tip": "Not used",
+   "tip": "Turn: back to Chain",
    "about": "Push: next. Hold and turn: mode"
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -14042,6 +14102,11 @@
    "about": ""
   },
   {
+   "id": 11,
+   "tip": "Level: 60%",
+   "about": ""
+  },
+  {
    "id": 12,
    "tip": "Mix: Wet",
    "about": ""
@@ -14072,6 +14137,11 @@
    "about": ""
   },
   {
+   "id": 22,
+   "tip": "Level: none",
+   "about": ""
+  },
+  {
    "id": 23,
    "tip": "Mix: none",
    "about": ""
@@ -14093,18 +14163,18 @@
   },
   {
    "id": 51,
-   "tip": "Not used",
+   "tip": "Turn: back to Chain",
    "about": "Push: next. Hold and turn: mode"
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -14275,13 +14345,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -14382,7 +14452,7 @@
   },
   {
    "id": 16,
-   "tip": "Model mod: none",
+   "tip": "Model slideshow: off",
    "about": ""
   },
   {
@@ -14432,13 +14502,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -14539,7 +14609,7 @@
   },
   {
    "id": 16,
-   "tip": "Model mod: none",
+   "tip": "Model slideshow: off",
    "about": ""
   },
   {
@@ -14589,13 +14659,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -14696,7 +14766,7 @@
   },
   {
    "id": 16,
-   "tip": "Model mod: none",
+   "tip": "Model slideshow: off",
    "about": ""
   },
   {
@@ -14746,13 +14816,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -14853,7 +14923,7 @@
   },
   {
    "id": 16,
-   "tip": "Model mod: none",
+   "tip": "Model slideshow: off",
    "about": ""
   },
   {
@@ -14903,13 +14973,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -15020,7 +15090,7 @@
   },
   {
    "id": 16,
-   "tip": "Model mod: none",
+   "tip": "Model slideshow: off",
    "about": ""
   },
   {
@@ -15080,13 +15150,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -15197,7 +15267,7 @@
   },
   {
    "id": 16,
-   "tip": "Model mod: none",
+   "tip": "Model slideshow: off",
    "about": ""
   },
   {
@@ -15257,13 +15327,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -15369,7 +15439,7 @@
   },
   {
    "id": 16,
-   "tip": "Model mod: none",
+   "tip": "Model slideshow: off",
    "about": ""
   },
   {
@@ -15424,13 +15494,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -15536,7 +15606,7 @@
   },
   {
    "id": 16,
-   "tip": "Model mod: none",
+   "tip": "Model slideshow: off",
    "about": ""
   },
   {
@@ -15591,13 +15661,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -15693,7 +15763,7 @@
   },
   {
    "id": 16,
-   "tip": "Model mod: none",
+   "tip": "Model slideshow: off",
    "about": ""
   },
   {
@@ -15738,13 +15808,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -15840,7 +15910,7 @@
   },
   {
    "id": 16,
-   "tip": "Model mod: none",
+   "tip": "Model slideshow: off",
    "about": ""
   },
   {
@@ -15885,13 +15955,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -15967,7 +16037,7 @@
   },
   {
    "id": 16,
-   "tip": "Model mod: none",
+   "tip": "Model slideshow: off",
    "about": ""
   },
   {
@@ -15992,13 +16062,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -16074,7 +16144,7 @@
   },
   {
    "id": 16,
-   "tip": "Model mod: none",
+   "tip": "Model slideshow: off",
    "about": ""
   },
   {
@@ -16099,13 +16169,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -16181,7 +16251,7 @@
   },
   {
    "id": 16,
-   "tip": "Model mod: none",
+   "tip": "Model slideshow: off",
    "about": ""
   },
   {
@@ -16206,13 +16276,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -16283,12 +16353,12 @@
  "view-fx-2": [
   {
    "id": 5,
-   "tip": "Model: Delay",
+   "tip": "Model: Echo",
    "about": ""
   },
   {
    "id": 16,
-   "tip": "Model mod: none",
+   "tip": "Model slideshow: off",
    "about": ""
   },
   {
@@ -16313,13 +16383,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -16395,7 +16465,7 @@
   },
   {
    "id": 16,
-   "tip": "Model mod: none",
+   "tip": "Model slideshow: off",
    "about": ""
   },
   {
@@ -16420,13 +16490,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -16502,7 +16572,7 @@
   },
   {
    "id": 16,
-   "tip": "Model mod: none",
+   "tip": "Model slideshow: off",
    "about": ""
   },
   {
@@ -16527,13 +16597,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -16609,7 +16679,7 @@
   },
   {
    "id": 16,
-   "tip": "Model mod: none",
+   "tip": "Model slideshow: off",
    "about": ""
   },
   {
@@ -16634,13 +16704,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -16716,7 +16786,7 @@
   },
   {
    "id": 16,
-   "tip": "Model mod: none",
+   "tip": "Model slideshow: off",
    "about": ""
   },
   {
@@ -16741,13 +16811,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -16823,7 +16893,7 @@
   },
   {
    "id": 16,
-   "tip": "Model mod: none",
+   "tip": "Model slideshow: off",
    "about": ""
   },
   {
@@ -16848,13 +16918,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -17025,13 +17095,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -17117,7 +17187,7 @@
   },
   {
    "id": 8,
-   "tip": "Goes to: Ch I",
+   "tip": "Goes to: Mix",
    "about": ""
   },
   {
@@ -17182,13 +17252,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -17334,13 +17404,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -17431,13 +17501,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -17583,13 +17653,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -17725,13 +17795,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -17867,13 +17937,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -18014,13 +18084,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -18191,13 +18261,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -18368,13 +18438,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -18545,13 +18615,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -18722,13 +18792,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -18899,13 +18969,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -19076,13 +19146,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -19253,13 +19323,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -19350,13 +19420,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -19437,12 +19507,7 @@
   },
   {
    "id": 7,
-   "tip": "Degree: Off",
-   "about": ""
-  },
-  {
-   "id": 8,
-   "tip": "Delay: Off",
+   "tip": "Range: 2 oct",
    "about": ""
   },
   {
@@ -19457,12 +19522,7 @@
   },
   {
    "id": 11,
-   "tip": "Degree: Off",
-   "about": ""
-  },
-  {
-   "id": 12,
-   "tip": "Delay: Off",
+   "tip": "Range: Off",
    "about": ""
   },
   {
@@ -19487,13 +19547,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -19579,7 +19639,7 @@
   },
   {
    "id": 8,
-   "tip": "Tuning: Equal",
+   "tip": "Root: Key",
    "about": ""
   },
   {
@@ -19599,7 +19659,7 @@
   },
   {
    "id": 12,
-   "tip": "Tuning: Equal",
+   "tip": "Root: Key",
    "about": ""
   },
   {
@@ -19624,13 +19684,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -19801,13 +19861,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -19883,12 +19943,12 @@
   },
   {
    "id": 9,
-   "tip": "Key: Auto D# / Cm, Minor 12-bar",
+   "tip": "Steps a chord: 4",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Steps: 4",
+   "tip": "Steps: Eb / Cm",
    "about": ""
   },
   {
@@ -19953,13 +20013,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -20130,13 +20190,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -20227,12 +20287,12 @@
   },
   {
    "id": 9,
-   "tip": "Key: Auto D# / Cm, ii bII7 I",
+   "tip": "Steps a chord: 4",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Steps: 4",
+   "tip": "Steps: Eb / Cm, ii bII7 I",
    "about": ""
   },
   {
@@ -20297,13 +20357,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -20374,7 +20434,7 @@
  "chord-long-progression": [
   {
    "id": 5,
-   "tip": "Chord root: C#",
+   "tip": "Chord root: Db",
    "about": ""
   },
   {
@@ -20384,7 +20444,7 @@
   },
   {
    "id": 7,
-   "tip": "Chord root: F#",
+   "tip": "Chord root: Gb",
    "about": ""
   },
   {
@@ -20394,7 +20454,7 @@
   },
   {
    "id": 9,
-   "tip": "Chord root: G#",
+   "tip": "Chord root: Ab",
    "about": ""
   },
   {
@@ -20404,7 +20464,7 @@
   },
   {
    "id": 11,
-   "tip": "Chord root: A#",
+   "tip": "Chord root: Bb",
    "about": ""
   },
   {
@@ -20474,13 +20534,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -20571,12 +20631,12 @@
   },
   {
    "id": 9,
-   "tip": "Key: Auto C# / A#m, I IV V vi",
+   "tip": "Steps a chord: 4",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Steps: 4",
+   "tip": "Steps: Db / Bbm, I IV V vi",
    "about": ""
   },
   {
@@ -20641,13 +20701,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -20738,12 +20798,12 @@
   },
   {
    "id": 9,
-   "tip": "Key: Auto C# / A#m",
+   "tip": "Steps a chord: 4",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Steps: 4",
+   "tip": "Steps: Db / Bbm",
    "about": ""
   },
   {
@@ -20808,13 +20868,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -20890,12 +20950,12 @@
   },
   {
    "id": 9,
-   "tip": "Key: Auto G# / Fm",
+   "tip": "Steps a chord: 4",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Steps: 4",
+   "tip": "Steps: Ab / Fm",
    "about": ""
   },
   {
@@ -20960,13 +21020,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -21042,12 +21102,12 @@
   },
   {
    "id": 9,
-   "tip": "Key: Auto G# / Fm",
+   "tip": "Steps a chord: 4",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Steps: 4",
+   "tip": "Steps: Ab / Fm",
    "about": ""
   },
   {
@@ -21112,13 +21172,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -21194,12 +21254,12 @@
   },
   {
    "id": 9,
-   "tip": "Key: Auto G# / Fm",
+   "tip": "Steps a chord: 4",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Steps: 4",
+   "tip": "Steps: Ab / Fm",
    "about": ""
   },
   {
@@ -21264,13 +21324,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -21346,12 +21406,12 @@
   },
   {
    "id": 9,
-   "tip": "Key: Auto G# / Fm",
+   "tip": "Steps a chord: 4",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Steps: 4",
+   "tip": "Steps: Ab / Fm",
    "about": ""
   },
   {
@@ -21416,13 +21476,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -21513,12 +21573,12 @@
   },
   {
    "id": 9,
-   "tip": "Key: Auto G# / Fm",
+   "tip": "Steps a chord: 4",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Steps: 4",
+   "tip": "Steps: Ab / Fm",
    "about": ""
   },
   {
@@ -21583,13 +21643,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -21680,12 +21740,12 @@
   },
   {
    "id": 9,
-   "tip": "Key: Auto G# / Fm",
+   "tip": "Steps a chord: 4",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Steps: 4",
+   "tip": "Steps: Ab / Fm",
    "about": ""
   },
   {
@@ -21750,13 +21810,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -21847,12 +21907,12 @@
   },
   {
    "id": 9,
-   "tip": "Key: Auto G# / Fm",
+   "tip": "Steps a chord: 4",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Steps: 4",
+   "tip": "Steps: Ab / Fm",
    "about": ""
   },
   {
@@ -21917,13 +21977,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -21994,7 +22054,7 @@
  "chord-progression-pages": [
   {
    "id": 5,
-   "tip": "Chord root: D#",
+   "tip": "Chord root: Eb",
    "about": ""
   },
   {
@@ -22004,7 +22064,7 @@
   },
   {
    "id": 7,
-   "tip": "Chord root: G#",
+   "tip": "Chord root: Ab",
    "about": ""
   },
   {
@@ -22014,7 +22074,7 @@
   },
   {
    "id": 9,
-   "tip": "Chord root: D#",
+   "tip": "Chord root: Eb",
    "about": ""
   },
   {
@@ -22024,7 +22084,7 @@
   },
   {
    "id": 11,
-   "tip": "Chord root: G#",
+   "tip": "Chord root: Ab",
    "about": ""
   },
   {
@@ -22094,13 +22154,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -22271,13 +22331,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -22448,13 +22508,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -22625,13 +22685,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -22802,13 +22862,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -22979,13 +23039,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -23156,13 +23216,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -23333,13 +23393,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -23510,13 +23570,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -23687,13 +23747,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -23864,13 +23924,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -24026,18 +24086,18 @@
   },
   {
    "id": 51,
-   "tip": "F  C: G  D#",
+   "tip": "F  C: G  Eb",
    "about": "Push: next. Hold and turn: mode"
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -24128,18 +24188,18 @@
   },
   {
    "id": 51,
-   "tip": "F  C: G  D#",
+   "tip": "F  C: G  Eb",
    "about": "Push: next. Hold and turn: mode"
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -24310,13 +24370,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -24487,13 +24547,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -24664,13 +24724,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -24841,13 +24901,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -25018,13 +25078,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -25195,13 +25255,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -25372,13 +25432,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -25549,13 +25609,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -25726,13 +25786,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -25903,13 +25963,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -26080,13 +26140,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -26257,13 +26317,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -26434,13 +26494,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -26611,13 +26671,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -26788,13 +26848,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -26965,13 +27025,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -27142,13 +27202,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -27319,13 +27379,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -27496,13 +27556,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -27673,13 +27733,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -27850,13 +27910,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -28027,13 +28087,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -28204,13 +28264,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -28278,20 +28338,20 @@
    "about": ""
   }
  ],
- "fx-dusk-wash": [
+ "fx-dusk": [
   {
    "id": 5,
-   "tip": "Size: 208 ms",
+   "tip": "Size: 400 ms",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Density: 48 /s",
+   "tip": "Density: x4.0",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Reach: 315 ms",
+   "tip": "Position: 80%",
    "about": ""
   },
   {
@@ -28306,7 +28366,7 @@
   },
   {
    "id": 10,
-   "tip": "Dust: Clean",
+   "tip": "Age: 25%",
    "about": ""
   },
   {
@@ -28331,7 +28391,7 @@
   },
   {
    "id": 18,
-   "tip": "Reach: none",
+   "tip": "Position: none",
    "about": ""
   },
   {
@@ -28376,549 +28436,18 @@
   },
   {
    "id": 51,
-   "tip": "Mode: Wash",
+   "tip": "Turn: back to Chain",
    "about": "Push: next. Hold and turn: mode"
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
-  },
-  {
-   "id": 72,
-   "tip": "ENV: envelopes",
-   "about": ""
-  },
-  {
-   "id": 73,
-   "tip": "LFO",
-   "about": ""
-  },
-  {
-   "id": 74,
-   "tip": "SOURCE: what plays",
-   "about": ""
-  },
-  {
-   "id": 75,
-   "tip": "QUANT: quantizer",
-   "about": ""
-  },
-  {
-   "id": 76,
-   "tip": "FX: effects",
-   "about": ""
-  },
-  {
-   "id": 77,
-   "tip": "MIXER",
-   "about": ""
-  },
-  {
-   "id": 87,
-   "tip": "MOD: EXT, FM and MOD in",
-   "about": ""
-  },
-  {
-   "id": 88,
-   "tip": "CLOCK",
-   "about": ""
-  },
-  {
-   "id": 89,
-   "tip": "MELODY",
-   "about": ""
-  },
-  {
-   "id": 90,
-   "tip": "CHORD: progression",
-   "about": ""
-  },
-  {
-   "id": 91,
-   "tip": "RHYTHM",
-   "about": ""
-  },
-  {
-   "id": 93,
-   "tip": "VIEW: visualizer",
-   "about": ""
-  },
-  {
-   "id": 94,
-   "tip": "SONG",
-   "about": ""
-  }
- ],
- "fx-dusk-grain": [
-  {
-   "id": 5,
-   "tip": "Size: 208 ms",
-   "about": ""
-  },
-  {
-   "id": 6,
-   "tip": "Density: 48 /s",
-   "about": ""
-  },
-  {
-   "id": 7,
-   "tip": "Reach: 315 ms",
-   "about": ""
-  },
-  {
-   "id": 8,
-   "tip": "Spread: 30%",
-   "about": ""
-  },
-  {
-   "id": 9,
-   "tip": "Feedback: 40%",
-   "about": ""
-  },
-  {
-   "id": 10,
-   "tip": "Dust: Clean",
-   "about": ""
-  },
-  {
-   "id": 11,
-   "tip": "Space: 2.3 s",
-   "about": ""
-  },
-  {
-   "id": 12,
-   "tip": "Mix: 35%",
-   "about": ""
-  },
-  {
-   "id": 16,
-   "tip": "Size: none",
-   "about": ""
-  },
-  {
-   "id": 17,
-   "tip": "Density: none",
-   "about": ""
-  },
-  {
-   "id": 18,
-   "tip": "Reach: none",
-   "about": ""
-  },
-  {
-   "id": 19,
-   "tip": "Spread: none",
-   "about": ""
-  },
-  {
-   "id": 20,
-   "tip": "Freeze: off",
-   "about": ""
-  },
-  {
-   "id": 21,
-   "tip": "Reverse: off",
-   "about": ""
-  },
-  {
-   "id": 22,
-   "tip": "Space: none",
-   "about": ""
-  },
-  {
-   "id": 23,
-   "tip": "Mix: none",
-   "about": ""
-  },
-  {
-   "id": 26,
-   "tip": "Run / stop",
-   "about": ""
-  },
-  {
-   "id": 29,
-   "tip": "Channel I / II",
-   "about": ""
-  },
-  {
-   "id": 49,
-   "tip": "MEMORY: save and load",
-   "about": ""
-  },
-  {
-   "id": 51,
-   "tip": "Mode: Grain",
-   "about": "Push: next. Hold and turn: mode"
-  },
-  {
-   "id": 70,
-   "tip": "VOICES: tuning",
-   "about": ""
-  },
-  {
-   "id": 71,
-   "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
-  },
-  {
-   "id": 72,
-   "tip": "ENV: envelopes",
-   "about": ""
-  },
-  {
-   "id": 73,
-   "tip": "LFO",
-   "about": ""
-  },
-  {
-   "id": 74,
-   "tip": "SOURCE: what plays",
-   "about": ""
-  },
-  {
-   "id": 75,
-   "tip": "QUANT: quantizer",
-   "about": ""
-  },
-  {
-   "id": 76,
-   "tip": "FX: effects",
-   "about": ""
-  },
-  {
-   "id": 77,
-   "tip": "MIXER",
-   "about": ""
-  },
-  {
-   "id": 87,
-   "tip": "MOD: EXT, FM and MOD in",
-   "about": ""
-  },
-  {
-   "id": 88,
-   "tip": "CLOCK",
-   "about": ""
-  },
-  {
-   "id": 89,
-   "tip": "MELODY",
-   "about": ""
-  },
-  {
-   "id": 90,
-   "tip": "CHORD: progression",
-   "about": ""
-  },
-  {
-   "id": 91,
-   "tip": "RHYTHM",
-   "about": ""
-  },
-  {
-   "id": 93,
-   "tip": "VIEW: visualizer",
-   "about": ""
-  },
-  {
-   "id": 94,
-   "tip": "SONG",
-   "about": ""
-  }
- ],
- "fx-dusk-hold": [
-  {
-   "id": 5,
-   "tip": "Size: 208 ms",
-   "about": ""
-  },
-  {
-   "id": 6,
-   "tip": "Density: 48 /s",
-   "about": ""
-  },
-  {
-   "id": 7,
-   "tip": "Reach: 315 ms",
-   "about": ""
-  },
-  {
-   "id": 8,
-   "tip": "Spread: 30%",
-   "about": ""
-  },
-  {
-   "id": 9,
-   "tip": "Feedback: 40%",
-   "about": ""
-  },
-  {
-   "id": 10,
-   "tip": "Dust: Clean",
-   "about": ""
-  },
-  {
-   "id": 11,
-   "tip": "Space: 2.3 s",
-   "about": ""
-  },
-  {
-   "id": 12,
-   "tip": "Mix: 35%",
-   "about": ""
-  },
-  {
-   "id": 16,
-   "tip": "Size: none",
-   "about": ""
-  },
-  {
-   "id": 17,
-   "tip": "Density: none",
-   "about": ""
-  },
-  {
-   "id": 18,
-   "tip": "Reach: none",
-   "about": ""
-  },
-  {
-   "id": 19,
-   "tip": "Spread: none",
-   "about": ""
-  },
-  {
-   "id": 20,
-   "tip": "Freeze: off",
-   "about": ""
-  },
-  {
-   "id": 21,
-   "tip": "Reverse: off",
-   "about": ""
-  },
-  {
-   "id": 22,
-   "tip": "Space: none",
-   "about": ""
-  },
-  {
-   "id": 23,
-   "tip": "Mix: none",
-   "about": ""
-  },
-  {
-   "id": 26,
-   "tip": "Run / stop",
-   "about": ""
-  },
-  {
-   "id": 29,
-   "tip": "Channel I / II",
-   "about": ""
-  },
-  {
-   "id": 49,
-   "tip": "MEMORY: save and load",
-   "about": ""
-  },
-  {
-   "id": 51,
-   "tip": "Mode: Hold",
-   "about": "Push: next. Hold and turn: mode"
-  },
-  {
-   "id": 70,
-   "tip": "VOICES: tuning",
-   "about": ""
-  },
-  {
-   "id": 71,
-   "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
-  },
-  {
-   "id": 72,
-   "tip": "ENV: envelopes",
-   "about": ""
-  },
-  {
-   "id": 73,
-   "tip": "LFO",
-   "about": ""
-  },
-  {
-   "id": 74,
-   "tip": "SOURCE: what plays",
-   "about": ""
-  },
-  {
-   "id": 75,
-   "tip": "QUANT: quantizer",
-   "about": ""
-  },
-  {
-   "id": 76,
-   "tip": "FX: effects",
-   "about": ""
-  },
-  {
-   "id": 77,
-   "tip": "MIXER",
-   "about": ""
-  },
-  {
-   "id": 87,
-   "tip": "MOD: EXT, FM and MOD in",
-   "about": ""
-  },
-  {
-   "id": 88,
-   "tip": "CLOCK",
-   "about": ""
-  },
-  {
-   "id": 89,
-   "tip": "MELODY",
-   "about": ""
-  },
-  {
-   "id": 90,
-   "tip": "CHORD: progression",
-   "about": ""
-  },
-  {
-   "id": 91,
-   "tip": "RHYTHM",
-   "about": ""
-  },
-  {
-   "id": 93,
-   "tip": "VIEW: visualizer",
-   "about": ""
-  },
-  {
-   "id": 94,
-   "tip": "SONG",
-   "about": ""
-  }
- ],
- "fx-dusk-shimmer": [
-  {
-   "id": 5,
-   "tip": "Size: 208 ms",
-   "about": ""
-  },
-  {
-   "id": 6,
-   "tip": "Density: 48 /s",
-   "about": ""
-  },
-  {
-   "id": 7,
-   "tip": "Reach: 315 ms",
-   "about": ""
-  },
-  {
-   "id": 8,
-   "tip": "Spread: 30%",
-   "about": ""
-  },
-  {
-   "id": 9,
-   "tip": "Feedback: 40%",
-   "about": ""
-  },
-  {
-   "id": 10,
-   "tip": "Dust: Clean",
-   "about": ""
-  },
-  {
-   "id": 11,
-   "tip": "Space: 2.3 s",
-   "about": ""
-  },
-  {
-   "id": 12,
-   "tip": "Mix: 35%",
-   "about": ""
-  },
-  {
-   "id": 16,
-   "tip": "Size: none",
-   "about": ""
-  },
-  {
-   "id": 17,
-   "tip": "Density: none",
-   "about": ""
-  },
-  {
-   "id": 18,
-   "tip": "Reach: none",
-   "about": ""
-  },
-  {
-   "id": 19,
-   "tip": "Spread: none",
-   "about": ""
-  },
-  {
-   "id": 20,
-   "tip": "Freeze: off",
-   "about": ""
-  },
-  {
-   "id": 21,
-   "tip": "Reverse: off",
-   "about": ""
-  },
-  {
-   "id": 22,
-   "tip": "Space: none",
-   "about": ""
-  },
-  {
-   "id": 23,
-   "tip": "Mix: none",
-   "about": ""
-  },
-  {
-   "id": 26,
-   "tip": "Run / stop",
-   "about": ""
-  },
-  {
-   "id": 29,
-   "tip": "Channel I / II",
-   "about": ""
-  },
-  {
-   "id": 49,
-   "tip": "MEMORY: save and load",
-   "about": ""
-  },
-  {
-   "id": 51,
-   "tip": "Mode: Shimmer",
-   "about": "Push: next. Hold and turn: mode"
-  },
-  {
-   "id": 70,
-   "tip": "VOICES: tuning",
-   "about": ""
-  },
-  {
-   "id": 71,
-   "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -28994,7 +28523,7 @@
   },
   {
    "id": 16,
-   "tip": "Model mod: none",
+   "tip": "Model slideshow: off",
    "about": ""
   },
   {
@@ -29019,13 +28548,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -29096,27 +28625,27 @@
  "melody-short": [
   {
    "id": 5,
-   "tip": "Step pitch: F#3 (-7)",
+   "tip": "Step pitch: A3 (-7)",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Step pitch: F#4 (+2)",
+   "tip": "Step pitch: A4 (+2)",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Step pitch: A3 (-3)",
+   "tip": "Step pitch: C4 (-3)",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Step pitch: A4 (+6)",
+   "tip": "Step pitch: C5 (+6)",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Step pitch: D4 (+0)",
+   "tip": "Step pitch: F4 (+0)",
    "about": ""
   },
   {
@@ -29196,13 +28725,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -29273,12 +28802,12 @@
  "melody-interval-off": [
   {
    "id": 5,
-   "tip": "Step pitch: D#4",
+   "tip": "Step pitch: C4",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Step pitch: D#4",
+   "tip": "Step pitch: C4",
    "about": ""
   },
   {
@@ -29288,7 +28817,7 @@
   },
   {
    "id": 8,
-   "tip": "Step pitch: D#4",
+   "tip": "Step pitch: C4",
    "about": ""
   },
   {
@@ -29373,13 +28902,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -29450,42 +28979,42 @@
  "melody-other-page": [
   {
    "id": 5,
-   "tip": "Step pitch: E4 (+5)",
+   "tip": "Step pitch: F#4 (+5)",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Step pitch: E4 (+2)",
+   "tip": "Step pitch: F#4 (+2)",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Step pitch: C4 (-1)",
+   "tip": "Step pitch: D4 (-1)",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Step pitch: G3 (-5)",
+   "tip": "Step pitch: A3 (-5)",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Step pitch: C4 (-1)",
+   "tip": "Step pitch: D4 (-1)",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Step pitch: E4 (+2)",
+   "tip": "Step pitch: F#4 (+2)",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Step pitch: G4 (+6)",
+   "tip": "Step pitch: A4 (+6)",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Step pitch: C4 (+0)",
+   "tip": "Step pitch: D4 (+0)",
    "about": ""
   },
   {
@@ -29550,13 +29079,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -29627,27 +29156,27 @@
  "melody-interval-other-page": [
   {
    "id": 5,
-   "tip": "Step pitch: A#3",
+   "tip": "Step pitch: C4",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Step pitch: A#3",
+   "tip": "Step pitch: C4",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Step pitch: A#3",
+   "tip": "Step pitch: C4",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Step pitch: A#3",
+   "tip": "Step pitch: C4",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Step pitch: A#3",
+   "tip": "Step pitch: C4",
    "about": ""
   },
   {
@@ -29727,13 +29256,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -29904,13 +29433,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -29981,42 +29510,42 @@
  "melody-loop-cued": [
   {
    "id": 5,
-   "tip": "Step pitch: G#4 (+5)",
+   "tip": "Step pitch: C4 (+5)",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Step pitch: G#4 (+2)",
+   "tip": "Step pitch: C4 (+2)",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Step pitch: F4 (-1)",
+   "tip": "Step pitch: G#3 (-1)",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Step pitch: C4 (-5)",
+   "tip": "Step pitch: D#3 (-5)",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Step pitch: F4 (-1)",
+   "tip": "Step pitch: G#3 (-1)",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Step pitch: G#4 (+2)",
+   "tip": "Step pitch: C4 (+2)",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Step pitch: C5 (+6)",
+   "tip": "Step pitch: D#4 (+6)",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Step pitch: F4 (+0)",
+   "tip": "Step pitch: G#3 (+0)",
    "about": ""
   },
   {
@@ -30081,13 +29610,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -30158,42 +29687,42 @@
  "melody-loop-held": [
   {
    "id": 5,
-   "tip": "Step pitch: E4 (+5)",
+   "tip": "Step pitch: F4 (+5)",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Step pitch: E4 (+2)",
+   "tip": "Step pitch: F4 (+2)",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Step pitch: C4 (-1)",
+   "tip": "Step pitch: D4 (-1)",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Step pitch: G3 (-5)",
+   "tip": "Step pitch: A3 (-5)",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Step pitch: C4 (-1)",
+   "tip": "Step pitch: D4 (-1)",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Step pitch: E4 (+2)",
+   "tip": "Step pitch: F4 (+2)",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Step pitch: G4 (+6)",
+   "tip": "Step pitch: A4 (+6)",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Step pitch: C4 (+0)",
+   "tip": "Step pitch: D4 (+0)",
    "about": ""
   },
   {
@@ -30258,13 +29787,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -30435,13 +29964,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -30512,72 +30041,82 @@
  "chord-loop": [
   {
    "id": 5,
-   "tip": "Family: Modal",
+   "tip": "Chord root: Eb",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Progression: Dorian Vamp",
+   "tip": "Chord form: m",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Color: Triads",
+   "tip": "Chord root: Ab",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Variation: As written",
+   "tip": "Chord form: maj",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Key: Auto G# / Fm",
+   "tip": "Chord root: Eb",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Steps: 4",
+   "tip": "Chord form: m",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Page H: Cut",
+   "tip": "Chord root: Ab",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Clip empty: Paste",
+   "tip": "Chord form: maj",
    "about": ""
   },
   {
    "id": 16,
-   "tip": "Family: play",
+   "tip": "Chord 1 on",
    "about": ""
   },
   {
    "id": 17,
-   "tip": "Progression: pad",
+   "tip": "Chord 1 on",
    "about": ""
   },
   {
    "id": 18,
-   "tip": "Color: arp",
+   "tip": "Chord 2 on",
    "about": ""
   },
   {
    "id": 19,
-   "tip": "Variation: bass",
+   "tip": "Chord 2 on",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Chord 3 on",
+   "about": ""
+  },
+  {
+   "id": 21,
+   "tip": "Chord 3 on",
    "about": ""
   },
   {
    "id": 22,
-   "tip": "Page H: cut (on)",
+   "tip": "Chord 4 on",
    "about": ""
   },
   {
    "id": 23,
-   "tip": "Clip empty: paste",
+   "tip": "Chord 4 on",
    "about": ""
   },
   {
@@ -30602,13 +30141,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -30689,12 +30228,7 @@
   },
   {
    "id": 7,
-   "tip": "Degree: Off",
-   "about": ""
-  },
-  {
-   "id": 8,
-   "tip": "Delay: Off",
+   "tip": "Range: 2 oct",
    "about": ""
   },
   {
@@ -30709,12 +30243,7 @@
   },
   {
    "id": 11,
-   "tip": "Degree: Off",
-   "about": ""
-  },
-  {
-   "id": 12,
-   "tip": "Delay: Off",
+   "tip": "Range: 1 oct",
    "about": ""
   },
   {
@@ -30739,13 +30268,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -30816,42 +30345,42 @@
  "melody-same-seq": [
   {
    "id": 5,
-   "tip": "Step pitch: D#4 (+0)",
+   "tip": "Step pitch: F3 (-7)",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Step pitch: D#4 (+0)",
+   "tip": "Step pitch: F4 (+2)",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Step pitch: D#4 (+0)",
+   "tip": "Step pitch: A3 (-3)",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Step pitch: D#4 (+0)",
+   "tip": "Step pitch: A4 (+6)",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Step pitch: D#4 (+0)",
+   "tip": "Step pitch: D4 (+0)",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Step pitch: D#4 (+0)",
+   "tip": "Step pitch: A3 (-5)",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Step pitch: D#4 (+0)",
+   "tip": "Step pitch: F4 (+4)",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Step pitch: D#4 (+0)",
+   "tip": "Step pitch: D4 (-1)",
    "about": ""
   },
   {
@@ -30911,18 +30440,18 @@
   },
   {
    "id": 51,
-   "tip": "Edit page: Page B",
+   "tip": "Edit page: Page A",
    "about": "Push: next. Hold and turn: mode"
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -31093,13 +30622,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -31265,18 +30794,18 @@
   },
   {
    "id": 51,
-   "tip": "Not used",
+   "tip": "Turn: back to Chain",
    "about": "Push: next. Hold and turn: mode"
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -31442,18 +30971,18 @@
   },
   {
    "id": 51,
-   "tip": "Not used",
+   "tip": "Turn: back to Chain",
    "about": "Push: next. Hold and turn: mode"
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -31619,18 +31148,18 @@
   },
   {
    "id": 51,
-   "tip": "Not used",
+   "tip": "Turn: back to Chain",
    "about": "Push: next. Hold and turn: mode"
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -31796,18 +31325,18 @@
   },
   {
    "id": 51,
-   "tip": "Not used",
+   "tip": "Turn: back to Chain",
    "about": "Push: next. Hold and turn: mode"
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -31973,18 +31502,18 @@
   },
   {
    "id": 51,
-   "tip": "Not used",
+   "tip": "Turn: back to Chain",
    "about": "Push: next. Hold and turn: mode"
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -32060,7 +31589,7 @@
   },
   {
    "id": 16,
-   "tip": "Model mod: none",
+   "tip": "Model slideshow: off",
    "about": ""
   },
   {
@@ -32085,13 +31614,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -32167,7 +31696,7 @@
   },
   {
    "id": 16,
-   "tip": "Model mod: none",
+   "tip": "Model slideshow: off",
    "about": ""
   },
   {
@@ -32192,13 +31721,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -32274,7 +31803,7 @@
   },
   {
    "id": 16,
-   "tip": "Model mod: none",
+   "tip": "Model slideshow: off",
    "about": ""
   },
   {
@@ -32299,13 +31828,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -32381,7 +31910,7 @@
   },
   {
    "id": 16,
-   "tip": "Model mod: none",
+   "tip": "Model slideshow: off",
    "about": ""
   },
   {
@@ -32406,13 +31935,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -32488,7 +32017,7 @@
   },
   {
    "id": 16,
-   "tip": "Model mod: none",
+   "tip": "Model slideshow: off",
    "about": ""
   },
   {
@@ -32513,13 +32042,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -32595,7 +32124,7 @@
   },
   {
    "id": 16,
-   "tip": "Model mod: none",
+   "tip": "Model slideshow: off",
    "about": ""
   },
   {
@@ -32620,13 +32149,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -32702,7 +32231,7 @@
   },
   {
    "id": 16,
-   "tip": "Model mod: none",
+   "tip": "Model slideshow: off",
    "about": ""
   },
   {
@@ -32727,13 +32256,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -32809,7 +32338,7 @@
   },
   {
    "id": 16,
-   "tip": "Model mod: none",
+   "tip": "Model slideshow: off",
    "about": ""
   },
   {
@@ -32834,13 +32363,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -32916,7 +32445,7 @@
   },
   {
    "id": 16,
-   "tip": "Model mod: none",
+   "tip": "Model slideshow: off",
    "about": ""
   },
   {
@@ -32941,13 +32470,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -33023,7 +32552,7 @@
   },
   {
    "id": 16,
-   "tip": "Model mod: none",
+   "tip": "Model slideshow: off",
    "about": ""
   },
   {
@@ -33048,13 +32577,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -33125,12 +32654,12 @@
  "landing-fx-tridelay": [
   {
    "id": 5,
-   "tip": "Model: Delay",
+   "tip": "Model: Echo",
    "about": ""
   },
   {
    "id": 16,
-   "tip": "Model mod: none",
+   "tip": "Model slideshow: off",
    "about": ""
   },
   {
@@ -33155,13 +32684,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -33237,7 +32766,7 @@
   },
   {
    "id": 16,
-   "tip": "Model mod: none",
+   "tip": "Model slideshow: off",
    "about": ""
   },
   {
@@ -33262,13 +32791,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -33344,7 +32873,7 @@
   },
   {
    "id": 16,
-   "tip": "Model mod: none",
+   "tip": "Model slideshow: off",
    "about": ""
   },
   {
@@ -33369,13 +32898,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -33451,7 +32980,7 @@
   },
   {
    "id": 16,
-   "tip": "Model mod: none",
+   "tip": "Model slideshow: off",
    "about": ""
   },
   {
@@ -33476,13 +33005,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -33558,7 +33087,7 @@
   },
   {
    "id": 16,
-   "tip": "Model mod: none",
+   "tip": "Model slideshow: off",
    "about": ""
   },
   {
@@ -33583,13 +33112,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -33665,7 +33194,7 @@
   },
   {
    "id": 16,
-   "tip": "Model mod: none",
+   "tip": "Model slideshow: off",
    "about": ""
   },
   {
@@ -33690,13 +33219,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -33867,13 +33396,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -34044,13 +33573,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -34221,13 +33750,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -34398,13 +33927,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -34575,13 +34104,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -34752,13 +34281,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -34929,13 +34458,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -35106,13 +34635,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,
@@ -35283,13 +34812,13 @@
   },
   {
    "id": 70,
-   "tip": "VOICES: tuning",
+   "tip": "VOICES: the instruments",
    "about": ""
   },
   {
    "id": 71,
    "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
+   "about": "Hold: instrument defaults"
   },
   {
    "id": 72,

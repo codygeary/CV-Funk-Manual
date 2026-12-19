@@ -43,7 +43,7 @@ figures:
   - name: slim-view-ripple-rows
     caption: "MIXER's View view on Ripple, its settings on the rows."
   - name: slim-view-fx-four
-    caption: "The View on FX: channel I's Dusk, Haze and Tri-Delay, then channel II's HotPot, each as its own page draws it."
+    caption: "The View on FX: channel I's Dusk, Haze and Echo, then channel II's HotPot, each as its own page draws it."
   - name: slim-memory
     caption: "MEMORY, bank A, its slots on the rows."
   - name: slim-memory-preview
@@ -71,8 +71,8 @@ Pressing **MODEL** again steps the instrument's modes, and CODER on the page set
 ## ENV and LFO
 
 ENV has its Shape and Route views, with the envelopes' mode on CODER, and LFO has the LFO and its Route, as [ENV](../env/) and [LFO](../lfo/) describe.
-On LFO, holding a harmonic's row lets that harmonic drift, and the LFO always runs free.
-A channel whose **LFO** on SOURCE is Step Wave has its stages on the rows instead, holding a stage's row steps what the row sets (Level, Shape, Ratchet or Shift), and each stage lasts four of the clock's steps.
+On LFO, CODER sets the LFO's **Kind**, Free or Step Wave, as it sets ENV's mode, and on Free, holding a harmonic's row lets that harmonic drift.
+On Step Wave the stages are on the rows instead, holding a stage's row steps what the row sets (Level, Shape, Ratchet or Shift), and each stage lasts four of the clock's steps.
 
 <Figure name="slim-env-shape" />
 
@@ -84,7 +84,7 @@ A channel whose **LFO** on SOURCE is Step Wave has its stages on the rows instea
 
 ## SOURCE
 
-SOURCE sets what plays each channel, as Codon's [SOURCE](../source/) does: channel I's **Melody**, **Gates**, **Range** and **LFO** on the first four rows, and channel II's on the last four.
+SOURCE sets what plays each channel, as Codon's [SOURCE](../source/) does: channel I's **Melody**, **Gates**, **Range** and **Delay** on the first four rows, and channel II's on the last four.
 A fresh Slim plays each channel from its own V/OCT and GATE jacks, and a channel follows the other only where its rows say so.
 
 | Row | Sets |
@@ -92,10 +92,10 @@ A fresh Slim plays each channel from its own V/OCT and GATE jacks, and a channel
 | **Melody** | what plays the channel's notes: its V/OCT jack, Harmony, or the other channel's notes |
 | **Gates** | what plays its gates: its GATE jack, the other channel's gates, or the clock at a rate from ÷4 to ×4 |
 | **Range** | Off, or how many octaves the notes fold into, from 1 to 4 |
-| **LFO** | the channel's LFO: Free or Step Wave |
+| **Delay** | how many steps of the **CLOCK** jack late the channel plays, Off or 1 to 8, grayed and waiting while **CLOCK** is empty |
 
 So that a single sequence on V/OCT I and GATE I plays two parts, set channel II's **Melody** to Harmony and its **Gates** to channel I's.
-With the other channel's notes and gates instead, and a **Delay** on QUANT, channel II plays channel I's line behind it as a canon.
+With the other channel's notes and gates instead, and a **Delay** on channel II, channel II plays channel I's line behind it as a canon.
 
 The picture stands each channel's signal path upright: what plays its notes and what plays its gates sit at the top, on traces running down into its instrument, and the instrument names its mode.
 A **Delay** lies across both traces as a capsule showing its steps, and while the channel's gate is open, its gates' trace and its instrument light up.
@@ -111,12 +111,11 @@ The picture shows which channel harmonizes the other, and shows Harmony idle whi
 
 ## QUANT
 
-Because the Slim has no progression of its own, QUANT sets the chord both channels follow (**Chord root** and **Chord form**) beside the channel's Quantizer (**Notes** and **Hold**), and then the channel's **Degree**, **Tuning** and **Delay**, as Codon's QUANT sets them.
+Because the Slim has no progression of its own, QUANT sets the chord both channels follow (**Chord root** and **Chord form**) beside the channel's Quantizer (**Notes** and **Hold**), and then the channel's **Degree**, as Codon's QUANT and Scale set them.
 On the screen, **Chord form** names the form in full, such as Minor or Dominant 7th.
 **Notes** lists the chord's choices first (Off, Root + 5th, Triad and Chord), then the 16 scales from Major to Chromatic, each on the chord's root.
 Codon's own [QUANT](../quant/) page explains what each of these choices lets through.
 So that the page shows what shapes the notes, **Chord root** and **Chord form** gray out while nothing playing goes by them: a scale goes by the root alone, Off by neither, and a channel playing Harmony by both.
-Because **Delay** counts the clock on the **CLOCK** jack, it grays out and waits while **CLOCK** is empty, as the clock in SOURCE's **Gates** does.
 
 <Figure name="slim-quantizer" />
 
@@ -128,7 +127,7 @@ Because **Delay** counts the clock on the **CLOCK** jack, it grays out and waits
 
 FX opens the Chain, with each stage of channel I's, channel II's and EXT's rails on a row, and CODER browses the effects.
 Pressing **FX** again steps through each effect in use, its settings on the rows, as on [the Chain](../chain/) and each effect's page.
-On an effect's page, CODER sets the effect's mode, except that Tri-Delay runs Free until **CLOCK** is patched, because its modes need a clock.
+On an effect's page, CODER sets the effect's mode, except that Echo runs Free until **CLOCK** is patched, because its modes need a clock.
 The last three rows of an effect's page are its sends: holding one puts the effect into channel I's, channel II's or EXT's rail, or takes it out, as its toggle shows.
 The thermometer at the top left shows what the instruments and effects cost the processor, in degrees that are each 1% of the hardware's capacity.
 Its bulb holds the degrees, a vermilion line at the end of its tube marks 100, and the mercury turns vermilion past it.

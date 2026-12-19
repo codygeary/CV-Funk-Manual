@@ -2,7 +2,7 @@
 title: RHYTHM
 group: Sequence
 order: 530
-summary: "The gates each channel plays: Picus I or Picus II, each with its own Feel, the Pulse gate sequencer, or the GATE jack."
+summary: "The gates each channel plays: its own Picus with its own Feel, the Pulse gate sequencer, or the GATE jack."
 hue: rhythm
 figures:
   - name: rhythm
@@ -20,7 +20,9 @@ figures:
 ---
 
 **RHYTHM** shows what plays each channel's gates, chosen on [SOURCE](../source/), with the channel in focus outlined and the other's beside it, dimmed, as on [MELODY](../melody/).
-The sources are Picus I, Picus II, Pulse, the GATE jack, the clock, the looper's Loop and the other channel's gates, and where both channels play the same source, one picture spans the screen.
+The sources are Picus, Pulse, the GATE jack, the clock, the looper's Loop and the other channel's gates.
+Picus is each channel's own: Picus I for channel I and Picus II for channel II.
+To play one rhythm on both channels, set channel II's **Gates** to channel I's gates.
 Pressing **RHYTHM** again steps through the views of the source in focus.
 
 ## Picus I and Picus II
@@ -35,10 +37,11 @@ A hit's bead is copper, an accent's white and an off step's an outline, and a go
 The chain is as long as the pattern, so the buttons past its end have no bead.
 A fresh pattern runs free across the stages and pages, so its steps play in turn however many hits a round of stages makes, and RUN starts it over.
 
-Picus has eight pages, A to H, and **SONG** sets the order the pages play in.
+Picus has eight pages, A to H, and the channel's gates pattern on **SONG** sets the order the pages play in.
 The screen always shows the page you edit, and both channels' pictures show that page.
 Beside the view's name, the info box always shows two letters, as on [MELODY](../melody/): the page you edit, outlined, then the page playing, in gold, dimmed while the song is stopped.
-When both channels play one Picus, each half shows its whole picture, and a channel that plays late by its **Delay** lights the stage and step it plays.
+When both channels play Picus, each half shows its channel's Picus whole.
+A channel that plays late by its **Delay** lights the stage and step it plays.
 Holding **RHYTHM** for a moment loops the page you are editing with its whole section, as [SONG](../song/#looping-a-section) describes.
 
 <Figure name="rhythm" />
@@ -60,7 +63,7 @@ CODER's last setting, **Melody moves**, sets when the melody moves to its next n
 | **Each accent** | on every accent |
 | **Each beat** | on the first hit of each beat |
 
-Picus II is a second Picus with its own pages and its own Feel, so the two channels can play different rhythms with different feels.
+Picus II is channel II's Picus, with its own pages and its own Feel, so the two channels can play different rhythms with different feels.
 
 ## Feel
 
@@ -101,10 +104,11 @@ A fresh page plays four on the floor for channel I, and channel II's lane plays 
 Pulse takes its channel's half of the screen, as a Picus does, and the other half shows what plays the other channel.
 Its lane shows as two rows of eight step pills, each gate a capsule as long as its width, and a gate shorter than a dot shows as a smaller dot.
 Steps tied at Max show as one long pill, and each step that plays is numbered under it.
-The columns edit the row with copper rims and bright numbers, and pressing **RHYTHM** again steps between steps 1 to 8 and steps 9 to 16.
+The columns edit the row with copper rims and bright numbers, and pressing **RHYTHM** again steps between its two views, **Pulse 1-8** and **Pulse 9-16**.
 CODER picks the **Page**, from A to H, and sets the length of the channel's lane (**I length** or **II length**, up to 16 steps) and the **Rate**, how fast the steps run against the clock.
 Rate is x2 in a fresh patch and shows at the half's top right.
-Pulse's pages play in the order that its [Pattern](../song/#pattern) on SONG sets, straight through the song, starting over at the song's top and at the slot that Loop goes back to.
+Each channel's lane plays Pulse's pages in the order that the channel's gates [Pattern](../song/#pattern) on SONG sets, so the two lanes can be on different pages.
+The pages run straight through the song and round its loops, starting over only when RUN starts the song or a reset arrives.
 
 <Figure name="rhythm-pulse" />
 

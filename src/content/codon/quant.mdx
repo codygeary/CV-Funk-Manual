@@ -8,7 +8,7 @@ figures:
   - name: quant
     caption: The Quantizer view, each channel's four columns under its keyboard of the notes let through.
   - name: quant-2
-    caption: The Scale view, Scale I and Scale II side by side on their keyboards, the buttons' keys over the columns, and each scale's Preset, Recall, Save to and Tuning under it.
+    caption: The Scale view, Scale I and Scale II side by side on their keyboards, the buttons' keys over the columns, and each scale's Preset, Recall, Save to and Root under it.
 ---
 
 Every note a channel plays passes through that channel's own Quantizer, before the channel's pitch on [VOICES](../voices/) transposes it.
@@ -18,7 +18,7 @@ Every note a channel plays passes through that channel's own Quantizer, before t
 
 Each channel has four columns, channel I's on sliders 1 to 4 and channel II's on 5 to 8, under a keyboard of the notes its Quantizer lets through.
 On the keyboard, those notes are copper and the rest dark, the note the channel last played is gold, and the chord's tones carry a dot, the root a larger one.
-CODER sets **Snap to** for the channel in focus, the first of that channel's four columns.
+CODER sets **Snap to** for the channel in focus, the first of that channel's columns.
 
 <Figure name="quant" />
 
@@ -26,24 +26,12 @@ CODER sets **Snap to** for the channel in focus, the first of that channel's fou
 |---|---|
 | **Snap to** | what the notes land on, from the tightest to the freest |
 | **Hold** | when a note takes the new chord: Each note, Live or Each beat |
-| **Degree** | moves every note up to seven steps up or down along what it snaps to |
-| **Delay** | how many clock steps late the channel plays what its sources send, Off or 1 to 8 |
+| **Range** | on Notes, how many octaves a slider's travel spans, and on Penta, how wide the window its notes fold into, each from 1 to 4, and on Harmony, the jack or Loop, Off or the octaves its notes fold into, from 1 to 4 |
 
-How far a channel's notes spread and where they sit are set elsewhere, by its **Range** on [SOURCE](../source/) and its **Octave** on [VOICES](../voices/).
+Where a channel's notes sit is its **Octave** on [VOICES](../voices/), and its **Degree** on [SOURCE](../source/) moves them along what they snap to.
 
 A fresh channel snaps to Chord, which plays the chord as written.
 
-Because every source passes through the Quantizer, Degree works on the V/Oct jack and the looper as it does on the sequencers.
-**Degree** steps along the notes the channel snaps to: on Chord, +1 moves each note to the next chord tone up, on Key scale it moves the line a step of the scale, as a diatonic transpose does, and on Off it moves the notes in semitones.
-
-## Delay
-
-**Delay** plays the channel's notes and gates that many clock steps after its sources send them, each note as it came, its accent too.
-A **Delay** lets the two channels play a canon: when channel II follows channel I's notes and gates and only channel II has a **Delay**, channel II plays channel I's melody behind it.
-Both channels on Notes and one Picus, with a **Delay** on channel II, echo each other the same way.
-Each delayed note passes through the channel's Quantizer again as it plays, so a canon fits the chord under it at that moment.
-Two things bypass or empty the delay: while the punched-in jacks or one of Generate's pad, arp and bass loops play the channel, its notes come at once, and when the clock stops, the notes waiting in the delay are dropped.
-[SOURCE](../source/)'s picture draws a channel's **Delay** as a capsule across its traces.
 
 | Snap to | Lets through |
 |---|---|
@@ -51,10 +39,22 @@ Two things bypass or empty the delay: while the punched-in jacks or one of Gener
 | **Triad** | the chord's root, third and fifth |
 | **Chord** | the chord as written, with its 6th, 7th or 9th where it has one |
 | **Key scale** | the song's key as a major scale, a minor key as its relative major |
-| **Scale I** and **Scale II** | your own scales, on the key |
+| **Scale I** and **Scale II** | your own scales, each on the key or on each chord's root, as its **Root** sets |
 | **Off** | every note as played |
 
 The first three move with the chord playing, and the others sit on the song's key, set on [CHORD](../chord/).
+A scale whose **Root** is Chord is the exception: it moves with the chord too.
+
+## Range
+
+A Notes melody keeps its shape as its range changes, stretching or narrowing with it.
+A fresh channel I spans 2 octaves, and a fresh channel II, Vega's Bass preset, spans 1.
+Because each channel has its own Notes and Penta, they play in that channel's range.
+Every note stays inside the window: a note that the chord's placing, **Degree** or **Delay** on [SOURCE](../source/) carries past an edge is folded back by an octave, so it keeps its name.
+Notes' window sits around C4 and Penta's around its **Bias**, and both move with the jack's and the song's transposes.
+On Harmony, the jack or Loop, **Range** works differently: it folds the notes by octaves into a window that many octaves wide, and on Off they play as they come.
+The window sits around C4, or on Harmony around Harmony's own **Octave**.
+VOICES draws each channel's window as a band over its last notes.
 
 ## Choosing a Snap to
 
@@ -65,7 +65,7 @@ On these three, a sequencer's steps move with each chord's root, so a pattern be
 
 Key scale lets through all seven notes of the key, and over each chord one or two of them clash, such as F over C or Am, and C over G or Em.
 Because a step sequencer plays such a note on the beat as readily as any other, Key scale works best on one channel while the other keeps to the chord.
-On Key scale, Scale I and Scale II, a sequencer's steps stay where you set them and snap to the nearest note let through.
+On Key scale, and on Scale I and Scale II on the key, a sequencer's steps stay where you set them and snap to the nearest note let through.
 
 For a pentatonic, set Scale I or Scale II to Major pentatonic or Minor pentatonic on the Scale view and snap the channel to it.
 A pentatonic on the key leaves out the two notes that clash most often, F and B in C major, so it fits most chords in the key.
@@ -85,7 +85,6 @@ Each scale has four sliders under its keyboard, Scale I's on sliders 1 to 4 and 
 CODER sets the Preset of the scale that the channel in focus edits.
 A fresh Scale I is Major and Scale II is Major pentatonic, and the four slots start as Major, Minor and the two pentatonics.
 
-**Tuning**, the fourth slider, belongs to the channel and tunes every note it plays, whatever it snaps to.
-**Equal** is the usual tuning, and **Just** tunes each note by its just ratio over the chord's root, so a major third sits 14 cents flat and a fifth 2 cents sharp, and the chord rings without beating.
-**Just 7** also tunes the minor seventh as 7/4, 31 cents flat, the barbershop seventh.
-Both channels tune to the same root, so they stay in tune with each other, each note keeps its tuning while it sounds, and a channel on Off plays its notes as they come, untuned.
+**Root**, the fourth slider, sets where the scale sits: on **Key**, the song's key, as a fresh scale does, or on **Chord**, each chord's root, so the scale moves with the chords.
+On Chord, a scale such as Mixolydian becomes a chord-scale, the way a jazz player picks a scale for each chord, and a sequencer's steps follow the chord as they do on Chord.
+

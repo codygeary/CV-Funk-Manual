@@ -13,8 +13,8 @@
       {"name": "Broth (wet)", "bottom": "0%", "default": "25%", "top": "100%"}
     ]
   },
-  "tridelay": {
-    "name": "Tri-Delay",
+  "echo": {
+    "name": "Echo",
     "modes": ["Free", "Clocked", "Triplets"],
     "sliders": [
       {"name": "Time", "bottom": "10 ms", "default": "190 ms", "top": "3.6 s"},
@@ -48,7 +48,7 @@
       {"name": "Fuzz", "bottom": "0%", "default": "70%", "top": "100%"},
       {"name": "Guitar level", "bottom": "0%", "default": "100%", "top": "100%"},
       {"name": "Battery", "bottom": "0%", "default": "100%", "top": "100%"},
-      {"name": "Level", "bottom": "0%", "default": "70%", "top": "100%"},
+      {"name": "Level", "bottom": "0%", "default": "50%", "top": "100%"},
       {"name": "Not used", "bottom": "-", "default": "-", "top": "-"},
       {"name": "Not used", "bottom": "-", "default": "-", "top": "-"},
       {"name": "Circuit", "bottom": "Kaleido", "default": "Kaleido", "top": "Hornet"},
@@ -65,20 +65,20 @@
       {"name": "Density", "bottom": "x1.0", "default": "x5.0", "top": "x20.0"},
       {"name": "Stereo spread", "bottom": "-100%", "default": "0%", "top": "+100%"},
       {"name": "Not used", "bottom": "-", "default": "-", "top": "-"},
-      {"name": "Not used", "bottom": "-", "default": "-", "top": "-"},
+      {"name": "Level", "bottom": "0%", "default": "60%", "top": "100%"},
       {"name": "Mix", "bottom": "Dry", "default": "Wet", "top": "Wet"}
     ]
   },
   "dusk": {
     "name": "Dusk",
-    "modes": ["Wash", "Grain", "Hold", "Shimmer"],
+    "modes": ["Dusk"],
     "sliders": [
-      {"name": "Size", "bottom": "5 ms", "default": "208 ms", "top": "1.2 s"},
-      {"name": "Density", "bottom": "5 /s", "default": "48 /s", "top": "300 /s"},
-      {"name": "Reach", "bottom": "20 ms", "default": "315 ms", "top": "3.0 s"},
+      {"name": "Size", "bottom": "30 ms", "default": "400 ms", "top": "3.0 s"},
+      {"name": "Density", "bottom": "x1.0", "default": "x4.0", "top": "x32"},
+      {"name": "Position", "bottom": "Sustain", "default": "80%", "top": "Attack"},
       {"name": "Spread", "bottom": "0%", "default": "30%", "top": "100%"},
       {"name": "Feedback", "bottom": "0%", "default": "40%", "top": "100%"},
-      {"name": "Dust", "bottom": "Clean", "default": "Clean", "top": "100%"},
+      {"name": "Age", "bottom": "Clean", "default": "25%", "top": "100%"},
       {"name": "Space", "bottom": "None", "default": "2.3 s", "top": "9.0 s"},
       {"name": "Mix", "bottom": "Dry", "default": "35%", "top": "Wet"}
     ]

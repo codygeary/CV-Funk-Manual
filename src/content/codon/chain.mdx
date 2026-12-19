@@ -6,15 +6,15 @@ summary: "FX's main page: each channel's effects in order, how to reach an effec
 hue: fx
 figures:
   - name: fx-chain-lanes
-    caption: The Chain, with Fuzzy and Tri-Delay on channel I, Tatami and HotPot on II, and Haze on EXT, the third stage of I skipped.
+    caption: The Chain, with Fuzzy and Echo on channel I, Tatami and HotPot on II, and Haze on EXT, the third stage of I skipped.
   - name: fx-chain-merged
     caption: "Channel II merged onto channel I's rail at Fuzzy, so its later stages read \"on I\"."
   - name: fx-chain-ext-joins
-    caption: "EXT joining the channels' HotPot in the last column: one HotPot with three rails, Stir for channel I, Shabu for II and Fan for EXT, after EXT's own Tri-Delay."
+    caption: "EXT joining the channels' HotPot in the last column: one HotPot with three rails, Stir for channel I, Shabu for II and Fan for EXT, after EXT's own Echo."
 ---
 
 **FX** opens the Chain, the map of every effect in use: a rail for channel I, one for channel II and one for **EXT**, each running through its effects in order.
-Codon has seven effects (HotPot, Tri-Delay, Haze, Fuzzy, Tatami, Dusk and Volvox), with two copies of each, so both channels can run the same effect with their own settings.
+Codon has seven effects (HotPot, Echo, Haze, Fuzzy, Tatami, Dusk and Volvox), with two copies of each, so both channels can run the same effect with their own settings.
 Like the instruments, every effect is a CVfunk design, rebuilt from its CVfunk module.
 
 <Figure name="fx-chain-lanes" />
@@ -34,6 +34,14 @@ The rails end in the output mixer, whose three faders stand at the levels of cha
 ## Sharing an effect
 
 When two rails choose the same effect at the same stage, they share one copy of it: the lower rail joins the upper one there, and its later stages read "on I" or "on II".
+The screen says so as it happens, such as II joins I's HotPot.
+Because the lower rail's later stages no longer play, the Chain draws them dimmed, with no signal into them.
+An effect that only those stages name still opens from the Chain, under a MERGED veil that says what the rail joined.
+
+A channel set Dry on [MIXER](../mixer/), by its button or with its Wet at nothing, sends none of its sound to its effects.
+The Chain then draws that channel's own effects as skipped, with its sound running past them to the mix, and a DRY ON MIXER badge stands at the right end of its strip.
+A copy it shares plays on for the other channel, and an effect that only dry channels play opens under a DRY veil.
+A channel muted on **MIXER** has its source block on the left veiled and its numeral dimmed, and its traces go unlit, because no sound leaves it.
 A shared effect runs once and costs once, and the rest of the rail after it is the upper rail's.
 Because EXT's stages are the last two columns, EXT can join the channels' last effect with an effect of its own ahead of it, for example as HotPot's third rail beside channel I's and channel II's.
 Each channel's level acts before the effect they share, so each level sets how much of its voice goes in, and the two keep their balance through the rest of the rail.
@@ -44,6 +52,7 @@ Each channel's level acts before the effect they share, so each level sets how m
 
 Each copy stays in the column it was placed in for as long as a rail there uses it, so changing one stage never moves an effect you already hear onto its other copy.
 When both copies are in use and a third column picks the same effect, that stage reads "in use" and passes its sound through.
+On an effect's page, **I/II** shows its other copy: where each channel has its own, the copy of the channel it brings into focus, and otherwise the copy EXT plays, if it plays one.
 
 ## An effect's own page
 
@@ -51,8 +60,8 @@ To open an effect's own page, bring the Chain's ring to the effect and push CODE
 Pressing **FX** always opens the Chain, and each press again moves the ring to the next effect in use, round, as turning CODER does.
 On an effect's page, its picture stands over the columns, which stay up, and FX on [VIEW](../view/#fx) shows the same picture across the whole screen.
 
-On an effect's page, pushing CODER steps the effect's mode round, such as Tri-Delay's **Time**, Haze's **Kind** or HotPot's **Motion**, and because Fuzzy and Tatami have no mode, the push does nothing on their pages.
-Turning CODER there goes back to the Chain with the ring on that effect, and pressing **FX** goes back with the ring on the next one.
+On an effect's page, pushing CODER steps the effect's mode round, such as Echo's **Time**, Haze's **Kind** or HotPot's **Motion**, and because Fuzzy and Tatami have no mode, the push does nothing on their pages.
+CODER's card there reads Turn, back to Chain: turning CODER goes back to the Chain with the ring on that effect, and pressing **FX** goes back with the ring on the next one.
 The buttons over an effect's sliders route its modulators, as on MODEL: none, the LFO, envelope 1 or envelope 2.
 
 ## The budget

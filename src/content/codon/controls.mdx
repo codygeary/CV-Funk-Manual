@@ -13,10 +13,10 @@ figures:
 
 ## Hardware and VCV
 
-Right-click the panel to choose how the screen is drawn and how the sliders take over a setting:
+Right-click the panel to choose how the sliders take over a setting, while the screen always shows the hardware's own pixels:
 
-- **Hardware** draws the screen as the hardware's pixels, and its sliders pick up: a slider moved on a new page waits until it reaches that page's setting, then takes it over, so nothing jumps.
-- **VCV** draws a smooth screen, and the sliders jump to each page's settings as you go.
+- **Hardware**: the sliders pick up, so a slider moved on a new page waits until it reaches that page's setting, then takes it over, and nothing jumps.
+- **VCV**: the sliders jump to each page's settings as you go.
 
 ## Picking up
 
@@ -30,4 +30,5 @@ Right-click the panel to choose how the screen is drawn and how the sliders take
 
 A slider's fill always shows where the slider itself is set.
 While an LFO, an envelope, a MOD jack or CV moves the setting, a pale ghost fill runs from the slider's own place to where the setting is right now, so you see both the setting and what is heard.
-So that the hand and the slider's own place stay easy to see, the ghost steps aside while you move a slider and while a slider waits to pick up.
+So that the hand and the slider's own place stay easy to see, the ghost steps aside while you move a slider.
+A slider waiting to pick up shows its ghost from the value it holds, so every modulated setting on a page shows at once.

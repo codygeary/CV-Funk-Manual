@@ -10,7 +10,7 @@ figures:
   - name: memory-sheet
     caption: The sheet for slot A1, opened by moving slider 1, with its instruments, chords, melody, rhythm and effects.
   - name: memory-sheet-rhythms
-    caption: "Slot A2's sheet: channel I on Pulse as a gate wave, channel II's Interval phrase moving up each pass, and Picus II's hits with an accent, an off hit, a rest and a roll."
+    caption: "Slot A2's sheet: channel I on Pulse as a gate wave, channel II's Penta phrase moving up each pass, and Picus II's hits with an accent, an off hit, a rest and a roll."
   - name: memory-copy
     caption: MEMORY on Copy, ready to pick up a saved slot.
   - name: memory-default
@@ -25,13 +25,14 @@ A reopened Rack patch comes back on the page and view it was saved on, and if th
 
 ## The page
 
-CODER picks the bank, from A to H, and the page shows the bank's eight slots twice: as the eight cards across the top, each showing the two channels' instruments, and as the eight buttons, each reading now, saved or empty.
+CODER picks the bank, from A to H, and the page shows the bank's eight slots twice: as the eight cards across the top, each showing the two channels' instruments, and as the eight buttons, each reading now, edited, saved or empty.
 The line under the cards sums up the loaded slot: its melody, its effect, its key and its tempo.
 Pressing **MEMORY** again steps through what a slot's button does: Load, Copy, Move, Delete and Default.
 
 ## Load and save
 
 On Load, a tap on a saved slot loads it, and holding a slot's button for 1 second saves the patch there.
+Once you change a setting after loading or saving a slot, its button reads edited instead of now, and tapping it again brings the patch back as it was saved.
 While the song runs, a tapped slot waits for the next section to start, so the change lands in time, and a second tap brings it in at once.
 
 Moving a slot's slider opens a sheet of what that slot holds, so you can see a patch before loading it.
@@ -40,7 +41,7 @@ The slider scrolls the sheet, and the sheet closes 3 seconds after the slider st
 <Figure name="memory-sheet" />
 
 So that slots can be told apart at a glance, the sheet draws each channel's melody and rhythm as they play.
-A melody on Notes is drawn as its line, and one on Interval as its phrase played twice, the second time moved by its shift.
+A melody on Notes is drawn as its line, and one on Penta as its phrase played twice, the second time moved by its shift.
 A rhythm on a Picus is drawn as its hits over its beats, with an accent larger, an off hit hollow and a roll as a dash, whereas Pulse and Clock are drawn as gate waves.
 The sheet follows borrowed notes and gates as far as it can, so a channel playing the other's gates shows the other's rhythm.
 Because a slot cannot know a melody or rhythm that comes from a jack, the sheet names the jack instead.

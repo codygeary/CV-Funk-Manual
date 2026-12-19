@@ -2,25 +2,28 @@
 title: SONG
 group: Sequence
 order: 560
-summary: "The arrangement: the song as a timeline of sections, each slot's repeats, transpose, rate and channels, and the patterns the sequencers play under it."
+summary: "The arrangement: the song as a timeline of sections, each slot's repeats, transpose, rate and channels, and each channel's melody and gates patterns under it."
 hue: song
 figures:
   - name: song
-    caption: "Slots, the song playing: B on the second of its two passes, the lanes of the sequencers in use under the blocks, and the chords of the slot under the cursor on CODER's card."
+    caption: "Slots, the song playing: B on the second of its two passes, each channel's lanes under the blocks beside its badge, and the chords of the slot under the cursor on CODER's card."
   - name: song-2
-    caption: "Notes' Pattern, its cursor a box round Notes' lane under the slot: Notes follows the song, so its first slider reads follows, and raising it gives Notes an order of its own."
+    caption: "Channel I's Notes Pattern, named I Notes in the info box, its cursor a ring round the lane's cell under the slot: the lane follows the song, so its first slider reads follows."
 ---
 
-**SONG** sets the arrangement: the sections in the order they play, and the patterns each sequencer plays under them.
-Its screen is a timeline read from left to right, with a block for each slot of the song and a lane under it for each sequencer in use.
-Pressing **SONG** opens **Slots**, and pressing it again steps through a **Pattern** for each sequencer in use and then back to Slots.
+**SONG** sets the arrangement: the sections in the order they play, and the patterns each channel plays under them.
+Its screen is a timeline read from left to right, with a block for each slot of the song and, under it, a lane for each channel's melody and gates in use.
+Pressing **SONG** opens **Slots**, and pressing it again steps through a **Pattern** for each lane in use and then back to Slots.
+The info box names each Pattern by its lane, such as II Picus.
 
 ## The timeline
 
-Each block is one slot of the song, up to 64 of them, and it reads as the letter of its section and its repeats, such as D x4.
+The top row, **Chords**, has a block for each slot of the song, up to 64 of them.
+Because each block is one of CHORD's pages, the row is drawn in CHORD's color.
+A block reads as the letter of its section and its repeats, such as D x4.
 A block is as wide as one pass of its section: a section of 16 steps is as wide as one of CHORD's cards, a section twice as long is twice as wide, and the repeats never widen it.
 So that you can count a section's chords and see why its block is as wide as it is, its chords show in two shades by turns, each as wide as it plays.
-The block playing is lit in SONG's color, and the counter along a block's foot has a segment for each repeat: the passes played fill, and the one playing fills as it plays.
+The block playing is lit, and the counter along a block's foot has a segment for each repeat: the passes played fill, and the one playing fills as it plays.
 A slot whose section has no chords is drawn hollow, because the song passes it by.
 
 **End** follows the last slot and says what the song does when it gets there: it loops back to a slot, holds the last, or stops.
@@ -47,6 +50,7 @@ On Slots, the cursor is a box round the slot's block, and the columns set that s
 | **Paste** | | puts the clip in at the cursor |
 
 A fill plays over the last chord of the slot's section: Picus plays twice its hits, and each step of Pulse that is on plays twice.
+While a channel rests in the slot playing, its half of MODEL, ENV, MELODY and RHYTHM is veiled with RESTS and in this SONG slot, as a muted channel's is with MUTED.
 
 With the cursor on End, the columns set the song's end instead.
 Moving **New slot** adds a slot on that section, so that you can write the song by typing its sections in at End.
@@ -54,27 +58,34 @@ Raising **Repeats** brings back the slots kept past End, **At the end** picks Lo
 
 ## The patterns
 
-Under the song is a lane for each sequencer that a channel plays: Notes (Interval too, on Notes' pages), Picus I, Picus II and Pulse.
-Each lane shows what its sequencer plays during a block's pass, a page a cell as long as it plays on the blocks' scale, with the page playing lit and each round of the pattern in its own tone.
-Under the slot playing, the lanes show the pass playing, and under the others, their first pass.
+Under the song, each channel has up to two lanes, grouped beside a badge in the channel's color: its melody, on Notes or Penta, and its gates, on Picus or Pulse, each named for what plays it.
+A channel that plays the other channel's notes or gates, a jack or Harmony has no lane for that part.
+With all four lanes in use, the song's blocks grow shorter to make room for them.
+Because each channel's lanes are its own patterns, the two channels can play different pages in different orders.
+A channel keeps its patterns when it moves from Notes to Penta or from Picus to Pulse.
+Each lane shows what its channel plays during a block's pass, a page a cell as long as it plays on the blocks' scale, with the page playing lit and each round of the pattern in its own tone.
+Under the slot playing, the lanes show the pass playing, under the slots behind it what each played, and under the slots ahead what comes next, so the lanes stay true as the patterns go round the song's loops.
 
-So that a pattern longer than a section plays whole, the patterns run straight through the song, across its sections.
-They start over from their first page and step at the song's top and at the slot that Loop goes back to, so every pass from there sounds the same.
-With End on Loop to 3, for example, slots 1 and 2 play once as an intro, and the patterns start fresh at slot 3 each time round.
-A sequencer that follows the song plays, for each section, the page with that section's letter, and starts it over at each section.
-Notes steps on its gates, so its lane is drawn at one of its steps a clock step.
+So that a pattern longer than a section plays whole, and so that a song can grow over its passes, the patterns run straight through the song, across its sections and round its loops.
+They start over from their first page and step only when RUN starts the song or a reset arrives, from the **RESET** jack or **Restart**'s button on CLOCK.
+So a one-section song with Evolve on Penta, or with patterns of other lengths than the section, keeps developing from pass to pass instead of repeating.
+A pattern that follows the song plays, for each section, the page with that section's letter, and starts the page over at each section.
+A section whose page has nothing on it, or a section past H, plays page A instead, and the lane shows under each slot the page it plays.
+The rule is the same for every pattern on both channels, Pulse included, and Penta plays the page its channel's Melody lane plays.
+Notes steps on its channel's gates, so a Notes lane is drawn at one of its steps a clock step.
 
 ## Pattern
 
-Each Pattern is drawn as Slots is, and its cursor is a box round its sequencer's lane under the slot, or round the lane's end in End's column.
+Each Pattern is drawn as Slots is, with the lane's name lit.
+Its cursor is a ring outside its lane's cell under the slot, or round the lane's end in End's column, so the ring shows on a lit cell as well as a dark one.
 
 <Figure name="song-2" />
 
-The eight sliders are the sequencer's order, from the 1st page on the left to the 8th, each slider picking a page from A to H.
+The eight sliders are the lane's order, from the 1st page on the left to the 8th, each slider picking a page from A to H.
 The slider after the last page reads End, and raising it adds a page to the order.
-Pulling a slider to its foot ends the order there, and pulling the first one to its foot makes the sequencer follow the song.
+Pulling a slider to its foot ends the order there, and pulling the first one to its foot makes the lane follow the song.
 Each slider's button steps that page's repeats: x1, x2, x4.
-An order loops round, and Picus II follows the song until you give it an order of its own.
+Every order loops round, and in a fresh patch all four patterns follow the song until you give them orders of their own.
 
 ## Looping a section
 

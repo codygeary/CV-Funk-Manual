@@ -30,11 +30,11 @@
       ["fx-chain-lanes", "The Chain: each channel's effects in order"],
       ["fx-chain-pick-1", "CODER picking an effect on the Chain"],
       ["fx-hotpot", "HotPot"],
-      ["fx-delay-underwater", "Tri-Delay"],
+      ["fx-delay-underwater", "Echo"],
       ["fx-haze", "Haze"],
       ["fx-fuzzy", "Fuzzy and its circuit"],
       ["fx-tatami", "Tatami"],
-      ["fx-dusk-wash", "Dusk"],
+      ["fx-dusk", "Dusk"],
       ["fx-volvox", "Volvox"]
     ]},
     "MIXER": { "hue": "mixer", "page": "mixer", "screens": [
@@ -55,7 +55,7 @@
     "MELODY": { "hue": "melody", "page": "melody", "screens": [
       ["melody-rest", "Notes at rest: each step's note and its degree over the chord"],
       ["melody-slide", "Notes' Slide layer"],
-      ["melody-interval", "Interval"],
+      ["melody-interval", "Penta"],
       ["melody-both-seqs", "Both channels' sequencers, the one in focus bright"],
       ["melody-ch2-view", "Channel II on Harmony"]
     ]},
@@ -76,10 +76,10 @@
       ["clock-coder-pushed", "CODER on the clock's next setting"]
     ]},
     "CHORD": { "hue": "chord", "page": "chord", "screens": [
+      ["chord-states", "Progression: each chord's root and form"],
       ["chord-generate-pages", "Generate: a progression from a family"],
       ["chord-generate-loop", "Generate looping the block under CODER"],
-      ["chord", "Progression: each chord's root and form"],
-      ["chord-long-edit", "Edit: a long progression"]
+      ["chord-long-edit", "Generate: the page cards' long chord names"]
     ]},
     "SONG": { "hue": "song", "page": "song", "screens": [
       ["song", "Slots: the song as a timeline, the sequencers' lanes under it"],

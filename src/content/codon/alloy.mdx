@@ -12,6 +12,7 @@ figures:
 Alloy is a struck metal built by Karplus-Strong synthesis: each voice is a ring of eight coupled delay nodes, and a strike sets it ringing.
 A damping lowpass in each node's loop darkens the ring without moving its pitch, while **Shimmer** gives each node its own slow wobble and spreads the nodes across the stereo field.
 A voice sleeps once its whole ring has rung out, and a strike or audio on **EXT** wakes it at once.
+A strike on a voice still ringing slides its ring to the new note in a few milliseconds rather than jumping, so it never clicks, while a voice at rest takes its note at once.
 
 <Figure name="inst-alloy" />
 

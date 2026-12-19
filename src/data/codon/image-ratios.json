@@ -129,23 +129,8 @@
   "h": 640,
   "w": 1920
  },
- "fx-dusk-grain": {
-  "file": "fx-dusk-grain.webp",
-  "h": 640,
-  "w": 1920
- },
- "fx-dusk-hold": {
-  "file": "fx-dusk-hold.webp",
-  "h": 640,
-  "w": 1920
- },
- "fx-dusk-shimmer": {
-  "file": "fx-dusk-shimmer.webp",
-  "h": 640,
-  "w": 1920
- },
- "fx-dusk-wash": {
-  "file": "fx-dusk-wash.webp",
+ "fx-dusk": {
+  "file": "fx-dusk.webp",
   "h": 640,
   "w": 1920
  },

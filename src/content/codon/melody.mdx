@@ -14,7 +14,7 @@ figures:
   - name: melody-ratchet
     caption: The Ratchet view, with step 4 played three times and step 8 twice.
   - name: melody-interval
-    caption: Interval's phrase about its middle, G#3, which the shift has walked four semitones under Bias, with the copper trace showing what plays.
+    caption: Penta's phrase about its middle, G#3, which the shift has walked four semitones under Bias, with the copper trace showing what plays.
   - name: melody-ch2
     caption: Harmony's lines over the chord, its sliders grouped as LINE, PITCH and CHANCE.
   - name: melody-ch2-jack
@@ -24,11 +24,12 @@ figures:
 ---
 
 **MELODY** shows the source that plays the notes of the channel in focus, chosen on [SOURCE](../source/), and pressing **MELODY** again steps through that source's views.
-The sources are Notes, Interval, Harmony, the V/Oct jack, the looper's Loop and the other channel's notes, and every note they play passes through the channel's Quantizer on [QUANT](../quant/).
+The sources are Notes, Penta, Harmony, the V/Oct jack, the looper's Loop and the other channel's notes, and every note they play passes through the channel's Quantizer on [QUANT](../quant/).
 
 ## Notes
 
-Notes is an eight-step sequencer with eight pages, A to H, and **SONG** sets the order the pages play in.
+Notes is an eight-step sequencer with eight pages, A to H, and the channel's melody pattern on **SONG** sets the order the pages play in.
+Each channel has its own Notes, with its own steps, lengths, Slide and Ratchet on every page, and MELODY shows the Notes of the channel in focus.
 Each slider sets its step's note, in semitones either way from the middle of the channel's range, and the step's column reads the note it plays now, fitted to the chord, with its degree over the chord.
 The button over a step mutes it, and its slider keeps the note for when the step is back on.
 
@@ -42,8 +43,8 @@ The picture draws what you set and what plays in two layers: the bars, quiet and
 Each bar runs from a middle line (the sliders' center) up or down to its slider's place, between a top and a foot at the ends of the channel's range, so the melody keeps its shape whatever the chord.
 The trace draws each step as a level at the note it lands on now, gliding in where the step slides, broken into its repeats where it ratchets, and thin through a rest.
 Faint lines mark the chord's root (thicker) and fifth (thinner), and at the picture's right the screen names the notes of its foot, its middle (in copper) and its top.
-The other channel's half shows only its bars, but when both channels play this sequencer, each half shows the whole picture, the other channel's dimmed.
-A channel that plays late by its **Delay** on [QUANT](../quant/#delay) lights the step it plays in its half, behind the step the sequencer is on, and its dot follows its own note.
+The other channel's half shows only its bars, but when both channels play Notes, each half shows its channel's whole picture, the other channel's dimmed.
+A channel that plays late by its **Delay** on [SOURCE](../source/#delay) lights the step it plays in its half, behind the step the sequencer is on, and its dot follows its own note.
 To watch the melody itself as it plays, **VOICES** plots each channel's last notes.
 
 <Figure name="melody-rest" />
@@ -67,23 +68,25 @@ The copper trace draws a slide as a ramp from the note the step before played, a
 
 <Figure name="melody-ratchet" />
 
-## Interval
+## Penta
 
-Interval walks a five-step phrase around the keyboard: sliders 1 to 5 are the phrase, each step a pitch up to an octave either way of the middle.
+Penta walks a five-step phrase around the keyboard: sliders 1 to 5 are the phrase, each step a pitch up to an octave either way of the middle.
+Each channel has its own Penta, with its own pages, phrase, Evolve and Bias, so two channels on Penta walk two phrases, and MELODY shows the Penta of the channel in focus.
+To play one line on both channels, set one channel's **Melody** to the other channel's notes, so that it hears that channel's Notes or Penta.
 Because the steps are free and the chord and the shifts so far decide where each one falls, each step's value reads as the note it lands on now.
 The buttons over the steps switch them off, so the phrase passes them by: an off step reads OFF and the picture leaves it blank.
 Slider 6, **Order**, walks the five steps round the **Circle** (1 2 3 4 5) or the **Star** (1 3 5 2 4, every second step, as a pentagram is drawn), each forward or back (**Circle back**, **Star back**).
 Slider 8, **Shift a pass**, moves the whole phrase by up to 12 semitones either way each time round, and at its middle the phrase stays put.
 The shift is free too, and below one semitone it reads in hundredths, so a small shift drifts the phrase through the scale and its steps change note one at a time, each on its own pass.
-The phrase plays inside a window as wide as the channel's range, and when the shift carries it past the window's edge, it folds back by the window's width.
+Every note plays inside a window as wide as the channel's Range, round Bias: a note that a step, the shift or Evolve would carry past the window's edge folds back by octaves, so the line never leaves it.
 
 Slider 7, **Evolve**, is the chance at each pass's end that a step changes, either moving a note or two up or down from where it lands or trading places with another step.
 The picture and the columns show the phrase as it has become, and turning **Evolve** back to Off keeps it that way, so you can let a phrase wander and lock it when you hear one you like.
 Moving a step's slider writes that step back into the phrase, and the phrase as it has become is saved with the patch.
 The buttons over Order, Evolve and the shift each route a modulator to their slider, as the effects' buttons do: none, the channel's LFO, envelope 1 or envelope 2, so a slow LFO on Evolve lets the phrase loosen and settle by turns.
 
-Interval has eight pages, in step with Notes, so Notes' [Pattern](../song/#pattern) on SONG arranges both.
-Interval's pages show as Notes' do: the page you edit, the page playing beside its letter, and, while another page plays, the dot for the note playing now.
+Penta has eight pages, in step with its channel's Notes, so the channel's melody [Pattern](../song/#pattern) on SONG arranges both.
+Penta's pages show as Notes' do: the page you edit, the page playing beside its letter, and, while another page plays, the dot for the note playing now.
 CODER sets **Page** and **Bias**, which leans the walk up or down.
 
 The picture draws each step as a bar from the phrase's middle (Bias plus the shift so far) up or down to its slider's pitch, so the phrase keeps its shape whatever the chord.
@@ -98,7 +101,7 @@ The step playing is lit with its way to the next step on, an arc round the circl
 
 ## Harmony
 
-Harmony builds a line note by note from the chord and a line it follows, which CODER sets: the other channel's notes by default, or Notes, Interval or the V/Oct jack.
+Harmony builds a line note by note from the chord and a line it follows, which CODER sets: the other channel's notes by default, or Notes, Penta or the V/Oct jack.
 Its sliders come in three groups, LINE, PITCH and CHANCE, and the button over each slider switches its setting off.
 
 | Slider | Sets |

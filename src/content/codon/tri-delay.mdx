@@ -1,17 +1,17 @@
 ---
-title: Tri-Delay
+title: Echo
 group: Effects
 order: 420
 summary: A stereo delay with a main loop and two more taps, free or on the clock, shown under water.
 hue: tridelay
 figures:
   - name: fx-delay-underwater
-    caption: Tri-Delay's page under water, the kelp its echoes and the beams of light the beats.
+    caption: Echo's page under water, the kelp its echoes and the beams of light the beats.
 ---
 
-Tri-Delay repeats the sound every **Time**, each echo fed back to make the next, so the echoes fall at one, two and three times **Time** and on.
+Echo repeats the sound every **Time**, each echo fed back to make the next, so the echoes fall at one, two and three times **Time** and on.
 Two more taps, 1 and 3, read the same echoes a little before and after the main one, so every repeat carries a small accent pattern.
-With **Time spread** at zero those two taps are silent, and Tri-Delay is a plain echo.
+With **Time spread** at zero those two taps are silent, and every repeat is plain.
 
 <Figure name="fx-delay-underwater" />
 
@@ -37,8 +37,8 @@ The mode is the time base that **Time** is counted in:
 - How far the two extra taps, 1 and 3, move away from the main one in time.
 - How much of each echo is fed back to make the next.
 - The level of the two extra taps.
-- Darkens or thins every repeat while leaving the first echo as it was.
-- Smears the repeats through a chain of allpasses in the loop.
+- Darkens or thins the echoes, as a tape delay does: flat at center, and each echo once more than the one before, the first included.
+- Smears each echo into a soft wash, the first echo too, and every repeat more than the last: at full, the first spreads over about 60 ms and later repeats toward 90 ms. The echoes keep their time, and at the bottom each echo is a clean copy.
 - In its lower half, spreads taps 1 and 3 across the stereo field, and in its upper half, throws the echoes from side to side, ping-pong.
 - How much of the echoes replaces the dry sound.
 

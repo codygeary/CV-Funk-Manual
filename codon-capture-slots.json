@@ -33,7 +33,7 @@
    "name": "melody-both-seqs",
    "page": "two-channels",
    "section": "The channel in focus",
-   "caption": "MELODY with channel I on Notes and channel II on Interval, channel II in focus, bright and outlined.",
+   "caption": "MELODY with channel I on Notes and channel II on Penta, channel II in focus, bright and outlined.",
    "file": "melody-both-seqs.png"
   },
   {
@@ -243,7 +243,7 @@
    "name": "fx-chain-lanes",
    "page": "chain",
    "section": "The Chain",
-   "caption": "The Chain, with Fuzzy and Tri-Delay on channel I, Tatami and HotPot on II, and Haze on EXT, the third stage of I skipped.",
+   "caption": "The Chain, with Fuzzy and Echo on channel I, Tatami and HotPot on II, and Haze on EXT, the third stage of I skipped.",
    "file": "fx-chain-lanes.png"
   },
   {
@@ -257,14 +257,14 @@
    "name": "fx-chain-ext-joins",
    "page": "chain",
    "section": "Sharing an effect",
-   "caption": "EXT joining the channels' HotPot in the last column: one HotPot with three rails, Stir for channel I, Shabu for II and Fan for EXT, after EXT's own Tri-Delay.",
+   "caption": "EXT joining the channels' HotPot in the last column: one HotPot with three rails, Stir for channel I, Shabu for II and Fan for EXT, after EXT's own Echo.",
    "file": "fx-chain-ext-joins.png"
   },
   {
    "name": "fx-recipe-pedalboard",
    "page": "chains-to-try",
    "section": "Pedalboard",
-   "caption": "Pedalboard: Fuzzy, Haze and Tri-Delay on channel I, with HotPot alone on channel II.",
+   "caption": "Pedalboard: Fuzzy, Haze and Echo on channel I, with HotPot alone on channel II.",
    "file": "fx-recipe-pedalboard.png"
   },
   {
@@ -278,42 +278,42 @@
    "name": "fx-recipe-ambient-pad",
    "page": "chains-to-try",
    "section": "Ambient pad",
-   "caption": "Ambient pad: Haze, Dusk and HotPot on Fan on channel I, with Tri-Delay on channel II.",
+   "caption": "Ambient pad: Haze, Dusk and HotPot on Fan on channel I, with Echo on channel II.",
    "file": "fx-recipe-ambient-pad.png"
   },
   {
    "name": "fx-recipe-bass-grit",
    "page": "chains-to-try",
    "section": "Bass grit",
-   "caption": "Bass grit: Tri-Delay and Haze on channel I, with Fuzzy on Roundhouse and Tatami on channel II.",
+   "caption": "Bass grit: Echo and Haze on channel I, with Fuzzy on Roundhouse and Tatami on channel II.",
    "file": "fx-recipe-bass-grit.png"
   },
   {
    "name": "fx-recipe-fuzz-into-grains",
    "page": "chains-to-try",
    "section": "Fuzz into grains",
-   "caption": "Fuzz into grains: Fuzzy on Kaleido, Dusk and Tri-Delay on channel I, with Haze on channel II.",
+   "caption": "Fuzz into grains: Fuzzy on Kaleido, Dusk and Echo on channel I, with Haze on channel II.",
    "file": "fx-recipe-fuzz-into-grains.png"
   },
   {
    "name": "fx-recipe-one-delay",
    "page": "chains-to-try",
    "section": "One delay",
-   "caption": "One delay: both channels into one Tri-Delay in the middle column, then HotPot for both.",
+   "caption": "One delay: both channels into one Echo in the middle column, then HotPot for both.",
    "file": "fx-recipe-one-delay.png"
   },
   {
    "name": "fx-recipe-fold-and-smear",
    "page": "chains-to-try",
    "section": "Fold and smear",
-   "caption": "Fold and smear: Tatami, Haze and Dusk on channel I, with Tri-Delay and HotPot on channel II.",
+   "caption": "Fold and smear: Tatami, Haze and Dusk on channel I, with Echo and HotPot on channel II.",
    "file": "fx-recipe-fold-and-smear.png"
   },
   {
    "name": "fx-recipe-dirty-dub",
    "page": "chains-to-try",
    "section": "Dirty dub",
-   "caption": "Dirty dub: Fuzzy on Buzzsaw, Tri-Delay and HotPot on Stir on channel I, with Tatami and the same HotPot on Shabu on channel II.",
+   "caption": "Dirty dub: Fuzzy on Buzzsaw, Echo and HotPot on Stir on channel I, with Tatami and the same HotPot on Shabu on channel II.",
    "file": "fx-recipe-dirty-dub.png"
   },
   {
@@ -326,8 +326,8 @@
   {
    "name": "fx-delay-underwater",
    "page": "tri-delay",
-   "section": "Tri-Delay",
-   "caption": "Tri-Delay's page under water, the kelp its echoes and the beams of light the beats.",
+   "section": "Echo",
+   "caption": "Echo's page under water, the kelp its echoes and the beams of light the beats.",
    "file": "fx-delay-underwater.png"
   },
   {
@@ -408,32 +408,11 @@
    "file": "fx-tatami.png"
   },
   {
-   "name": "fx-dusk-wash",
+   "name": "fx-dusk",
    "page": "dusk",
    "section": "Dusk",
-   "caption": "Dusk on Wash: each firefly is a fragment, threaded down to where it was cut from the skyline.",
-   "file": "fx-dusk-wash.png"
-  },
-  {
-   "name": "fx-dusk-hold",
-   "page": "dusk",
-   "section": "The textures",
-   "caption": "Dusk on Hold, its fragments gathered on the held note.",
-   "file": "fx-dusk-hold.png"
-  },
-  {
-   "name": "fx-dusk-shimmer",
-   "page": "dusk",
-   "section": "The picture",
-   "caption": "Dusk on Shimmer.",
-   "file": "fx-dusk-shimmer.png"
-  },
-  {
-   "name": "fx-dusk-grain",
-   "page": "dusk",
-   "section": "Sliders",
-   "caption": "Dusk on Grain, its fragments too brief for many to show in one still.",
-   "file": "fx-dusk-grain.png"
+   "caption": "Dusk on a slow phrase: each firefly is a fragment at the pitch it sounds, threaded down to where it was cut from the skyline.",
+   "file": "fx-dusk.png"
   },
   {
    "name": "fx-volvox",
@@ -474,7 +453,7 @@
    "name": "source",
    "page": "source",
    "section": "SOURCE",
-   "caption": "SOURCE with channel I on the V/Oct and GATE jacks and channel II on Interval and Picus II, each running into its instrument.",
+   "caption": "SOURCE with channel I on the V/Oct and GATE jacks and channel II on Penta and Picus II, each running into its instrument.",
    "file": "source.png"
   },
   {
@@ -487,7 +466,7 @@
   {
    "name": "source-delay",
    "page": "source",
-   "section": "Delay on the picture",
+   "section": "Degree and Delay",
    "caption": "Channel II on channel I's Notes and Picus I, two steps behind: Delay's capsule holds the notes waiting to play.",
    "file": "source-delay.png"
   },
@@ -536,8 +515,8 @@
   {
    "name": "melody-interval",
    "page": "melody",
-   "section": "Interval",
-   "caption": "Interval's phrase about its middle, G#3, which the shift has walked four semitones under Bias, with the copper trace showing what plays.",
+   "section": "Penta",
+   "caption": "Penta's phrase about its middle, G#3, which the shift has walked four semitones under Bias, with the copper trace showing what plays.",
    "file": "melody-interval.png"
   },
   {
@@ -572,7 +551,7 @@
    "name": "quant-2",
    "page": "quant",
    "section": "Scale",
-   "caption": "The Scale view, Scale I and Scale II side by side on their keyboards, the buttons' keys over the columns, and each scale's Preset, Recall, Save to and Tuning under it.",
+   "caption": "The Scale view, Scale I and Scale II side by side on their keyboards, the buttons' keys over the columns, and each scale's Preset, Recall, Save to and Root under it.",
    "file": "quant-2.png"
   },
   {
@@ -625,13 +604,6 @@
    "file": "clock.png"
   },
   {
-   "name": "chord",
-   "page": "chord",
-   "section": "Generate",
-   "caption": "Generate on Manual, where the family writes nothing and the chords are set by hand.",
-   "file": "chord.png"
-  },
-  {
    "name": "chord-states",
    "page": "chord",
    "section": "Progression",
@@ -644,6 +616,13 @@
    "section": "Progression",
    "caption": "Page I, the start of a Lydian progression, named with its numerals and its feel.",
    "file": "chord-progression-pages.png"
+  },
+  {
+   "name": "chord",
+   "page": "chord",
+   "section": "Generate",
+   "caption": "Generate on Manual, where the family writes nothing and the chords are set by hand.",
+   "file": "chord.png"
   },
   {
    "name": "chord-generate-pages",
@@ -705,14 +684,14 @@
    "name": "song",
    "page": "song",
    "section": "The timeline",
-   "caption": "Slots, the song playing: B on the second of its two passes, the lanes of the sequencers in use under the blocks, and the chords of the slot under the cursor on CODER's card.",
+   "caption": "Slots, the song playing: B on the second of its two passes, each channel's lanes under the blocks beside its badge, and the chords of the slot under the cursor on CODER's card.",
    "file": "song.png"
   },
   {
    "name": "song-2",
    "page": "song",
    "section": "Pattern",
-   "caption": "Notes' Pattern, its cursor a box round Notes' lane under the slot: Notes follows the song, so its first slider reads follows, and raising it gives Notes an order of its own.",
+   "caption": "Channel I's Notes Pattern, named I Notes in the info box, its cursor a ring round the lane's cell under the slot: the lane follows the song, so its first slider reads follows.",
    "file": "song-2.png"
   },
   {
@@ -733,7 +712,7 @@
    "name": "memory-sheet-rhythms",
    "page": "memory",
    "section": "Load and save",
-   "caption": "Slot A2's sheet: channel I on Pulse as a gate wave, channel II's Interval phrase moving up each pass, and Picus II's hits with an accent, an off hit, a rest and a roll.",
+   "caption": "Slot A2's sheet: channel I on Pulse as a gate wave, channel II's Penta phrase moving up each pass, and Picus II's hits with an accent, an off hit, a rest and a roll.",
    "file": "memory-sheet-rhythms.png"
   },
   {
@@ -922,7 +901,7 @@
    "name": "slim-view-fx-four",
    "page": "slim-pages",
    "section": "MIXER",
-   "caption": "The View on FX: channel I's Dusk, Haze and Tri-Delay, then channel II's HotPot, each as its own page draws it.",
+   "caption": "The View on FX: channel I's Dusk, Haze and Echo, then channel II's HotPot, each as its own page draws it.",
    "file": "slim-view-fx-four.png"
   },
   {

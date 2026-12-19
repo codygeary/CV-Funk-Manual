@@ -11,8 +11,9 @@ figures:
     caption: "The Route view: each of the instrument's sliders, its button routing the LFO there and its slider how far the LFO moves it."
 ---
 
-Each channel has one LFO, of the kind its **LFO** column on [SOURCE](../source/) picks: **Free** or **Step Wave**.
+Each channel has one LFO, of the kind the LFO view's mode picks: **Free** or **Step Wave**, CODER's last setting there, named **Kind**.
 Pressing **LFO** again steps between its two views: the LFO itself, Free or Step Wave, and its Route.
+While nothing is routed to a channel's LFO, its picture carries a small not routed tag: route the LFO to the instrument's sliders on the Route view, or to an effect, Penta or FM with their own buttons.
 
 ## Free
 
@@ -21,7 +22,7 @@ Pressing **LFO** again steps between its two views: the LFO itself, Free or Step
 **Depth** sets how far the LFO moves the sliders it reaches, and **Rate** how fast it runs, free rather than restarting on a note or a bar.
 The LFO's wave is the sum of five harmonics, each with its own slider, so the first harmonic alone is a sine and the others add shape.
 The button over a harmonic lets it drift against the others, at a speed **Drift rate** sets from x0.25 to x4, so the wave slowly changes shape.
-Each drifting harmonic wanders up to a whole cycle out of line and back, and because every setting of the LFO is on its sliders, CODER has no job on this view.
+Each drifting harmonic wanders up to a whole cycle out of line and back, and because every other setting of the LFO is on its sliders, CODER sets only the **Kind** on this view.
 
 ## Step Wave
 
@@ -35,8 +36,9 @@ The button over a stage steps what its slider sets, and the pill names it, so ev
 | **Ratchet** | how many times its shape plays within it, x1 to x8 |
 | **Shift** | how early or late it starts, borrowing time from the stage before it, so the cycle keeps its length |
 
-CODER sets how long each stage lasts, 1, 2, 4, 8 or 16 of the clock's steps, and every stage plays, so a cycle is always eight stages long and a stage at no level is a rest.
-Step Wave starts its cycle over where the song starts its patterns over, at its top and at the slot that Loop goes back to, so it stays in step with the song.
+CODER sets how long each stage lasts, 1, 2, 4, 8 or 16 of the clock's steps, and a push moves it on to the **Kind**.
+Every stage plays, so a cycle is always eight stages long and a stage at no level is a rest.
+So that it stays in step with Pulse, Step Wave starts its cycle over when the song's patterns do: when RUN starts the song and at each reset.
 The stages' levels are their depth, so on Step Wave the LFO always runs at full depth, and the picture draws one cycle with a dot at the place playing.
 
 ## Route
@@ -46,6 +48,6 @@ The stages' levels are their depth, so on Step Wave the LFO always runs at full 
 The Route view has a column for each of the instrument's sliders, and the button over each routes the LFO there or takes it away, in place of an envelope routed there.
 Each slider sets how far the LFO moves the instrument's slider over it, from -100% at the foot through none at the middle to +100% at the top, so one LFO can open a filter while it closes another, the way ENV's Route sets each envelope's depth.
 The instrument's own settings stay where they are on this view: they are MODEL's.
-These depths are the instrument's alone: an effect or Interval routed to the LFO takes it at full depth.
+These depths are the instrument's alone: an effect or Penta routed to the LFO takes it as the LFO's own view sets it.
 
 <Note>A cable in **MOD** can take the place of the LFO, on the channels the MOD page sends it to. While it stands in for the LFO of the channel in focus, the LFO page's sliders set how much of MOD each routed slider takes, from inverted at the bottom through off in the middle to full at the top: see [MOD](../mod/).</Note>
