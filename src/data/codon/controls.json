@@ -458,7 +458,7 @@
   },
   {
    "id": 8,
-   "tip": "Delay: Off",
+   "tip": "LFO: Free",
    "about": ""
   },
   {
@@ -478,7 +478,7 @@
   },
   {
    "id": 12,
-   "tip": "Delay: Off",
+   "tip": "LFO: Free",
    "about": ""
   },
   {
@@ -595,7 +595,7 @@
   },
   {
    "id": 8,
-   "tip": "Delay: Off",
+   "tip": "LFO: Free",
    "about": ""
   },
   {
@@ -615,7 +615,7 @@
   },
   {
    "id": 12,
-   "tip": "Delay: 2 steps",
+   "tip": "LFO: Free",
    "about": ""
   },
   {
@@ -732,7 +732,7 @@
   },
   {
    "id": 8,
-   "tip": "Delay: Off",
+   "tip": "LFO: Free",
    "about": ""
   },
   {
@@ -752,7 +752,7 @@
   },
   {
    "id": 12,
-   "tip": "Delay: Off",
+   "tip": "LFO: Free",
    "about": ""
   },
   {
@@ -3412,7 +3412,7 @@
   },
   {
    "id": 51,
-   "tip": "Bus speed: 0.16 Hz",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -3494,42 +3494,42 @@
  "lfo-2": [
   {
    "id": 5,
-   "tip": "B-A mix: 50% A",
+   "tip": "B-A mix LFO: off, +100%",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Beat: +0.0 cents",
+   "tip": "Beat LFO: off, +100%",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Grit: x1.00",
+   "tip": "Grit LFO: off, +100%",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Filter: 235 Hz",
+   "tip": "Filter LFO: +60%",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Emphasis: 5.0",
+   "tip": "Emphasis LFO: off, +100%",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Filter contour: 60%",
+   "tip": "Filter contour LFO: off, +100%",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Decay: 235 ms",
+   "tip": "Decay LFO: -40%",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Snarl: 0%",
+   "tip": "Snarl LFO: off, +100%",
    "about": ""
   },
   {
@@ -3549,7 +3549,7 @@
   },
   {
    "id": 19,
-   "tip": "Filter: none",
+   "tip": "Filter: LFO",
    "about": ""
   },
   {
@@ -3564,7 +3564,7 @@
   },
   {
    "id": 22,
-   "tip": "Decay: none",
+   "tip": "Decay: LFO",
    "about": ""
   },
   {
@@ -3751,7 +3751,7 @@
   },
   {
    "id": 51,
-   "tip": "Bus speed: 0.16 Hz",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -3913,7 +3913,7 @@
   },
   {
    "id": 51,
-   "tip": "Bus speed: 0.16 Hz",
+   "tip": "Not used",
    "about": "Push: next. Hold and turn: mode"
   },
   {
@@ -17102,61 +17102,61 @@
  "extmod": [
   {
    "id": 5,
-   "tip": "Goes to: Both",
-   "about": ""
-  },
-  {
-   "id": 6,
-   "tip": "Replaces: LFO",
-   "about": ""
-  },
-  {
-   "id": 7,
-   "tip": "Depth: +100%",
-   "about": ""
-  },
-  {
-   "id": 8,
-   "tip": "Level: 100%",
-   "about": ""
-  },
-  {
-   "id": 9,
-   "tip": "Goes to: Ch I",
-   "about": ""
-  },
-  {
-   "id": 10,
-   "tip": "Wet: 100%",
-   "about": ""
-  },
-  {
-   "id": 11,
    "tip": "Depth: 0%",
    "about": ""
   },
   {
-   "id": 12,
+   "id": 6,
    "tip": "Goes to: Ch I",
    "about": ""
   },
   {
-   "id": 18,
-   "tip": "Depth: on",
+   "id": 7,
+   "tip": "Level: 100%",
    "about": ""
   },
   {
-   "id": 19,
+   "id": 8,
+   "tip": "Goes to: Ch I",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Wet: 100%",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Goes to: Both",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "Replaces: LFO",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Depth: +100%",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Depth: jack",
+   "about": ""
+  },
+  {
+   "id": 18,
    "tip": "Level: on",
    "about": ""
   },
   {
-   "id": 21,
+   "id": 20,
    "tip": "Wet: none",
    "about": ""
   },
   {
-   "id": 22,
+   "id": 23,
    "tip": "Depth: on",
    "about": ""
   },
@@ -18824,12 +18824,12 @@
   },
   {
    "id": 10,
-   "tip": "Step pitch: C4",
+   "tip": "Order: Circle",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Step pitch: D#3",
+   "tip": "Evolve: Off",
    "about": ""
   },
   {
@@ -18864,194 +18864,17 @@
   },
   {
    "id": 21,
-   "tip": "Step 6 on",
+   "tip": "Order: none",
    "about": ""
   },
   {
    "id": 22,
-   "tip": "Step 7 on",
+   "tip": "Evolve: none",
    "about": ""
   },
   {
    "id": 23,
-   "tip": "Shift on",
-   "about": ""
-  },
-  {
-   "id": 26,
-   "tip": "Run / stop",
-   "about": ""
-  },
-  {
-   "id": 29,
-   "tip": "Channel I / II",
-   "about": ""
-  },
-  {
-   "id": 49,
-   "tip": "MEMORY: save and load",
-   "about": ""
-  },
-  {
-   "id": 51,
-   "tip": "Page: A",
-   "about": "Push: next. Hold and turn: mode"
-  },
-  {
-   "id": 70,
-   "tip": "VOICES: tuning",
-   "about": ""
-  },
-  {
-   "id": 71,
-   "tip": "MODEL: the instrument",
-   "about": "Twice: instrument defaults"
-  },
-  {
-   "id": 72,
-   "tip": "ENV: envelopes",
-   "about": ""
-  },
-  {
-   "id": 73,
-   "tip": "LFO",
-   "about": ""
-  },
-  {
-   "id": 74,
-   "tip": "SOURCE: what plays",
-   "about": ""
-  },
-  {
-   "id": 75,
-   "tip": "QUANT: quantizer",
-   "about": ""
-  },
-  {
-   "id": 76,
-   "tip": "FX: effects",
-   "about": ""
-  },
-  {
-   "id": 77,
-   "tip": "MIXER",
-   "about": ""
-  },
-  {
-   "id": 87,
-   "tip": "MOD: EXT, FM and MOD in",
-   "about": ""
-  },
-  {
-   "id": 88,
-   "tip": "CLOCK",
-   "about": ""
-  },
-  {
-   "id": 89,
-   "tip": "MELODY",
-   "about": ""
-  },
-  {
-   "id": 90,
-   "tip": "CHORD: progression",
-   "about": ""
-  },
-  {
-   "id": 91,
-   "tip": "RHYTHM",
-   "about": ""
-  },
-  {
-   "id": 93,
-   "tip": "VIEW: visualizer",
-   "about": ""
-  },
-  {
-   "id": 94,
-   "tip": "SONG",
-   "about": ""
-  }
- ],
- "melody-interval-busy": [
-  {
-   "id": 5,
-   "tip": "Step pitch: D#3",
-   "about": ""
-  },
-  {
-   "id": 6,
-   "tip": "Step pitch: C3",
-   "about": ""
-  },
-  {
-   "id": 7,
-   "tip": "Step pitch: G3",
-   "about": ""
-  },
-  {
-   "id": 8,
-   "tip": "Step pitch: G3",
-   "about": ""
-  },
-  {
-   "id": 9,
-   "tip": "Step pitch: D#4",
-   "about": ""
-  },
-  {
-   "id": 10,
-   "tip": "Step pitch: C4",
-   "about": ""
-  },
-  {
-   "id": 11,
-   "tip": "Step pitch: D#3",
-   "about": ""
-  },
-  {
-   "id": 12,
-   "tip": "Shift a pass: -2.0 st",
-   "about": ""
-  },
-  {
-   "id": 16,
-   "tip": "Step 1 on",
-   "about": ""
-  },
-  {
-   "id": 17,
-   "tip": "Step 2 on",
-   "about": ""
-  },
-  {
-   "id": 18,
-   "tip": "Step 3 on",
-   "about": ""
-  },
-  {
-   "id": 19,
-   "tip": "Step 4 on",
-   "about": ""
-  },
-  {
-   "id": 20,
-   "tip": "Step 5 on",
-   "about": ""
-  },
-  {
-   "id": 21,
-   "tip": "Step 6 on",
-   "about": ""
-  },
-  {
-   "id": 22,
-   "tip": "Step 7 on",
-   "about": ""
-  },
-  {
-   "id": 23,
-   "tip": "Shift on",
+   "tip": "Shift a pass: none",
    "about": ""
   },
   {
@@ -19614,12 +19437,32 @@
   },
   {
    "id": 7,
-   "tip": "Snap to: Chord",
+   "tip": "Degree: Off",
    "about": ""
   },
   {
    "id": 8,
+   "tip": "Delay: Off",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Snap to: Chord",
+   "about": ""
+  },
+  {
+   "id": 10,
    "tip": "Hold: Each note",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "Degree: Off",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Delay: Off",
    "about": ""
   },
   {
@@ -19736,17 +19579,27 @@
   },
   {
    "id": 8,
-   "tip": "Preset: Major pentatonic",
+   "tip": "Tuning: Equal",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Recall: Slot 1",
+   "tip": "Preset: Major pentatonic",
    "about": ""
   },
   {
    "id": 10,
+   "tip": "Recall: Slot 1",
+   "about": ""
+  },
+  {
+   "id": 11,
    "tip": "Save to: none",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Tuning: Equal",
    "about": ""
   },
   {
@@ -25444,12 +25297,12 @@
   },
   {
    "id": 10,
-   "tip": "Step pitch: F4",
+   "tip": "Order: Circle",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Step pitch: F4",
+   "tip": "Evolve: Off",
    "about": ""
   },
   {
@@ -25484,17 +25337,17 @@
   },
   {
    "id": 21,
-   "tip": "Step 6 on",
+   "tip": "Order: none",
    "about": ""
   },
   {
    "id": 22,
-   "tip": "Step 7 on",
+   "tip": "Evolve: none",
    "about": ""
   },
   {
    "id": 23,
-   "tip": "Shift on",
+   "tip": "Shift a pass: none",
    "about": ""
   },
   {
@@ -29445,12 +29298,12 @@
   },
   {
    "id": 10,
-   "tip": "Step pitch: D#4",
+   "tip": "Order: Circle",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Step pitch: D#4",
+   "tip": "Evolve: Off",
    "about": ""
   },
   {
@@ -29485,17 +29338,17 @@
   },
   {
    "id": 21,
-   "tip": "Step 6 on",
+   "tip": "Order: none",
    "about": ""
   },
   {
    "id": 22,
-   "tip": "Step 7 on",
+   "tip": "Evolve: none",
    "about": ""
   },
   {
    "id": 23,
-   "tip": "Shift on",
+   "tip": "Shift a pass: none",
    "about": ""
   },
   {
@@ -29799,12 +29652,12 @@
   },
   {
    "id": 10,
-   "tip": "Step pitch: A#3",
+   "tip": "Order: Circle",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Step pitch: A#3",
+   "tip": "Evolve: Off",
    "about": ""
   },
   {
@@ -29839,17 +29692,17 @@
   },
   {
    "id": 21,
-   "tip": "Step 6 on",
+   "tip": "Order: none",
    "about": ""
   },
   {
    "id": 22,
-   "tip": "Step 7 on",
+   "tip": "Evolve: none",
    "about": ""
   },
   {
    "id": 23,
-   "tip": "Shift on",
+   "tip": "Shift a pass: none",
    "about": ""
   },
   {
@@ -30836,12 +30689,32 @@
   },
   {
    "id": 7,
-   "tip": "Snap to: Key scale",
+   "tip": "Degree: Off",
    "about": ""
   },
   {
    "id": 8,
+   "tip": "Delay: Off",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Snap to: Key scale",
+   "about": ""
+  },
+  {
+   "id": 10,
    "tip": "Hold: Each note",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "Degree: Off",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Delay: Off",
    "about": ""
   },
   {

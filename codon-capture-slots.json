@@ -81,7 +81,7 @@
   {
    "name": "lfo",
    "page": "lfo",
-   "section": "The LFO",
+   "section": "Free",
    "caption": "The LFO view, its wave drawn from its harmonics.",
    "file": "lfo.png"
   },
@@ -89,7 +89,7 @@
    "name": "lfo-2",
    "page": "lfo",
    "section": "Route",
-   "caption": "The Route view, the instrument's sliders each with its modulator.",
+   "caption": "The Route view: each of the instrument's sliders, its button routing the LFO there and its slider how far the LFO moves it.",
    "file": "lfo-2.png"
   },
   {
@@ -487,7 +487,7 @@
   {
    "name": "source-delay",
    "page": "source",
-   "section": "Delay",
+   "section": "Delay on the picture",
    "caption": "Channel II on channel I's Notes and Picus I, two steps behind: Delay's capsule holds the notes waiting to play.",
    "file": "source-delay.png"
   },
@@ -565,14 +565,14 @@
    "name": "quant",
    "page": "quant",
    "section": "Quantizer",
-   "caption": "The Quantizer view, both channels on Chord, each with its keyboard of the notes let through.",
+   "caption": "The Quantizer view, each channel's four columns under its keyboard of the notes let through.",
    "file": "quant.png"
   },
   {
    "name": "quant-2",
    "page": "quant",
    "section": "Scale",
-   "caption": "The Scale view, Scale I and Scale II side by side, each on its keyboard with its name and count of notes, and each scale's Preset, Recall and Save to under it.",
+   "caption": "The Scale view, Scale I and Scale II side by side on their keyboards, the buttons' keys over the columns, and each scale's Preset, Recall, Save to and Tuning under it.",
    "file": "quant-2.png"
   },
   {

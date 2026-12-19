@@ -2,21 +2,34 @@
 title: MOD
 group: Sound
 order: 250
-summary: "The jacks that bring modulation and sound in: MOD in place of an LFO or an envelope, EXT audio, and FM."
+summary: "The jacks that bring modulation and sound in: FM, from its jack or a channel's LFO or envelope, EXT audio, and MOD in place of an LFO or an envelope."
 hue: extmod
 figures:
   - name: extmod
     caption: "MOD with nothing patched: EXT's meter and scope on the left, a lane each for MOD and FM on the right."
 ---
 
-The **MOD** page sets where the **MOD**, **EXT** and **FM** jacks go, and draws what comes in on each.
-The columns run in three groups under their banners, MOD first, then EXT, then FM, and a group's columns are dimmed while its jack is empty.
+The **MOD** page sets where the **FM**, **EXT** and **MOD** jacks go, and draws what comes in on each.
+The columns run in three groups under their banners, in the order of the jacks: FM first, then EXT, then MOD, and a group's columns are dimmed while its jack is empty.
 
 <Figure name="extmod" />
 
+## FM
+
+The first two columns are FM: its **Depth**, either way from none at the center, and where it **Goes to**: channel I, channel II or both.
+The button over **Depth** picks what FM plays: the **FM** jack, or the **LFO**, envelope 1 (**E1**) or envelope 2 (**E2**) of each channel it goes to, so a channel can have vibrato from its LFO or a pitch sweep from an envelope with nothing patched.
+An LFO moves the pitch up to 5 V either way and an envelope up to 10 V, as a cable in the jack would, and where MOD stands in for that LFO or envelope, FM follows MOD.
+How far a volt moves the pitch is each instrument's own, as [the jacks](../jacks/) list it, so a little Depth goes a long way on Mala and Zephyr, which take FM as a share of their frequency.
+
+## EXT
+
+The next three columns are EXT, the audio input: its **Level**, with a button over it that mutes EXT, where it **Goes to**, and how much of it is **Wet**.
+EXT can go to the mix, where it runs through the effects like a third channel, or into channel I's or channel II's instrument, which plays it through its own sound (Glass's bowls ring with it in sympathy, for example).
+**Wet** counts only while EXT goes to the mix, and the button over it names the effects EXT runs through, chosen on the Chain.
+
 ## MOD
 
-The first three columns are MOD, a modulator from outside that stands in for one of a channel's own.
+The last three columns are MOD, a modulator from outside that stands in for one of a channel's own.
 
 | Column | Sets |
 |---|---|
@@ -28,14 +41,3 @@ In the LFO's place, MOD moves the instrument's sliders that the LFO's Route send
 In an envelope's place, MOD rides that envelope's own routes and depths, set on [ENV](../env/), whose Route view tags them MOD.
 The LFO or ENV page draws MOD's trace for as long as MOD stands in, and once MOD is unpatched or switched off, every channel's own LFO and envelopes play again.
 MOD can also come from the [looper](../source/#looper) on SOURCE, which records this jack: with the looper's **From** on Loop, these columns send the loop in the jack's place.
-
-## EXT
-
-The next three columns are EXT, the audio input: its **Level**, with a button over it that mutes EXT, where it **Goes to**, and how much of it is **Wet**.
-EXT can go to the mix, where it runs through the effects like a third channel, or into channel I's or channel II's instrument, which plays it through its own sound (Glass's bowls ring with it in sympathy, for example).
-**Wet** counts only while EXT goes to the mix, and the button over it names the effects EXT runs through, chosen on the Chain.
-
-## FM
-
-The last two columns are FM: its **Depth**, either way from none at the center, with a button over it that mutes FM, and where it **Goes to**: channel I, channel II or both.
-
