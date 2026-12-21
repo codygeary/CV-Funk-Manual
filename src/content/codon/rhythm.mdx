@@ -2,7 +2,7 @@
 title: RHYTHM
 group: Sequence
 order: 530
-summary: "The gates each channel plays: its own Picus with its own Feel, the Pulse gate sequencer, or the GATE jack."
+summary: "The gates each channel plays: its own Picus with its own Feel, the Pulse gate sequencer, the GATE jack, the clock, or its loop."
 hue: rhythm
 figures:
   - name: rhythm
@@ -17,10 +17,12 @@ figures:
     caption: "Pulse in channel I's half, its lane in two rows of step pills with steps 1 to 8 on the columns (the row with copper rims) and step 3 on x2, and Picus II in channel II's half."
   - name: rhythm-pulse
     caption: "Pulse with RHYTHM pressed again, steps 9 to 16 on the columns: step 9 at Max is tied into step 10, one long pill."
+  - name: rhythm-loop-2
+    caption: "Both channels' gates on Loop, channel I's in focus, the head on the gate playing now."
 ---
 
 **RHYTHM** shows what plays each channel's gates, chosen on [SOURCE](../source/), with the channel in focus outlined and the other's beside it, dimmed, as on [MELODY](../melody/).
-The sources are Picus, Pulse, the GATE jack, the clock, the looper's Loop and the other channel's gates.
+The sources are Picus, Pulse, the GATE jack, the clock, the channel's own Loop and the other channel's gates.
 Picus is each channel's own: Picus I for channel I and Picus II for channel II.
 To play one rhythm on both channels, set channel II's **Gates** to channel I's gates.
 Pressing **RHYTHM** again steps through the views of the source in focus.
@@ -105,7 +107,7 @@ Pulse takes its channel's half of the screen, as a Picus does, and the other hal
 Its lane shows as two rows of eight step pills, each gate a capsule as long as its width, and a gate shorter than a dot shows as a smaller dot.
 Steps tied at Max show as one long pill, and each step that plays is numbered under it.
 The columns edit the row with copper rims and bright numbers, and pressing **RHYTHM** again steps between its two views, **Pulse 1-8** and **Pulse 9-16**.
-CODER picks the **Page**, from A to H, and sets the length of the channel's lane (**I length** or **II length**, up to 16 steps) and the **Rate**, how fast the steps run against the clock.
+CODER picks the **Edit page**, from A to H, and sets the length of the channel's lane (**I length** or **II length**, up to 16 steps) and the **Rate**, how fast the steps run against the clock.
 Rate is x2 in a fresh patch and shows at the half's top right.
 Each channel's lane plays Pulse's pages in the order that the channel's gates [Pattern](../song/#pattern) on SONG sets, so the two lanes can be on different pages.
 The pages run straight through the song and round its loops, starting over only when RUN starts the song or a reset arrives.
@@ -115,4 +117,12 @@ The pages run straight through the song and round its loops, starting over only 
 ## The GATE jack and the clock
 
 On the jack, the channel plays the gates on its GATE jack, and CODER sets **Straight**, as they come, or **Quantized**, each gate held until the next clock step.
-On the clock, the channel plays a gate on every step.
+On the clock, the channel plays a gate on every step, and CODER has nothing to set.
+
+## Loop
+
+On Loop, the channel plays the gates of the loop that you [recorded on SOURCE](../source/#loops), each drawn as a capsule as long as its gate.
+CODER sets **Straight**, as they were played, or **Quantized**, each gate held until the next clock step, as on the GATE jack.
+How the loop plays, from its start to its speed, is set on [MELODY](../melody/#loop) for its notes and gates together.
+
+<Figure name="rhythm-loop-2" />

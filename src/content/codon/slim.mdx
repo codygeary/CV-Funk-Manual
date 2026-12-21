@@ -41,7 +41,8 @@ Its channels play from its V/OCT and GATE jacks rather than a sequencer of its o
 
 Each channel plays its own jacks: channel I plays V/OCT I and GATE I, and channel II plays V/OCT II and GATE II.
 So that one channel can follow the other, [SOURCE](../slim-pages/#source) sets what plays each channel's notes and gates.
-A channel's notes can come from its own V/OCT jack, the other channel's notes or Harmony, and its gates from its own GATE jack, the other channel's gates or the clock.
+A channel's notes can come from its own V/OCT jack, the other channel's notes, Harmony or its loop, and its gates from its own GATE jack, the other channel's gates, the clock or its loop.
+So that a phrase you play can go on by itself, each channel records a [loop](../slim-pages/#the-loops) from its jacks, and MOD has one of its own.
 A patch saved before SOURCE came to the Slim loads as it played, each channel's rows set to what its jacks gave it then.
 
 Harmony plays a line made from the other channel's notes and the chord, so with channel II on Harmony and on channel I's gates, one sequence on V/OCT I and GATE I gives you a second part on channel II.
@@ -57,6 +58,7 @@ So that the Slim can follow a larger patch, a clock on its **CLOCK** jack sets a
 With **CLOCK** unpatched, Echo runs free, and with it patched, its mode comes back on CODER, as ENV's mode is: its time, Free, Clocked or Triplets, on the clock's beat.
 The clock also times SOURCE's **Delay**, counted in the clock's steps, and SOURCE's **Gates**: a channel whose **Gates** is on the clock plays at its own rate from ÷4 to ×4.
 Harmony can then walk on the clock with no gate from outside.
+The [loops](../slim-pages/#the-loops) keep to the clock as well: they rest while it is stopped and start from the top as it comes back.
 
 <Figure name="slim-source-clocked" />
 

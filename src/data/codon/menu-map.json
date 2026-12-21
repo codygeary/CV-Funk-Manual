@@ -24,7 +24,8 @@
       ["lfo-2", "The LFO with its rate and depth changed"]
     ]},
     "MOD": { "hue": "extmod", "page": "mod", "screens": [
-      ["extmod", "MOD, EXT and FM: where each goes, and how much"]
+      ["extmod", "MOD, EXT and FM: where each goes, and how much"],
+      ["mod-loop", "MOD's loop: its start, length, speed and glide"]
     ]},
     "FX": { "hue": "fx", "page": "fx", "screens": [
       ["fx-chain-lanes", "The Chain: each channel's effects in order"],
@@ -38,7 +39,7 @@
       ["fx-volvox", "Volvox"]
     ]},
     "MIXER": { "hue": "mixer", "page": "mixer", "screens": [
-      ["mixer", "Each channel's level, pan, wet and filter"]
+      ["mixer", "Each channel's level, duck, wet and filter"]
     ]},
     "VIEW": { "hue": "view", "page": "view", "screens": [
       ["view-ripple", "Ripple"],
@@ -49,15 +50,17 @@
       ["view-fx-1", "FX: an effect's picture in its bezel"]
     ]},
     "SOURCE": { "hue": "source", "page": "source", "screens": [
-      ["source", "What plays each channel: its melody and its gates"],
-      ["source-range", "Each channel's octave range"]
+      ["source-cable-waits", "What plays each channel: its melody, its gates and its jacks"],
+      ["source-punched-in", "A note punched in on channel I from its jacks"],
+      ["source-recording", "Channel I recording its loop"]
     ]},
     "MELODY": { "hue": "melody", "page": "melody", "screens": [
       ["melody-rest", "Notes at rest: each step's note and its degree over the chord"],
       ["melody-slide", "Notes' Slide layer"],
       ["melody-interval", "Penta"],
       ["melody-both-seqs", "Both channels' sequencers, the one in focus bright"],
-      ["melody-ch2-view", "Channel II on Harmony"]
+      ["melody-ch2-view", "Channel II on Harmony"],
+      ["melody-loop", "Channel I on its loop: its start, length and speed"]
     ]},
     "QUANT": { "hue": "quant", "page": "quant", "screens": [
       ["quant", "Each channel's Quantizer"],
@@ -72,8 +75,7 @@
     ]},
     "RUN": { "hue": "copper", "page": "clock", "screens": [] },
     "CLOCK": { "hue": "clock", "page": "clock", "screens": [
-      ["clock", "The tempo, the CLOCK and RESET jacks, and the punch-in"],
-      ["clock-coder-pushed", "CODER on the clock's next setting"]
+      ["clock", "The tempo, the beat, and the CLOCK and RESET jacks"]
     ]},
     "CHORD": { "hue": "chord", "page": "chord", "screens": [
       ["chord-states", "Progression: each chord's root and form"],
@@ -91,6 +93,7 @@
     "MEMORY": { "hue": "memory", "page": "memory", "screens": [
       ["memory", "The patch slots, by bank"],
       ["memory-sheet", "A slot's sheet: what it holds"],
+      ["memory-undo", "A save over a filled slot, taken back with a press"],
       ["memory-copy", "Copy: tap a slot to pick it up, another to copy it there"]
     ]}
   }

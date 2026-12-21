@@ -8,7 +8,7 @@ figures:
   - name: quant
     caption: The Quantizer view, each channel's four columns under its keyboard of the notes let through.
   - name: quant-2
-    caption: The Scale view, Scale I and Scale II side by side on their keyboards, the buttons' keys over the columns, and each scale's Preset, Recall, Save to and Root under it.
+    caption: The Scale view, Scale I and Scale II side by side on their keyboards, the buttons' keys and save over the columns, and each scale's Preset, Recall, Save to and Root under it.
 ---
 
 Every note a channel plays passes through that channel's own Quantizer, before the channel's pitch on [VOICES](../voices/) transposes it.
@@ -25,13 +25,15 @@ CODER sets **Snap to** for the channel in focus, the first of that channel's col
 | Column | Sets |
 |---|---|
 | **Snap to** | what the notes land on, from the tightest to the freest |
-| **Hold** | when a note takes the new chord: Each note, Live or Each beat |
+| **Hold** | when a held note takes a new chord: Each note keeps the chord the note began on, Live moves it as the chord changes, and Each beat moves it on the next beat |
 | **Range** | on Notes, how many octaves a slider's travel spans, and on Penta, how wide the window its notes fold into, each from 1 to 4, and on Harmony, the jack or Loop, Off or the octaves its notes fold into, from 1 to 4 |
+| **Degree** | moves every note up to seven steps up or down along what the channel snaps to, Off in the middle |
 
-Where a channel's notes sit is its **Octave** on [VOICES](../voices/), and its **Degree** on [SOURCE](../source/) moves them along what they snap to.
+Because every source passes through the Quantizer, **Degree** moves the notes of the jacks and the loops as it does the sequencers'.
+On Chord, +1 moves each note to the next chord tone up, on Key scale it moves the line a step of the scale, as a diatonic transpose does, and on Off it moves the notes in semitones.
+The octave a channel's notes sit in is its **Octave** on [VOICES](../voices/).
 
 A fresh channel snaps to Chord, which plays the chord as written.
-
 
 | Snap to | Lets through |
 |---|---|
@@ -50,7 +52,7 @@ A scale whose **Root** is Chord is the exception: it moves with the chord too.
 A Notes melody keeps its shape as its range changes, stretching or narrowing with it.
 A fresh channel I spans 2 octaves, and a fresh channel II, Vega's Bass preset, spans 1.
 Because each channel has its own Notes and Penta, they play in that channel's range.
-Every note stays inside the window: a note that the chord's placing, **Degree** or **Delay** on [SOURCE](../source/) carries past an edge is folded back by an octave, so it keeps its name.
+Every note stays inside the window: a note that the chord's placing, **Degree** or [SOURCE](../source/#delay)'s **Delay** carries past an edge is folded back by an octave, so it keeps its name.
 Notes' window sits around C4 and Penta's around its **Bias**, and both move with the jack's and the song's transposes.
 On Harmony, the jack or Loop, **Range** works differently: it folds the notes by octaves into a window that many octaves wide, and on Off they play as they come.
 The window sits around C4, or on Harmony around Harmony's own **Octave**.
@@ -74,14 +76,18 @@ A pentatonic on the key leaves out the two notes that clash most often, F and B 
 
 Scale I and Scale II are scales of your own, Scale I edited from channel I and Scale II from channel II, and any chord can take either as its form.
 The screen shows both side by side, each on its keyboard with its name and count of notes, and the one the channel in focus edits is bright.
-The eight buttons are C, D, E, F, G, A, B and C, so a press lets a note in or takes it out.
+Buttons 1 to 7 are the keys C, D, E, F, G, A and B, so a press lets a note in or takes it out, and C, the root, always stays in.
 Pressing two buttons side by side together toggles the sharp between them, so C and D together give C sharp.
 The row of keys over the columns shows this: each natural sits over its button and each sharp over the gap between the two buttons that make it, filled where the scale has the note.
 
 <Figure name="quant-2" />
 
 Each scale has four sliders under its keyboard, Scale I's on sliders 1 to 4 and Scale II's on 5 to 8.
-**Preset** picks one of 16 scales from Major to Chromatic, and the other two work with four slots: **Save to** keeps the scale in a slot, and **Recall** loads a slot into the scale as soon as it lands on it, in place of the notes the scale had.
+**Preset** picks one of 16 scales from Major to Chromatic, and the other two work with four slots.
+**Recall** loads a slot into the scale as soon as it lands on it, in place of the notes the scale had.
+**Save to** picks the slot to keep the scale in, and button 8, **save**, writes it there.
+The save key fills while a slot is picked, and once the scale is saved its title says so and Save to goes back to a dash.
+With a slot picked for both scales, the first press saves the scale of the channel in focus and the next press the other.
 CODER sets the Preset of the scale that the channel in focus edits.
 A fresh Scale I is Major and Scale II is Major pentatonic, and the four slots start as Major, Minor and the two pentatonics.
 

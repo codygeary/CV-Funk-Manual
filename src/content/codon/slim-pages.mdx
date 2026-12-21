@@ -26,6 +26,12 @@ figures:
     caption: "Channel II on Harmony and on channel I's gates, its notes folded into 2 octaves and played two clock steps behind."
   - name: slim-harmony
     caption: "SOURCE's Harmony view, channel II harmonizing channel I."
+  - name: slim-looper-recording
+    caption: "Looper recording channel I, in the second of its four bars, over the notes its Quantizer lets through."
+  - name: slim-looper-playing
+    caption: "Looper with four bars playing, CODER on the loop's length."
+  - name: slim-mod-loop
+    caption: "MOD loop with two bars of MOD, the head where the loop plays, and MOD from on Loop."
   - name: slim-quantizer
     caption: "QUANT: the channel's Notes and Hold, and the chord's root and form."
   - name: slim-quantizer-scale-preset
@@ -48,6 +54,8 @@ figures:
     caption: "MEMORY, bank A, its slots on the rows."
   - name: slim-memory-preview
     caption: "CODER pushed once: slot A1's sheet over the rows, with each channel's instrument and mode, the Quantizer, the effect and the key."
+  - name: slim-memory-undo
+    caption: "A patch just saved over slot A1: its row reads undo, and a tap on it takes the save back."
 ---
 
 The Slim's pages are Codon's, arranged for its rows, so each section here says what the page holds on the Slim and points to the full page for the details.
@@ -89,8 +97,8 @@ A fresh Slim plays each channel from its own V/OCT and GATE jacks, and a channel
 
 | Row | Sets |
 |---|---|
-| **Melody** | what plays the channel's notes: its V/OCT jack, Harmony, or the other channel's notes |
-| **Gates** | what plays its gates: its GATE jack, the other channel's gates, or the clock at a rate from ÷4 to ×4 |
+| **Melody** | what plays the channel's notes: its V/OCT jack, Harmony, the other channel's notes, or its [Loop](#the-loops) |
+| **Gates** | what plays its gates: its GATE jack, the other channel's gates, the clock at a rate from ÷4 to ×4, or its Loop |
 | **Range** | Off, or how many octaves the notes fold into, from 1 to 4 |
 | **Delay** | how many steps of the **CLOCK** jack late the channel plays, Off or 1 to 8, grayed and waiting while **CLOCK** is empty |
 
@@ -108,6 +116,36 @@ Pressing **SOURCE** again opens Harmony's eight settings, from **Line** to **Pas
 The picture shows which channel harmonizes the other, and shows Harmony idle while neither channel's **Melody** is set to Harmony.
 
 <Figure name="slim-harmony" />
+
+### The loops
+
+Pressing **SOURCE** twice more opens **Looper**, the loop of the channel in focus, and then **MOD loop**, the loop of the MOD jack.
+Each view records and plays its loop on the same rows, as [SOURCE](../source/#loops) and [MELODY](../melody/#loop) do on Codon:
+
+| Row | Sets | Held |
+|---|---|---|
+| **Take** | how long a take is: By hand, or 1, 2, 4, 8 or 16 bars | **rec** starts a take, and ends it |
+| **Take starts** | when it starts after **rec**: At once, Next bar or First note | |
+| **Start** | the step the loop plays from | **go** plays it from its start |
+| **Length** | how much of it plays | **pause** holds it, and lets it go on |
+| **Speed** | ¼×, ½×, 1× or 2× | **rev** plays it backwards |
+| **Notes**, on Looper | In time, or On gates, the loop's next note at each of the channel's gates | |
+| **Smooth**, on MOD loop | how much the curve glides, up to half a second | |
+| **MOD from**, on MOD loop | what MOD plays: its Jack or its Loop | |
+
+So that a take needs one move, pushing CODER on either view is **rec**: push it, play, and push it again.
+As a take ends, the loop plays on without a gap: the channel's **Melody** goes to Loop, and its **Gates** too where the notes came from its GATE jack, or on MOD loop, **MOD from** goes to Loop.
+With a channel already on its Loop, a new take records what you play over it, and keeps the rest.
+To clear a loop, hold **Take**'s button until the picture is empty.
+
+<Figure name="slim-looper-recording" />
+
+<Figure name="slim-looper-playing" />
+
+With **CLOCK** patched, takes and loops keep to its steps, four to a bar, and a loop rests while the clock is stopped.
+With **CLOCK** empty, a take starts at once and its loop is as long as you played it, so its rows read in seconds.
+
+<Figure name="slim-mod-loop" />
 
 ## QUANT
 
@@ -139,7 +177,8 @@ Its bulb holds the degrees, a vermilion line at the end of its tube marks 100, a
 ## MIXER
 
 MIXER has three views: **Mix** holds each channel's level, duck, wet and filter, **EXT** sets where MOD, EXT and FM go and how much, and **View** is the visualizer.
-The EXT view's rows are the columns of Codon's [MOD](../mod/) page: MOD's **Goes to**, **Replaces** and **Depth**, EXT's **Level**, **Goes to** and **Wet**, and FM's **Depth** and **Goes to**.
+On Mix, a row dims while its button takes it out (**Mute**, **Dry** or **Flat**), and **Wet** dims while the channel has no effect.
+The EXT view's rows are the columns of Codon's [MOD](../mod/) page: FM's **Depth** and **Goes to**, EXT's **Level**, **Goes to** and **Wet**, and MOD's **Goes to**, **Replaces** and **Depth**.
 On the Slim the visualizer lives here rather than on a page of its own, with the same pictures as [VIEW](../view/).
 Its FX picture stacks the effects in use down the screen, up to four with the channel in focus first, each drawn as its own page draws it under a tab naming its channel and the effect.
 With fewer than four effects in use, each grows taller to fill the screen.
@@ -155,7 +194,7 @@ With fewer than four effects in use, each grows taller to fill the screen.
 ## MEMORY
 
 MEMORY keeps the same 64 slots as Codon's, eight banks of eight, with CODER picking the bank and the row buttons being the bank's slots: a tap loads a slot, and holding it saves there.
-A slot holds the whole patch, as on Codon, and the Slim loads it at once because it has no song to wait for.
+A slot holds the whole patch with its loops, [as on Codon](../memory/#what-a-slot-holds), and the Slim loads it at once because it has no song to wait for.
 Each saved slot's row shows its two instruments as their glyphs, channel I's then channel II's, each in its color.
 
 <Figure name="slim-memory" />
@@ -164,3 +203,7 @@ So that you can see what a slot holds before loading it, each push of CODER open
 The sheet stays up until a slot's button, a turn to another bank or leaving MEMORY closes it.
 
 <Figure name="slim-memory-preview" />
+
+For 5 seconds after a save over a filled slot, its row reads undo and the picture names the slot to tap, so a tap puts the old patch back, as on [Codon](../memory/#undo-a-save).
+
+<Figure name="slim-memory-undo" />

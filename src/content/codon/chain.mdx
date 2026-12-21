@@ -9,6 +9,8 @@ figures:
     caption: The Chain, with Fuzzy and Echo on channel I, Tatami and HotPot on II, and Haze on EXT, the third stage of I skipped.
   - name: fx-chain-merged
     caption: "Channel II merged onto channel I's rail at Fuzzy, so its later stages read \"on I\"."
+  - name: said-join-mono
+    caption: "Channel II joining channel I's Fuzzy, the screen saying for a moment that it plays in mono from there."
   - name: fx-chain-ext-joins
     caption: "EXT joining the channels' HotPot in the last column: one HotPot with three rails, Stir for channel I, Shabu for II and Fan for EXT, after EXT's own Echo."
 ---
@@ -24,9 +26,11 @@ Like the instruments, every effect is a CVfunk design, rebuilt from its CVfunk m
 The eight columns are the stages: three for channel I, three for channel II and two for EXT, each group under its own header.
 EXT's two stages are the map's last two columns, so EXT's rail is empty in the map's first column.
 A stage's slider picks its effect, and the button over it skips the stage, so you can hear the chain without it.
+So that you can pass over effects without hearing each one, the slider only browses while you hold it: the column names the effect it is on, and that effect is set when you let go.
+On the Slim, CODER browses the same way, and the effect is set once CODER rests for a moment.
 
 The map draws each effect as a block in the effect's own color, the same color as on its column and its own page.
-On the desktop, each block shows its effect's glyph and one word: HotPot's rail, Fuzzy's circuit, or the effect's name.
+On the desktop, each block shows its effect's glyph and name, with HotPot's rail or Fuzzy's circuit after it where the block has room, so the effect itself always reads first.
 Copper traces join the blocks and meet at a via where rails mix into a shared effect.
 A skipped stage, or one whose effect is in use elsewhere, shows as a small pill with its glyph, and the traces run on under it.
 The rails end in the output mixer, whose three faders stand at the levels of channel I, channel II and EXT on MIXER, and the mixer's stereo pair runs out to the two jacks, L and R.
@@ -34,9 +38,15 @@ The rails end in the output mixer, whose three faders stand at the levels of cha
 ## Sharing an effect
 
 When two rails choose the same effect at the same stage, they share one copy of it: the lower rail joins the upper one there, and its later stages read "on I" or "on II".
-The screen says so as it happens, such as II joins I's HotPot.
+The screen says so when you let go of the slider, such as "II joins I's HotPot".
+That line reads the same whichever channel took the effect last, because channel II always joins channel I's rail, and EXT joins either one.
 Because the lower rail's later stages no longer play, the Chain draws them dimmed, with no signal into them.
 An effect that only those stages name still opens from the Chain, under a MERGED veil that says what the rail joined.
+
+Because [Fuzzy is mono](../fuzzy/#mono), the screen also says when a channel comes to play through it: "Fuzzy plays I in mono", or "II joins I's Fuzzy, in mono" when a channel joins a rail that plays in mono from there on.
+For as long as that holds, the stage reads "Fuzzy, mono" in its tooltip, and on its row on the Slim.
+
+<Figure name="said-join-mono" />
 
 A channel set Dry on [MIXER](../mixer/), by its button or with its Wet at nothing, sends none of its sound to its effects.
 The Chain then draws that channel's own effects as skipped, with its sound running past them to the mix, and a DRY ON MIXER badge stands at the right end of its strip.

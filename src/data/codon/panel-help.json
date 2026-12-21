@@ -2,7 +2,7 @@
   "_note": "What each control on Codon's 32 HP panel does, for PanelMap.astro: by name (buttons, jacks, CODER) or by kind (sliders and the buttons over them). `page` is the manual page a click opens, when that page exists.",
   "byName": {
     "CODER": {
-      "job": "Turns the setting the info box names, moves to the next setting when pushed, and changes the page's mode when held and turned.",
+      "job": "Turns the setting the info box names, and moves to the page's next setting when pushed.",
       "page": "the-panel"
     },
     "VOICES": {
@@ -30,7 +30,7 @@
       "page": "chain"
     },
     "MIXER": {
-      "job": "Opens MIXER: each channel's level, pan, wet and filter.",
+      "job": "Opens MIXER: each channel's level, duck, wet and filter.",
       "page": "mixer"
     },
     "VIEW": {
@@ -38,11 +38,11 @@
       "page": "view"
     },
     "SOURCE": {
-      "job": "Opens SOURCE: what plays each channel, its melody, its gates and its range.",
+      "job": "Opens SOURCE: what plays each channel, what its jacks do, and the rec button for its loop.",
       "page": "source"
     },
     "MELODY": {
-      "job": "Opens MELODY: Notes, Interval, Harmony or the V/Oct jack, as the channel plays it.",
+      "job": "Opens MELODY: Notes, Penta, Harmony, the V/Oct jack or the loop, as the channel plays it.",
       "page": "melody"
     },
     "QUANT": {
@@ -50,7 +50,7 @@
       "page": "quant"
     },
     "RHYTHM": {
-      "job": "Opens RHYTHM: Picus I and II, Pulse or the Gate jack, as the channel plays it.",
+      "job": "Opens RHYTHM: Picus I and II, Pulse, the GATE jack or the loop, as the channel plays it.",
       "page": "rhythm"
     },
     "RUN": {
@@ -58,7 +58,7 @@
       "page": "clock"
     },
     "CLOCK": {
-      "job": "Opens CLOCK: the tempo, the CLOCK and RESET jacks, and the punch-in.",
+      "job": "Opens CLOCK: the tempo, the swing, and the CLOCK and RESET jacks.",
       "page": "clock"
     },
     "CHORD": {

@@ -2,15 +2,19 @@
 title: MOD
 group: Sound
 order: 250
-summary: "The jacks that bring modulation and sound in: FM, from its jack or a channel's LFO or envelope, EXT audio, and MOD in place of an LFO or an envelope."
+summary: "The jacks that bring modulation and sound in: FM, from its jack or a channel's LFO or envelope, EXT audio, and MOD in place of an LFO or an envelope, live or as a loop."
 hue: extmod
 figures:
   - name: extmod
     caption: "MOD with nothing patched: EXT's meter and scope on the left, a lane each for MOD and FM on the right."
+  - name: mod-recording
+    caption: "MOD recording its loop, the curve so far in its lane."
+  - name: mod-loop
+    caption: "The Loop view: MOD's four bars, the head where the loop plays, and Smooth at 40%."
 ---
 
-The **MOD** page sets where the **FM**, **EXT** and **MOD** jacks go, and draws what comes in on each.
-The columns run in three groups under their banners, in the order of the jacks: FM first, then EXT, then MOD, and a group's columns are dimmed while its jack is empty.
+The **MOD** page sets where the **FM**, **EXT** and **MOD** jacks go, and draws what comes in on each, and its second view plays [MOD's loop](#the-loop-of-mod).
+The columns run in three groups under their banners, in the order of the jacks: FM first, then EXT, then MOD, and a group's columns are dimmed while nothing comes in on it.
 
 <Figure name="extmod" />
 
@@ -34,11 +38,37 @@ The last three columns are MOD, a modulator from outside that stands in for one 
 
 | Column | Sets |
 |---|---|
-| **Goes to** | the channels MOD plays: Ch I, Ch II or Both |
+| **Goes to** | the channels MOD plays: Ch I, Ch II or Both, with the **rec** button over it for MOD's loop |
 | **Replaces** | what it stands in for on those channels: the LFO, Env 1 or Env 2 |
-| **Depth** | how far it moves them, either way from none at the center, with a button over it that switches MOD off |
+| **Depth** | how far it moves them, either way from none at the center, with a button over it that picks what MOD plays: the **jack** or its **loop** |
 
 In the LFO's place, MOD moves the instrument's sliders that the LFO's Route sends to the LFO, and while it does, the [LFO](../lfo/) page's sliders set how much of MOD each of them takes.
 In an envelope's place, MOD rides that envelope's own routes and depths, set on [ENV](../env/), whose Route view tags them MOD.
-The LFO or ENV page draws MOD's trace for as long as MOD stands in, and once MOD is unpatched or switched off, every channel's own LFO and envelopes play again.
-MOD can also come from the [looper](../source/#looper) on SOURCE, which records this jack: with the looper's **From** on Loop, these columns send the loop in the jack's place.
+The LFO or ENV page draws MOD's trace for as long as MOD stands in, and once MOD is unpatched, every channel's own LFO and envelopes play again.
+
+CODER sets EXT's **Level**, and pushing it moves to **Take length** and **Take starts**, which time a take of MOD's loop.
+
+## The loop of MOD
+
+MOD has a loop of its own, so a move you make once on the **MOD** jack can go on by itself, with the cable pulled out or used for something else.
+Press **rec**, the button over MOD's **Goes to**, to start a take and press it again to end it, on the bars and with the two settings that [SOURCE](../source/#recording) describes for a channel's notes.
+With **Take starts** on First note, the take starts as soon as MOD moves.
+
+<Figure name="mod-recording" />
+
+As the take ends, the button over **Depth** goes to **loop**, so the loop plays in the jack's place and goes wherever MOD goes, at the same **Depth**.
+Pressing that button switches between the jack and the loop.
+Pressing **rec** while MOD plays its loop records over it, and holding **rec** for 0.8 seconds clears it.
+
+<Figure name="mod-loop" />
+
+Pressing **MOD** again opens the Loop view, whose columns set how the loop plays:
+
+| Column | Sets | Its button |
+|---|---|---|
+| **Start** | the step the loop plays from | **go** plays the loop from its start |
+| **Length** | how much of the loop plays, or All | **pause** holds the loop, and lets it go on |
+| **Speed** | ¼×, ½×, 1× or 2× the speed it was played at | **rev** plays it backwards |
+| **Smooth** | how much the curve glides, up to half a second, across the loop's end as well | |
+
+CODER sets **Length** on this view, as it does for the notes' loops on [MELODY](../melody/#loop).

@@ -2,16 +2,21 @@
 title: RUN and CLOCK
 group: Sequence
 order: 540
-summary: "RUN starts and stops the song, and CLOCK sets its tempo and swing, what the CLOCK and RESET jacks do, and which jacks punch in."
+summary: "RUN starts and stops the song, and CLOCK sets its tempo and swing and what the CLOCK and RESET jacks do."
 hue: clock
 figures:
   - name: clock
-    caption: CLOCK at 120 BPM, its beat lit on the bar under the tempo.
+    caption: "CLOCK at 120 BPM on Codon's own tempo, the second beat of the bar playing."
+  - name: clock-followed
+    caption: "A clock on the CLOCK jack at 97 BPM: the Tempo column is dimmed and keeps Codon's own 120 BPM."
+  - name: clock-waits
+    caption: "A cable in the CLOCK jack and no clock coming: Codon waits for it, ready to start on beat 1."
 ---
 
 **RUN** starts and stops the sequencer, and starting from stopped plays the song from its top.
 
-**CLOCK** sets the tempo, what the clock jacks do and which jacks punch in, with the tempo large across the screen and the beat lit under it.
+**CLOCK** sets the tempo and what the clock jacks do.
+The picture shows the tempo you hear, large, with where it comes from under it, and beside it four numbered boxes, one for each beat of the bar, the beat playing now lit.
 
 <Figure name="clock" />
 
@@ -23,21 +28,34 @@ figures:
 | **Follow CLOCK** | whether a cable in the **CLOCK** jack sets the tempo |
 | **Restart** | its button sends the song back to step 1 |
 | **RESET jack** | what the **RESET** jack does: Reset, Run (gate) or Run/Stop |
-| **Punch-in** | the pair of jacks that punches in: Off, Jacks I or Jacks II |
-| **Punch notes** | whether punched-in notes play as they come or through the channel's Quantizer |
 
-CODER steps through the first four columns: **Tempo**, **Swing**, **Multiplier** and **Follow CLOCK**.
+CODER sets **Tempo** a BPM at a time, for the fine steps a slider cannot make, and its push does nothing here, as on the other pages whose CODER has one setting.
 With **Follow CLOCK** on Yes, a cable in the **CLOCK** jack sets the tempo, and on No, Codon keeps its own tempo with or without one.
+While the song runs, a change of **Follow CLOCK** lands at the next bar, so you can take it back before then.
+
+## Following a clock
+
+So that you can see why a song waits or runs at another tempo, the words under the tempo say what sets it:
+
+| The screen reads | What it means |
+|---|---|
+| **own tempo** | Codon plays at its own **Tempo** |
+| **stopped** | the song is stopped, and the box of beat 1 is outlined, where it starts |
+| **from CLOCK** | the **CLOCK** jack sets the tempo, and the number is the tempo measured from it |
+| **waits for CLOCK** | a cable is in **CLOCK** and no clock comes, so the number reads - - - |
+| **RESET runs it** | the **RESET** jack is on Run (gate) and runs the song in RUN's place |
+
+While the **CLOCK** jack sets the tempo, the **Tempo** column and CODER's card are dimmed: they keep Codon's own tempo, which comes back when you pull the cable out.
+
+<Figure name="clock-followed" />
+
+Codon takes a clock as stopped once four of its beats have passed without a pulse, and at least 1.5 seconds.
+The song then waits for the clock rather than playing on, and on the other pages the screen says "RUN waits for CLOCK".
+
+<Figure name="clock-waits" />
+
+## The RESET jack
 
 On **Reset**, a trigger on the **RESET** jack sends the song back to step 1, as **Restart**'s button does.
 The other two settings let the jack run the song: on **Run (gate)** the song runs while the jack is high, and on **Run/Stop** each trigger starts or stops it, each start from the top.
-
-## Punch-in
-
-So that you can play over a song from a keyboard or a sequencer of your own, a pair of jacks can punch in.
-With **Punch-in** on **Jacks I**, the pair is GATE I and V/OCT I, and on **Jacks II** it is GATE II and V/OCT II.
-With **Punch-in** Off, plugging a pair takes its own channel over, GATE I and V/OCT I channel I and GATE II and V/OCT II channel II, whereas the pair **Punch-in** names punches in instead.
-Each rising gate on the pair takes the channel in focus at that moment and plays the pitch on the pair's V/OCT jack over the channel's sequence, which runs on underneath and comes back when the gate falls.
-Because each gate takes whichever channel is in focus, switching **I/II** between notes punches the next note into the other channel.
-
-The punched-in notes glide by the channel's **Glide** on [VOICES](../voices/), and **Punch notes** either plays them **As played** or fits them to the chord with **Quantized**, through the channel's Quantizer.
+While a cable is in **RESET** on **Run (gate)**, only the gate starts and stops the song, so a press of **RUN** says "The RESET jack holds RUN".

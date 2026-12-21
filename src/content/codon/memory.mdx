@@ -2,22 +2,24 @@
 title: MEMORY
 group: Keep
 order: 600
-summary: "Eight banks of eight slots, each keeping a whole patch: load, save, copy, move, delete, and Codon's fresh start."
+summary: "Eight banks of eight slots, each keeping a whole patch with its loops: load, save, undo a save, copy, move, delete, and Codon's fresh start."
 hue: memory
 figures:
   - name: memory
-    caption: MEMORY on Load, bank A, with A1 loaded and A4 saved, and the loaded slot's summary under the cards.
+    caption: MEMORY on Load, bank A, with A1 loaded and A4 saved, and the line under the cards saying that a press loads and a hold saves.
   - name: memory-sheet
     caption: The sheet for slot A1, opened by moving slider 1, with its instruments, chords, melody, rhythm and effects.
   - name: memory-sheet-rhythms
     caption: "Slot A2's sheet: channel I on Pulse as a gate wave, channel II's Penta phrase moving up each pass, and Picus II's hits with an accent, an off hit, a rest and a roll."
+  - name: memory-undo
+    caption: "A patch just saved over slot A4: its button reads undo for 5 seconds, its column draining as the time runs out."
   - name: memory-copy
     caption: MEMORY on Copy, ready to pick up a saved slot.
   - name: memory-default
     caption: MEMORY on Default, every slot's button loading Codon's fresh start.
 ---
 
-**MEMORY** keeps patches in 64 slots, eight banks of eight, and each slot holds the whole patch apart from the slots themselves.
+**MEMORY** keeps patches in 64 slots, eight banks of eight, and each slot holds [everything you hear](#what-a-slot-holds), so a load brings a patch back as it sounded when you saved it.
 The slots are saved in the Rack patch with Codon, so saving the Rack patch keeps them.
 A reopened Rack patch comes back on the page and view it was saved on, and if the song was playing, from the top of the section it was playing.
 
@@ -26,12 +28,13 @@ A reopened Rack patch comes back on the page and view it was saved on, and if th
 ## The page
 
 CODER picks the bank, from A to H, and the page shows the bank's eight slots twice: as the eight cards across the top, each showing the two channels' instruments, and as the eight buttons, each reading now, edited, saved or empty.
-The line under the cards sums up the loaded slot: its melody, its effect, its key and its tempo.
+Because a press that loads throws away the changes you have not saved, the line under the cards says what a press does on the view you are on, on Load: Press to load, Hold to save.
+While you touch or hold a slot, that line sums up the slot instead: its melody, its effect, its key and its tempo.
 Pressing **MEMORY** again steps through what a slot's button does: Load, Copy, Move, Delete and Default.
 
 ## Load and save
 
-On Load, a tap on a saved slot loads it, and holding a slot's button for 1 second saves the patch there.
+On Load, a tap on a saved slot loads it, and holding a slot's button for 1 second saves the patch there: its pill reads save and its column fills while you hold.
 Once you change a setting after loading or saving a slot, its button reads edited instead of now, and tapping it again brings the patch back as it was saved.
 While the song runs, a tapped slot waits for the next section to start, so the change lands in time, and a second tap brings it in at once.
 
@@ -47,6 +50,31 @@ The sheet follows borrowed notes and gates as far as it can, so a channel playin
 Because a slot cannot know a melody or rhythm that comes from a jack, the sheet names the jack instead.
 
 <Figure name="memory-sheet-rhythms" />
+
+## Undo a save
+
+So that a patch saved into the wrong slot does not cost you the one that was there, a save over a filled slot can be taken back.
+For 5 seconds after you let the button go, it reads undo and its column drains as the time runs out, and the line under the cards says "Saved over A4 · Press A4 to undo".
+A press in that time puts the old patch back in the slot, while the sound you were saving plays on.
+
+<Figure name="memory-undo" />
+
+Saving into the same slot again within the 5 seconds keeps the undo on the patch that was there first.
+Any load, copy, move or delete ends the undo, as does another view or leaving **MEMORY**, and the save then stands.
+
+## What a slot holds
+
+A slot holds the two channels with their instruments, envelopes and LFOs, the effects and the mix, the sequencers, the chords, the song and its tempo, and the three [loops](../source/#loops) with how they play.
+What belongs to your panel rather than to the patch stays as it is when you load a slot, and is saved with the Rack patch alone:
+
+- the page and view on the screen
+- [VIEW](../view/)'s picture and its settings
+- [SOURCE](../source/#punch-in)'s **Jacks**, so a keyboard you play on keeps its job from patch to patch
+- [CLOCK](../clock/#the-reset-jack)'s **RESET jack**
+- the way the sliders work, *Hardware* or *VCV*, as [Controls](../controls/) describes
+
+A load during a take of a loop drops the take, and the slot's own loop plays instead.
+A slot saved before slots kept the loops, or the [MOD](../mod/) page's settings, leaves the ones you have as they are.
 
 ## Copy, Move and Delete
 

@@ -100,6 +100,20 @@
    "file": "extmod.png"
   },
   {
+   "name": "mod-recording",
+   "page": "mod",
+   "section": "The loop of MOD",
+   "caption": "MOD recording its loop, the curve so far in its lane.",
+   "file": "mod-recording.png"
+  },
+  {
+   "name": "mod-loop",
+   "page": "mod",
+   "section": "The loop of MOD",
+   "caption": "The Loop view: MOD's four bars, the head where the loop plays, and Smooth at 40%.",
+   "file": "mod-loop.png"
+  },
+  {
    "name": "mixer",
    "page": "mixer",
    "section": "MIXER",
@@ -252,6 +266,13 @@
    "section": "Sharing an effect",
    "caption": "Channel II merged onto channel I's rail at Fuzzy, so its later stages read \"on I\".",
    "file": "fx-chain-merged.png"
+  },
+  {
+   "name": "said-join-mono",
+   "page": "chain",
+   "section": "Sharing an effect",
+   "caption": "Channel II joining channel I's Fuzzy, the screen saying for a moment that it plays in mono from there.",
+   "file": "said-join-mono.png"
   },
   {
    "name": "fx-chain-ext-joins",
@@ -450,39 +471,39 @@
    "file": "fx-volvox-dust.png"
   },
   {
-   "name": "source",
+   "name": "source-cable-waits",
    "page": "source",
    "section": "SOURCE",
-   "caption": "SOURCE with channel I on the V/Oct and GATE jacks and channel II on Penta and Picus II, each running into its instrument.",
-   "file": "source.png"
-  },
-  {
-   "name": "source-melody",
-   "page": "source",
-   "section": "SOURCE",
-   "caption": "Channel I playing a tune on Notes and Picus I: its gates' trace and its instrument light while the gate is open.",
-   "file": "source-melody.png"
+   "caption": "SOURCE with channel I on Notes and channel II on Penta, each on its own Picus, and the small copper jack on Notes' pill for the cables waiting in V/OCT I and GATE I.",
+   "file": "source-cable-waits.png"
   },
   {
    "name": "source-delay",
    "page": "source",
-   "section": "Degree and Delay",
-   "caption": "Channel II on channel I's Notes and Picus I, two steps behind: Delay's capsule holds the notes waiting to play.",
+   "section": "Delay",
+   "caption": "Channel II on Notes, two steps behind: Delay's capsule holds the notes waiting to play.",
    "file": "source-delay.png"
   },
   {
-   "name": "looper",
+   "name": "source-punched-in",
    "page": "source",
-   "section": "Looper",
-   "caption": "The Looper with two bars recorded: channel I steps through the notes on Picus I's gates, and the MOD curve stands in for the LFO.",
-   "file": "looper.png"
+   "section": "Punch-in",
+   "caption": "A note punched in on channel I: its two pills name the jacks while its columns keep Notes and Picus.",
+   "file": "source-punched-in.png"
   },
   {
-   "name": "looper-recording",
+   "name": "source-recording",
    "page": "source",
-   "section": "Recording",
-   "caption": "A pass recording MOD: the new curve bright behind the coral head, the old loop faint ahead of it.",
-   "file": "looper-recording.png"
+   "section": "Loops",
+   "caption": "Channel I recording, in its second bar: the take as it goes in, beside the notes its Quantizer lets through.",
+   "file": "source-recording.png"
+  },
+  {
+   "name": "source-loop",
+   "page": "source",
+   "section": "Loops",
+   "caption": "The take closed: channel I's Melody and Gates are on Loop, because its notes came from the jacks.",
+   "file": "source-loop.png"
   },
   {
    "name": "melody-rest",
@@ -495,7 +516,7 @@
    "name": "melody-short",
    "page": "melody",
    "section": "Notes",
-   "caption": "A page of five steps, step 2 muted and keeping its outline, steps 6 to 8 off, blank and reading OFF.",
+   "caption": "A page of five steps, step 2 muted and keeping its outline, steps 6 to 8 off, dimmed, blank and reading a dash.",
    "file": "melody-short.png"
   },
   {
@@ -537,8 +558,15 @@
    "name": "melody-loop",
    "page": "melody",
    "section": "Loop",
-   "caption": "Channel I on Loop: the looper's notes and the head where it plays.",
+   "caption": "Channel I on Loop, all four bars playing, the head on the note it plays now, and channel II's half blank because it plays Penta.",
    "file": "melody-loop.png"
+  },
+  {
+   "name": "melody-both-loops",
+   "page": "melody",
+   "section": "Loop",
+   "caption": "Both channels on Loop: channel I plays two of its four bars at half speed, the brackets round them, and channel II's loop is paused.",
+   "file": "melody-both-loops.png"
   },
   {
    "name": "quant",
@@ -551,7 +579,7 @@
    "name": "quant-2",
    "page": "quant",
    "section": "Scale",
-   "caption": "The Scale view, Scale I and Scale II side by side on their keyboards, the buttons' keys over the columns, and each scale's Preset, Recall, Save to and Root under it.",
+   "caption": "The Scale view, Scale I and Scale II side by side on their keyboards, the buttons' keys and save over the columns, and each scale's Preset, Recall, Save to and Root under it.",
    "file": "quant-2.png"
   },
   {
@@ -597,11 +625,32 @@
    "file": "rhythm-pulse.png"
   },
   {
+   "name": "rhythm-loop-2",
+   "page": "rhythm",
+   "section": "Loop",
+   "caption": "Both channels' gates on Loop, channel I's in focus, the head on the gate playing now.",
+   "file": "rhythm-loop-2.png"
+  },
+  {
    "name": "clock",
    "page": "clock",
    "section": "RUN and CLOCK",
-   "caption": "CLOCK at 120 BPM, its beat lit on the bar under the tempo.",
+   "caption": "CLOCK at 120 BPM on Codon's own tempo, the second beat of the bar playing.",
    "file": "clock.png"
+  },
+  {
+   "name": "clock-followed",
+   "page": "clock",
+   "section": "Following a clock",
+   "caption": "A clock on the CLOCK jack at 97 BPM: the Tempo column is dimmed and keeps Codon's own 120 BPM.",
+   "file": "clock-followed.png"
+  },
+  {
+   "name": "clock-waits",
+   "page": "clock",
+   "section": "Following a clock",
+   "caption": "A cable in the CLOCK jack and no clock coming: Codon waits for it, ready to start on beat 1.",
+   "file": "clock-waits.png"
   },
   {
    "name": "chord-states",
@@ -698,7 +747,7 @@
    "name": "memory",
    "page": "memory",
    "section": "MEMORY",
-   "caption": "MEMORY on Load, bank A, with A1 loaded and A4 saved, and the loaded slot's summary under the cards.",
+   "caption": "MEMORY on Load, bank A, with A1 loaded and A4 saved, and the line under the cards saying that a press loads and a hold saves.",
    "file": "memory.png"
   },
   {
@@ -714,6 +763,13 @@
    "section": "Load and save",
    "caption": "Slot A2's sheet: channel I on Pulse as a gate wave, channel II's Penta phrase moving up each pass, and Picus II's hits with an accent, an off hit, a rest and a roll.",
    "file": "memory-sheet-rhythms.png"
+  },
+  {
+   "name": "memory-undo",
+   "page": "memory",
+   "section": "Undo a save",
+   "caption": "A patch just saved over slot A4: its button reads undo for 5 seconds, its column draining as the time runs out.",
+   "file": "memory-undo.png"
   },
   {
    "name": "memory-copy",
@@ -842,6 +898,27 @@
    "file": "slim-harmony.png"
   },
   {
+   "name": "slim-looper-recording",
+   "page": "slim-pages",
+   "section": "SOURCE",
+   "caption": "Looper recording channel I, in the second of its four bars, over the notes its Quantizer lets through.",
+   "file": "slim-looper-recording.png"
+  },
+  {
+   "name": "slim-looper-playing",
+   "page": "slim-pages",
+   "section": "SOURCE",
+   "caption": "Looper with four bars playing, CODER on the loop's length.",
+   "file": "slim-looper-playing.png"
+  },
+  {
+   "name": "slim-mod-loop",
+   "page": "slim-pages",
+   "section": "SOURCE",
+   "caption": "MOD loop with two bars of MOD, the head where the loop plays, and MOD from on Loop.",
+   "file": "slim-mod-loop.png"
+  },
+  {
    "name": "slim-quantizer",
    "page": "slim-pages",
    "section": "QUANT",
@@ -917,6 +994,13 @@
    "section": "MEMORY",
    "caption": "CODER pushed once: slot A1's sheet over the rows, with each channel's instrument and mode, the Quantizer, the effect and the key.",
    "file": "slim-memory-preview.png"
+  },
+  {
+   "name": "slim-memory-undo",
+   "page": "slim-pages",
+   "section": "MEMORY",
+   "caption": "A patch just saved over slot A1: its row reads undo, and a tap on it takes the save back.",
+   "file": "slim-memory-undo.png"
   }
  ]
 }

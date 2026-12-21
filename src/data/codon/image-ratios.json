@@ -64,8 +64,13 @@
   "h": 640,
   "w": 1920
  },
- "clock-coder-pushed": {
-  "file": "clock-coder-pushed.webp",
+ "clock-followed": {
+  "file": "clock-followed.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "clock-waits": {
+  "file": "clock-waits.webp",
   "h": 640,
   "w": 1920
  },
@@ -279,13 +284,8 @@
   "h": 640,
   "w": 1920
  },
- "looper": {
-  "file": "looper.webp",
-  "h": 640,
-  "w": 1920
- },
- "looper-recording": {
-  "file": "looper-recording.webp",
+ "melody-both-loops": {
+  "file": "melody-both-loops.webp",
   "h": 640,
   "w": 1920
  },
@@ -364,8 +364,23 @@
   "h": 640,
   "w": 1920
  },
+ "memory-undo": {
+  "file": "memory-undo.webp",
+  "h": 640,
+  "w": 1920
+ },
  "mixer": {
   "file": "mixer.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "mod-loop": {
+  "file": "mod-loop.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "mod-recording": {
+  "file": "mod-recording.webp",
   "h": 640,
   "w": 1920
  },
@@ -424,6 +439,11 @@
   "h": 640,
   "w": 1920
  },
+ "rhythm-loop-2": {
+  "file": "rhythm-loop-2.webp",
+  "h": 640,
+  "w": 1920
+ },
  "rhythm-pulse": {
   "file": "rhythm-pulse.webp",
   "h": 640,
@@ -431,6 +451,11 @@
  },
  "rhythm-pulse-2": {
   "file": "rhythm-pulse-2.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "said-join-mono": {
+  "file": "said-join-mono.webp",
   "h": 640,
   "w": 1920
  },
@@ -474,6 +499,16 @@
   "h": 1640,
   "w": 640
  },
+ "slim-looper-playing": {
+  "file": "slim-looper-playing.webp",
+  "h": 1640,
+  "w": 640
+ },
+ "slim-looper-recording": {
+  "file": "slim-looper-recording.webp",
+  "h": 1640,
+  "w": 640
+ },
  "slim-memory": {
   "file": "slim-memory.webp",
   "h": 1640,
@@ -484,6 +519,11 @@
   "h": 1640,
   "w": 640
  },
+ "slim-memory-undo": {
+  "file": "slim-memory-undo.webp",
+  "h": 1640,
+  "w": 640
+ },
  "slim-mixer-ext": {
   "file": "slim-mixer-ext.webp",
   "h": 1640,
@@ -491,6 +531,11 @@
  },
  "slim-mixer-mix": {
   "file": "slim-mixer-mix.webp",
+  "h": 1640,
+  "w": 640
+ },
+ "slim-mod-loop": {
+  "file": "slim-mod-loop.webp",
   "h": 1640,
   "w": 640
  },
@@ -579,8 +624,8 @@
   "h": 640,
   "w": 1920
  },
- "source": {
-  "file": "source.webp",
+ "source-cable-waits": {
+  "file": "source-cable-waits.webp",
   "h": 640,
   "w": 1920
  },
@@ -589,8 +634,18 @@
   "h": 640,
   "w": 1920
  },
- "source-melody": {
-  "file": "source-melody.webp",
+ "source-loop": {
+  "file": "source-loop.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "source-punched-in": {
+  "file": "source-punched-in.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "source-recording": {
+  "file": "source-recording.webp",
   "h": 640,
   "w": 1920
  },
