@@ -7535,17 +7535,17 @@
   },
   {
    "id": 7,
-   "tip": "MSG (decay): 8.8 s",
+   "tip": "MSG (decay): 880 ms",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Steam (diffusion): 38%",
+   "tip": "Steam (diffusion): 90%",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Lid (damping): 14.8 kHz",
+   "tip": "Lid (damping): 8.1 kHz",
    "about": ""
   },
   {
@@ -7555,12 +7555,12 @@
   },
   {
    "id": 11,
-   "tip": "Spice (cues): 100%",
+   "tip": "Spice (cues): 300%",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Broth (wet): 100%",
+   "tip": "Broth (wet): 90%",
    "about": ""
   },
   {
@@ -7699,183 +7699,6 @@
    "about": ""
   }
  ],
- "": [
-  {
-   "id": 5,
-   "tip": "Ch II line: Arp",
-   "about": ""
-  },
-  {
-   "id": 6,
-   "tip": "Ch II length: 4 notes",
-   "about": ""
-  },
-  {
-   "id": 7,
-   "tip": "Ch II shape: Up",
-   "about": ""
-  },
-  {
-   "id": 8,
-   "tip": "Ch II tones: Own",
-   "about": ""
-  },
-  {
-   "id": 9,
-   "tip": "Ch II octave: 0",
-   "about": ""
-  },
-  {
-   "id": 10,
-   "tip": "Ch II root: 0%",
-   "about": ""
-  },
-  {
-   "id": 11,
-   "tip": "Ch II random: 0%",
-   "about": ""
-  },
-  {
-   "id": 12,
-   "tip": "Ch II passing: 0%",
-   "about": ""
-  },
-  {
-   "id": 16,
-   "tip": "Ch II line: on",
-   "about": ""
-  },
-  {
-   "id": 17,
-   "tip": "Noise: none",
-   "about": ""
-  },
-  {
-   "id": 18,
-   "tip": "Ch II shape: on",
-   "about": ""
-  },
-  {
-   "id": 19,
-   "tip": "Ch II tones: on",
-   "about": ""
-  },
-  {
-   "id": 20,
-   "tip": "Ch II octave: on",
-   "about": ""
-  },
-  {
-   "id": 21,
-   "tip": "Ch II root: on",
-   "about": ""
-  },
-  {
-   "id": 22,
-   "tip": "Ch II random: on",
-   "about": ""
-  },
-  {
-   "id": 23,
-   "tip": "Ch II passing: on",
-   "about": ""
-  },
-  {
-   "id": 26,
-   "tip": "Run / stop",
-   "about": ""
-  },
-  {
-   "id": 29,
-   "tip": "Channel I / II",
-   "about": ""
-  },
-  {
-   "id": 49,
-   "tip": "MEMORY: save and load",
-   "about": ""
-  },
-  {
-   "id": 51,
-   "tip": "II Follows: Ch I",
-   "about": ""
-  },
-  {
-   "id": 70,
-   "tip": "VOICES: the instruments",
-   "about": ""
-  },
-  {
-   "id": 71,
-   "tip": "MODEL: the instrument",
-   "about": "Hold: instrument defaults"
-  },
-  {
-   "id": 72,
-   "tip": "ENV: envelopes",
-   "about": ""
-  },
-  {
-   "id": 73,
-   "tip": "LFO",
-   "about": ""
-  },
-  {
-   "id": 74,
-   "tip": "SOURCE: what plays",
-   "about": ""
-  },
-  {
-   "id": 75,
-   "tip": "QUANT: quantizer",
-   "about": ""
-  },
-  {
-   "id": 76,
-   "tip": "FX: effects",
-   "about": ""
-  },
-  {
-   "id": 77,
-   "tip": "MIXER",
-   "about": ""
-  },
-  {
-   "id": 87,
-   "tip": "MOD: EXT, FM and MOD in",
-   "about": ""
-  },
-  {
-   "id": 88,
-   "tip": "CLOCK",
-   "about": ""
-  },
-  {
-   "id": 89,
-   "tip": "MELODY",
-   "about": ""
-  },
-  {
-   "id": 90,
-   "tip": "CHORD: progression",
-   "about": ""
-  },
-  {
-   "id": 91,
-   "tip": "RHYTHM",
-   "about": ""
-  },
-  {
-   "id": 93,
-   "tip": "VIEW: visualizer",
-   "about": ""
-  },
-  {
-   "id": 94,
-   "tip": "SONG",
-   "about": ""
-  }
- ],
  "fx-hotpot-fan-later": [
   {
    "id": 5,
@@ -7889,17 +7712,17 @@
   },
   {
    "id": 7,
-   "tip": "MSG (decay): 8.8 s",
+   "tip": "MSG (decay): 880 ms",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Steam (diffusion): 38%",
+   "tip": "Steam (diffusion): 90%",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Lid (damping): 14.8 kHz",
+   "tip": "Lid (damping): 8.1 kHz",
    "about": ""
   },
   {
@@ -7909,12 +7732,12 @@
   },
   {
    "id": 11,
-   "tip": "Spice (cues): 100%",
+   "tip": "Spice (cues): 300%",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Broth (wet): 100%",
+   "tip": "Broth (wet): 90%",
    "about": ""
   },
   {
@@ -8066,17 +7889,17 @@
   },
   {
    "id": 7,
-   "tip": "MSG (decay): 8.8 s",
+   "tip": "MSG (decay): 880 ms",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Steam (diffusion): 38%",
+   "tip": "Steam (diffusion): 90%",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Lid (damping): 14.8 kHz",
+   "tip": "Lid (damping): 8.1 kHz",
    "about": ""
   },
   {
@@ -8086,12 +7909,12 @@
   },
   {
    "id": 11,
-   "tip": "Spice (cues): 100%",
+   "tip": "Spice (cues): 300%",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Broth (wet): 100%",
+   "tip": "Broth (wet): 90%",
    "about": ""
   },
   {
@@ -8243,17 +8066,17 @@
   },
   {
    "id": 7,
-   "tip": "MSG (decay): 8.8 s",
+   "tip": "MSG (decay): 880 ms",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Steam (diffusion): 38%",
+   "tip": "Steam (diffusion): 90%",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Lid (damping): 14.8 kHz",
+   "tip": "Lid (damping): 8.1 kHz",
    "about": ""
   },
   {
@@ -8263,12 +8086,12 @@
   },
   {
    "id": 11,
-   "tip": "Spice (cues): 100%",
+   "tip": "Spice (cues): 300%",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Broth (wet): 100%",
+   "tip": "Broth (wet): 90%",
    "about": ""
   },
   {
@@ -8420,17 +8243,17 @@
   },
   {
    "id": 7,
-   "tip": "MSG (decay): 8.8 s",
+   "tip": "MSG (decay): 880 ms",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Steam (diffusion): 38%",
+   "tip": "Steam (diffusion): 90%",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Lid (damping): 14.8 kHz",
+   "tip": "Lid (damping): 8.1 kHz",
    "about": ""
   },
   {
@@ -8440,12 +8263,12 @@
   },
   {
    "id": 11,
-   "tip": "Spice (cues): 100%",
+   "tip": "Spice (cues): 300%",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Broth (wet): 100%",
+   "tip": "Broth (wet): 90%",
    "about": ""
   },
   {
@@ -8597,32 +8420,32 @@
   },
   {
    "id": 7,
-   "tip": "MSG (decay): 120 ms",
+   "tip": "MSG (decay): 12.0 s",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Steam (diffusion): 100%",
+   "tip": "Steam (diffusion): 38%",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Lid (damping): 8.1 kHz",
+   "tip": "Lid (damping): 1.0 kHz",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Pot (size): 0.25x",
+   "tip": "Pot (size): 10.00x",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Spice (cues): 300%",
+   "tip": "Spice (cues): 100%",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Broth (wet): 25%",
+   "tip": "Broth (wet): 0%",
    "about": ""
   },
   {
@@ -8774,32 +8597,32 @@
   },
   {
    "id": 7,
-   "tip": "MSG (decay): 2.1 s",
+   "tip": "MSG (decay): 215 ms",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Steam (diffusion): 20%",
+   "tip": "Steam (diffusion): 38%",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Lid (damping): 8.1 kHz",
+   "tip": "Lid (damping): 3.9 kHz",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Pot (size): 1.31x",
+   "tip": "Pot (size): 0.25x",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Spice (cues): 0%",
+   "tip": "Spice (cues): 100%",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Broth (wet): 25%",
+   "tip": "Broth (wet): 55%",
    "about": ""
   },
   {
@@ -27975,17 +27798,17 @@
   },
   {
    "id": 7,
-   "tip": "Position: 80%",
+   "tip": "Position: 30%",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Spread: 30%",
+   "tip": "Spread: 10%",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Feedback: 40%",
+   "tip": "Feedback: 25%",
    "about": ""
   },
   {

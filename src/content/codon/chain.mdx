@@ -38,7 +38,7 @@ The rails end in the output mixer, whose three faders stand at the levels of cha
 ## Sharing an effect
 
 When two rails choose the same effect at the same stage, they share one copy of it: the lower rail joins the upper one there, and its later stages read "on I" or "on II".
-The screen says so when you let go of the slider, such as "II joins I's HotPot".
+The screen says so when you let go of the slider, such as "II joins I's HotPot", and the Slim's says the same over its picture.
 That line reads the same whichever channel took the effect last, because channel II always joins channel I's rail, and EXT joins either one.
 Because the lower rail's later stages no longer play, the Chain draws them dimmed, with no signal into them.
 An effect that only those stages name still opens from the Chain, under a MERGED veil that says what the rail joined.
@@ -53,6 +53,7 @@ The Chain then draws that channel's own effects as skipped, with its sound runni
 A copy it shares plays on for the other channel, and an effect that only dry channels play opens under a DRY veil.
 A channel muted on **MIXER** has its source block on the left veiled and its numeral dimmed, and its traces go unlit, because no sound leaves it.
 A shared effect runs once and costs once, and the rest of the rail after it is the upper rail's.
+[Dusk](../dusk/#two-channels-into-one-dusk) is the exception: it keeps two channels apart by running once for each, so a shared Dusk costs twice.
 Because EXT's stages are the last two columns, EXT can join the channels' last effect with an effect of its own ahead of it, for example as HotPot's third rail beside channel I's and channel II's.
 Each channel's level acts before the effect they share, so each level sets how much of its voice goes in, and the two keep their balance through the rest of the rail.
 

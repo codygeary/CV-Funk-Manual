@@ -14,21 +14,25 @@ Dusk breaks the sound into fragments, each with its own moment in the last few s
 <Figure name="fx-dusk" />
 
 Dusk is a granular effect that knows the notes, because Codon tells it what its channel plays at every moment: the pitch, where each note begins and ends, the chord and the Quantizer's notes.
-So that every fragment holds one pitch, Dusk cuts each one inside a single note and stops it before the next.
-It follows the melody: fragments come from the newest note held, starting where **Position** puts them, so the sound changes while a note sounds, holds after it ends, and moves on with the next note.
-The fragments follow your phrasing: while the melody plays they settle lower and hold steady, so the melody stays clear, and when it rests they swell to fill the space.
+So that every fragment holds one pitch, Dusk cuts each one inside a single note and keeps it there.
+It follows the melody: fragments come from the newest note, as soon as three cycles of its wave are recorded (about 12 ms at C4), so the cloud moves with a fast line note by note.
+When the melody stops, Dusk goes on cutting fragments from the last note for five seconds.
+The fragments follow your phrasing: while the melody plays they settle lower and hold steady, so the melody stays clear, and when it rests they swell by about 6 dB to fill the space.
 
-Each fragment fades out over most of its length, so it dies away slowly rather than stopping.
-Its fade-in follows **Position**: a few milliseconds at the note's attack, so the attack comes through, and the fragment's first third further into the note, so it swells in.
-A fragment sounds as long as **Size** asks at any pitch.
-Where its note is too short for it, Dusk plays copies of a stretch of that note, each one crossfading into the next and starting a little further on, so a long fragment moves slowly through its note rather than repeating it.
-Because each stretch is a whole number of the note's periods, the copies meet in phase and a held tone carries on unbroken.
-Dusk also evens each stretch's level from start to end, so a plucked note's copies do not pulse as the pluck decays.
-Dusk records the last four seconds or so, and a fragment that would outlast them keeps its own copy of a short stretch of its note, so it holds after the note has left the record.
+**Position** shapes each fragment as well as placing it.
+At **Attack** a fragment fades in within a few milliseconds, starts bright, and dies away over the rest of its length like a plucked string.
+Toward **Sustain** the fade-in grows to as much as two thirds of the fragment and the tone softens, so the fragment swells in.
 
-Most fragments sound at the note itself, and as **Spread** opens more of them shift: an octave down, an octave up, or the fifth that the scale has above that fragment's note.
+A fragment sounds as long as **Size** asks at any pitch, however short its note is.
+Where a fragment comes to the end of its note, it jumps back in the note by a whole number of cycles and crossfades, so a held tone carries on unbroken.
+Each jump goes over a different length, between 50 and 120 ms of sound, so a long fragment has no steady repeat to hear.
+So that a cloud of plucked notes is as full as one of held notes, Dusk raises a fragment cut from a fading tail to its note's average level, by at most 12 dB.
+Dusk records about the last ten seconds, so the longest fragment still finds its note when it is cut five seconds after that note ended.
+
+**Spread** sets how loud three shifted layers are against the note itself: an octave down, an octave up, and the fifth that the scale has above that fragment's note.
+Each layer is 20 dB under the note at 10%, 6 dB under it at 50%, and as loud as the note at 100%, with the octave down 4 dB quieter so the bass stays clear.
 Each fragment is placed in the stereo field by the interval it sounds: the note's own near the center, an octave down to the left, an octave up to the right, and the fifths further out on either side, so the cloud widens into layers as **Spread** opens.
-Each fragment also gets its own color, a little darker or brighter at random and more so as **Spread** opens, so overlapping copies do not sound alike.
+Each fragment also gets its own color, a little darker or brighter at random and more so as **Spread** opens, so overlapping fragments do not sound alike.
 **Age** wears each fragment like old tape, a little darker and softly saturated, and Dusk ages each fragment on its own, so the notes of two fragments never mix into new tones.
 Each shifted fragment stays within an octave of its note and never rises above C6.
 A shift that would pass either limit folds back by an octave, so on a high melody the upper fragments come down below the note rather than whistling above it.
@@ -39,14 +43,16 @@ On EXT, and while frozen, Dusk cuts where its record is loud, so a fragment rare
 
 ## Two channels into one Dusk
 
-When two channels send to the same Dusk, placed in the same column of the [Chain](../chain/), and the other copy of Dusk plays for none, Dusk keeps each channel apart: each has a record and notes of its own, so every fragment holds one channel's pitch and follows that channel's notes, **Position** and phrasing.
+When two channels send to the same Dusk, placed in the same column of the [Chain](../chain/), and the other copy of Dusk plays for none, Dusk keeps each channel apart.
+Each channel then has a record, notes and fragments of its own, all on the same sliders, so it sounds as it would through a Dusk to itself, and **Density** is the number at once for each channel.
+Because two are running, a shared Dusk counts twice on the Chain's load.
 Ch I comes first, then Ch II, then EXT: with all three sending, Ch I keeps a record alone and Ch II shares the other with EXT.
-The fragments are shared between the two by how much each is playing, so **Density** stays the number at once in all, and a channel that rests gives its share to the other in about a second.
-Codon keeps two Dusk records at most, so with both copies of Dusk placed on the Chain, each copy keeps one record, and the channels sharing a copy share its record and the first one's notes.
+Codon keeps two Dusk records at most, so with both copies of Dusk placed on the Chain, each copy keeps one record, and the channels sharing a copy share its record and the notes of the first one sending to it.
 
 ## The picture
 
-The picture is a dusk sky over the record: the skyline is the sound Dusk has recorded, with now at the right, and each firefly is a fragment at the pitch it sounds, an octave a band.
+The picture is a dusk sky over the record: the skyline is the last three seconds that Dusk has recorded, with now at the right, and each firefly is a fragment at the pitch it sounds, an octave a band.
+A firefly stands over the moment its fragment is reading, so it steps back along the skyline when the fragment jumps back in its note.
 While a firefly sounds, a thread runs down to the place on the skyline where its fragment was cut.
 With two channels kept apart, the skyline is both records together, and the second channel's fireflies glow blue-white beside the first's amber.
 
@@ -56,11 +62,11 @@ With two channels kept apart, the skyline is both records together, and the seco
 
 - How long each fragment sounds, from 30 ms to 3 s, with most of the slider's travel over the longer fragments.
 - About how many fragments sound at once, from one to 32: a few long fragments make a smoother texture than many short ones, and every fragment adds to the load the Chain shows.
-- Where in its note each fragment starts, from **Attack** at the top to **Sustain** at the bottom. At **Attack** a fragment starts at the note's own beginning and fades in within a few milliseconds, so it carries the note's attack and sounds the most intense. Lower, it starts further into the note and swells in more softly, and at **Sustain** it ends where the note ends. A fragment longer than its note moves on through the note from there.
-- How many fragments shift (an octave down, an octave up or the fifth), and how far each one drifts in pitch, a few cents, so the fragments shimmer against each other.
+- Where in its note each fragment starts and how it speaks, from **Attack** at the top to **Sustain** at the bottom. At **Attack** a fragment starts at the note's own beginning and fades in within a few milliseconds, so it carries the note's attack and sounds the most intense. Lower, it starts further into the note, swells in and sounds softer, and at **Sustain** it ends where the note ends. A note shorter than the fragment leaves no room to choose a place, and there **Position** is heard in the fade and the brightness.
+- How loud the shifted layers (an octave down, an octave up and the fifth) are against the note, from none to as loud as the note, and how far each fragment drifts in pitch, a few cents, so the fragments shimmer against each other.
 - Sends Dusk's own sound back into the record to be cut again, more as it rises. Its button is **Freeze**, in place of its Mod: while **Freeze** is on, nothing new is recorded and the button's light is white. The fragments then drift slowly back and forth through the notes held in the record, starting from the newest, so a frozen cloud keeps changing rather than looping. When the record holds less than a second of sound, as in a patch opened with **Freeze** on, Dusk records on until it has caught a second of what you play and then holds it.
 - How worn the fragments sound: clean at the bottom, and darker and more softly saturated as it rises, like old tape. A fresh Dusk sits at a quarter, for a little warmth. Its button is **Reverse**, in place of its Mod: on, every fragment plays backward.
 - The tail, a diffuse wash.
-- How much of Dusk replaces the dry sound.
+- How much of Dusk replaces the dry sound. While the melody plays, the wet is about as loud as the dry. **Wet** on [MIXER](../mixer/) lets in dry sound as well when it is below the top, so to hear Dusk alone, set both to the top.
 
 </SliderTable>

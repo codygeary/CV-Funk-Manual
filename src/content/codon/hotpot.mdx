@@ -6,7 +6,9 @@ summary: A spatial mixer and room that places each voice around the listener, th
 hue: hotpot
 figures:
   - name: fx-hotpot
-    caption: HotPot's page, each source glowing in the broth where it sounds.
+    caption: HotPot's page, each source a bead on a jet of the broth where it sounds, its ripples running outward.
+  - name: fx-hotpot-fan
+    caption: "Channel I on Stir and channel II on Fan: a paper fan each side, aimed at the fire, with Broth, Steam and Spice up."
 ---
 
 HotPot is a spatial mixer: it places sources around a listener with level, time and head cues, and sends them into one shared room.
@@ -17,8 +19,25 @@ Each channel has its own rail, chosen on the Chain: **Stir** around the listener
 
 ## The picture
 
-The picture is a hotpot seen from the diner's seat: the listener sits at the middle of the broth, and each source glows where it sounds around them.
-The broth, the steam, the lid and the pot follow their sliders.
+The picture is a hotpot on its fire, seen from the diner's seat: the listener sits at the middle of the broth, and the sources stand around them where they sound.
+On Stir and Shabu each source is a bead on a short jet of the broth, copper at the left and blue at the right, and the jet stands as high as its voice is loud.
+A note makes the bead jump and starts a ripple, which carries the source's color outward across the broth.
+Each source also lights the broth around it, softly while its voice is quiet and brighter while it is loud.
+Because Fan's sound comes from behind you, its two sides are paper fans aimed down at the fire, and they stroke on each note so that the flames flare.
+Each fan's place shows where its side sounds: low and large while it is behind you, and higher, smaller and further out as it comes to the front.
+
+<Figure name="fx-hotpot-fan" />
+
+The rest of the picture follows the sliders, so you can read most of the settings from the scene:
+
+| Slider | In the picture |
+|---|---|
+| **Broth** | the broth's color, from a clear teal through gold to a deep red |
+| **MSG** | how long the ripples ring on |
+| **Steam** | how much steam rises |
+| **Lid** | a glass lid that comes down as the room gets darker |
+| **Pot** | the size of the pot, past the edges of the screen at its largest |
+| **Spice** | the beads of chili oil afloat, more of them the higher it goes |
 
 ## Modes
 
@@ -39,7 +58,7 @@ The mode sets how the sources on a rail move against each other:
 - How much the room diffuses the sound.
 - How much the room damps the highs.
 - The room's size.
-- The strength of the cues that place each source around the listener.
+- The strength of the cues that place each source around the listener: natural at 100%, a third of the way up, and exaggerated beyond it, up to 300%.
 - Because HotPot always runs whole, its sources placed round the listener, it has no **Mix** of its own: **Broth**, on slider 8 where the other effects have their **Mix**, is HotPot's wet, the send into the room.
 
 </SliderTable>

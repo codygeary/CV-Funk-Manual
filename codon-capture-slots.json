@@ -341,8 +341,15 @@
    "name": "fx-hotpot",
    "page": "hotpot",
    "section": "HotPot",
-   "caption": "HotPot's page, each source glowing in the broth where it sounds.",
+   "caption": "HotPot's page, each source a bead on a jet of the broth where it sounds, its ripples running outward.",
    "file": "fx-hotpot.png"
+  },
+  {
+   "name": "fx-hotpot-fan",
+   "page": "hotpot",
+   "section": "The picture",
+   "caption": "Channel I on Stir and channel II on Fan: a paper fan each side, aimed at the fire, with Broth, Steam and Spice up.",
+   "file": "fx-hotpot-fan.png"
   },
   {
    "name": "fx-delay-underwater",
@@ -945,6 +952,13 @@
    "section": "FX",
    "caption": "FX's Chain, channel I through Fuzzy and then HotPot, the load at the top right.",
    "file": "slim-fx-chain-with-effects.png"
+  },
+  {
+   "name": "slim-said-join",
+   "page": "slim-pages",
+   "section": "FX",
+   "caption": "Channel II joining channel I's Fuzzy, the message over the Chain saying that it plays in mono from there.",
+   "file": "slim-said-join.png"
   },
   {
    "name": "slim-fx-effect",

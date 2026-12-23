@@ -75,9 +75,9 @@
     "sliders": [
       {"name": "Size", "bottom": "30 ms", "default": "400 ms", "top": "3.0 s"},
       {"name": "Density", "bottom": "x1.0", "default": "x4.0", "top": "x32"},
-      {"name": "Position", "bottom": "Sustain", "default": "80%", "top": "Attack"},
-      {"name": "Spread", "bottom": "0%", "default": "30%", "top": "100%"},
-      {"name": "Feedback", "bottom": "0%", "default": "40%", "top": "100%"},
+      {"name": "Position", "bottom": "Sustain", "default": "30%", "top": "Attack"},
+      {"name": "Spread", "bottom": "0%", "default": "10%", "top": "100%"},
+      {"name": "Feedback", "bottom": "0%", "default": "25%", "top": "100%"},
       {"name": "Age", "bottom": "Clean", "default": "25%", "top": "100%"},
       {"name": "Space", "bottom": "None", "default": "2.3 s", "top": "9.0 s"},
       {"name": "Mix", "bottom": "Dry", "default": "35%", "top": "Wet"}

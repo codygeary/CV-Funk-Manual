@@ -154,6 +154,11 @@
   "h": 640,
   "w": 1920
  },
+ "fx-hotpot-fan": {
+  "file": "fx-hotpot-fan.webp",
+  "h": 640,
+  "w": 1920
+ },
  "fx-recipe-ambient-pad": {
   "file": "fx-recipe-ambient-pad.webp",
   "h": 640,
@@ -561,6 +566,11 @@
  },
  "slim-quantizer-scale-preset": {
   "file": "slim-quantizer-scale-preset.webp",
+  "h": 1640,
+  "w": 640
+ },
+ "slim-said-join": {
+  "file": "slim-said-join.webp",
   "h": 1640,
   "w": 640
  },
