@@ -2,21 +2,23 @@
 title: MEMORY
 group: Keep
 order: 600
-summary: "Eight banks of eight slots, each keeping a whole patch with its loops: load, save, undo a save, copy, move, delete, and Codon's fresh start."
+summary: "Eight banks of eight slots, each keeping a whole patch with its loops: a map of them all, load, save, undo a save, copy, move, delete, and Codon's fresh start."
 hue: memory
 figures:
   - name: memory
-    caption: MEMORY on Load, bank A, with A1 loaded and A4 saved, and the line under the cards saying that a press loads and a hold saves.
+    caption: MEMORY on Load, bank A, with A1 loaded and shown whole in the picture, and each column a slot over its own slider and button.
+  - name: memory-map
+    caption: Bank C on the columns while A1 is loaded in bank A, so the picture is the map of all 64 slots.
   - name: memory-sheet
-    caption: The sheet for slot A1, opened by moving slider 1, with its instruments, chords, melody, rhythm and effects.
+    caption: Slot A4 shown whole after its slider moved, with its chords, melody, rhythm and effects, while A1 stays loaded.
   - name: memory-sheet-rhythms
-    caption: "Slot A2's sheet: channel I on Pulse as a gate wave, channel II's Penta phrase moving up each pass, and Picus II's hits with an accent, an off hit, a rest and a roll."
+    caption: "Slot A2 shown whole: channel I on Pulse as a gate wave, channel II's Penta phrase moving up each pass, and Picus II's hits with an accent, an off hit, a rest and a roll."
   - name: memory-undo
     caption: "A patch just saved over slot A4: its button reads undo for 5 seconds, its column draining as the time runs out."
   - name: memory-copy
-    caption: MEMORY on Copy, ready to pick up a saved slot.
+    caption: MEMORY on Copy, with A6 picked up and bank F on the columns, ready for the tap that says where the copy goes.
   - name: memory-default
-    caption: MEMORY on Default, every slot's button loading Codon's fresh start.
+    caption: MEMORY on Default, the columns one bar because every slot's button loads Codon's fresh start.
 ---
 
 **MEMORY** keeps patches in 64 slots, eight banks of eight, and each slot holds [everything you hear](#what-a-slot-holds), so a load brings a patch back as it sounded when you saved it.
@@ -27,34 +29,52 @@ A reopened Rack patch comes back on the page and view it was saved on, and if th
 
 ## The page
 
-CODER picks the bank, from A to H, and the page shows the bank's eight slots twice: as the eight cards across the top, each showing the two channels' instruments, and as the eight buttons, each reading now, edited, saved or empty.
-Because a press that loads throws away the changes you have not saved, the line under the cards says what a press does on the view you are on, on Load: Press to load, Hold to save.
-While you touch or hold a slot, that line sums up the slot instead: its melody, its effect, its key and its tempo.
+CODER picks the bank, from A to H, and each of the eight columns is one of the bank's slots, over its own slider and button.
+A column shows the slot's name and its two instruments, channel I's over channel II's, under a pill that reads now, edited, saved or empty.
+The slot loaded has a copper edge around its column.
+
+The picture above the columns shows one slot whole: its key and tempo on the top line, then its chords, melody, rhythm and effects.
+It shows the slot you hold or whose slider you move, and otherwise the one loaded.
+Because a press that loads throws away the changes you have not saved, the right end of the top line says what a press does on the view you are on, on Load: Press to load, Hold to save.
 Pressing **MEMORY** again steps through what a slot's button does: Load, Copy, Move, Delete and Default.
+
+## The map
+
+So that you can find your way among all 64 slots, the picture becomes a map of them whenever it has no saved slot to show: when no slot is loaded, when the one loaded is in another bank, and while you touch an empty one.
+Banks A to D run down the left half of the map and E to H down the right, eight slots to a bank.
+
+<Figure name="memory-map" />
+
+A saved slot is a block in its two instruments' colors, channel I's at the lower left and channel II's at the upper right, and an empty slot is a faint block.
+The bank on the columns is in full color with its letter lit, and the other banks are dimmed.
+The slot loaded stays in full color in whatever bank it is, and the top line names it, as in "A1 loaded".
+With no slot loaded, that line counts the saved ones instead, as in "29 of 64 saved".
 
 ## Load and save
 
 On Load, a tap on a saved slot loads it, and holding a slot's button for 1 second saves the patch there: its pill reads save and its column fills while you hold.
 Once you change a setting after loading or saving a slot, its button reads edited instead of now, and tapping it again brings the patch back as it was saved.
-While the song runs, a tapped slot waits for the next section to start, so the change lands in time, and a second tap brings it in at once.
+While the song runs, a tapped slot reads cued and waits for the next section to start, so the change lands in time, and a second tap brings it in at once.
 
-Moving a slot's slider opens a sheet of what that slot holds, so you can see a patch before loading it.
-The slider scrolls the sheet, and the sheet closes 3 seconds after the slider stops or when a button is pressed.
+## Look before you load
+
+So that you can see a patch before loading it, moving a slot's slider shows that slot whole in the picture while the sound plays on.
+The picture goes back to the loaded slot 3 seconds after the slider stops, or as soon as you press a button.
 
 <Figure name="memory-sheet" />
 
-So that slots can be told apart at a glance, the sheet draws each channel's melody and rhythm as they play.
+So that slots can be told apart at a glance, the picture draws each channel's melody and rhythm as they play, channel I's over channel II's, each in its instrument's color.
 A melody on Notes is drawn as its line, and one on Penta as its phrase played twice, the second time moved by its shift.
 A rhythm on a Picus is drawn as its hits over its beats, with an accent larger, an off hit hollow and a roll as a dash, whereas Pulse and Clock are drawn as gate waves.
-The sheet follows borrowed notes and gates as far as it can, so a channel playing the other's gates shows the other's rhythm.
-Because a slot cannot know a melody or rhythm that comes from a jack, the sheet names the jack instead.
+A channel playing the other's gates shows the other's rhythm.
+Because a slot cannot know a melody or rhythm that comes from a jack, the picture names the jack instead.
 
 <Figure name="memory-sheet-rhythms" />
 
 ## Undo a save
 
 So that a patch saved into the wrong slot does not cost you the one that was there, a save over a filled slot can be taken back.
-For 5 seconds after you let the button go, it reads undo and its column drains as the time runs out, and the line under the cards says "Saved over A4 · Press A4 to undo".
+For 5 seconds after you let the button go, it reads undo and its column drains as the time runs out, and the top line says "Saved over · Press A4 to undo".
 A press in that time puts the old patch back in the slot, while the sound you were saving plays on.
 
 <Figure name="memory-undo" />
@@ -78,13 +98,14 @@ A slot saved before slots kept the loops, or the [MOD](../mod/) page's settings,
 
 ## Copy, Move and Delete
 
-On Copy and Move, tap a saved slot to pick it up, and it blinks until you tap where it goes, in this bank or another one CODER turns to.
+On Copy and Move, tap a saved slot to pick it up, and its button blinks until you tap where it goes, in this bank or another one CODER turns to.
+While you turn to another bank, the map keeps the slot you picked up in full color, and the top line names it, as in "A6 picked".
 Tapping the picked slot again lets it go without copying or moving anything.
-A copy onto a saved slot asks first and needs a second tap within 2 seconds, whereas a move onto a saved slot swaps the two.
+A copy onto a saved slot asks first, its pill reading "over?", and needs a second tap within 2 seconds, whereas a move onto a saved slot swaps the two.
 
 <Figure name="memory-copy" />
 
-On Delete, the first tap marks the slot by blinking, and a second tap within 2 seconds deletes it for good.
+On Delete, the first tap asks, the slot's pill reading "delete?" and its button blinking, and a second tap within 2 seconds deletes it for good.
 
 ## Default
 

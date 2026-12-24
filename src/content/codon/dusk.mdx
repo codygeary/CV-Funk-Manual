@@ -17,6 +17,7 @@ Dusk is a granular effect that knows the notes, because Codon tells it what its 
 So that every fragment holds one pitch, Dusk cuts each one inside a single note and keeps it there.
 It follows the melody: fragments come from the newest note, as soon as three cycles of its wave are recorded (about 12 ms at C4), so the cloud moves with a fast line note by note.
 When the melody stops, Dusk goes on cutting fragments from the last note for five seconds.
+Where several notes sound together, as on a droning [Flute](../flute/) or under strings and bowls that ring on, Dusk hears every one of them, so the whole chord holds steady inside a fragment.
 The fragments follow your phrasing: while the melody plays they settle lower and hold steady, so the melody stays clear, and when it rests they swell by about 6 dB to fill the space.
 
 **Position** shapes each fragment as well as placing it.
@@ -30,6 +31,7 @@ So that a cloud of plucked notes is as full as one of held notes, Dusk raises a 
 Dusk records about the last ten seconds, so the longest fragment still finds its note when it is cut five seconds after that note ended.
 
 **Spread** sets how loud three shifted layers are against the note itself: an octave down, an octave up, and the fifth that the scale has above that fragment's note.
+Over a chord, the third layer is a fifth only if that keeps every note of the chord in the scale, and otherwise a fourth or an octave.
 Each layer is 20 dB under the note at 10%, 6 dB under it at 50%, and as loud as the note at 100%, with the octave down 4 dB quieter so the bass stays clear.
 Each fragment is placed in the stereo field by the interval it sounds: the note's own near the center, an octave down to the left, an octave up to the right, and the fifths further out on either side, so the cloud widens into layers as **Spread** opens.
 Each fragment also gets its own color, a little darker or brighter at random and more so as **Spread** opens, so overlapping fragments do not sound alike.

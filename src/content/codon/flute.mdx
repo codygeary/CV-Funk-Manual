@@ -11,10 +11,13 @@ figures:
     caption: Bore at the top, each pipe flaring into a bell.
   - name: inst-flute
     caption: Flute on MODEL.
+  - name: inst-flute-drone
+    caption: Flute in Drone, where Release has nothing to do and its column is gray.
 ---
 
 Flute is a pipe simplified from Aulos, the double pipe: the air jet and the bore remain, without the reed, the second pipe or the brass stage.
 Harder breath still overblows into the next register, as a real flute does.
+Because the breath plays the pipe, a held note is never quite still, and a note that ends leaves its pipe to ring out.
 
 <Figure name="inst-flute" />
 
@@ -32,21 +35,34 @@ A voice at rest is drawn faint, so the pipes that are playing stand out.
 
 | Mode | What a note does |
 |---|---|
-| **Drone** | keeps breathing after its note, and a new note on it still chiffs |
+| **Drone** | goes on sounding after its gate, tongued anew at each note and breathed for in a circle |
 | **Notes** (the default) | sounds while its gate is held |
 | **Overblown** | plays on a shorter jet that holds the second register |
+
+## Drone
+
+In **Drone** each of the four pipes has a player of its own.
+A new note stops the air for a moment and lets it go into a chiff, so that it is heard over the pipes that go on.
+The harder **Chiff**, the harder the tongue, and at none the notes slur.
+A note is tongued by its gate, or by its pitch stepping while the gate is held, and a glide only bends it.
+
+Every few seconds a pipe's player draws a breath through the nose while the cheeks keep the pipe sounding, a little softer and flatter until the lungs take over again.
+Harder **Breath** uses the air sooner, so the breaths come more often, and **Air** is how loud they are.
+Each pipe is breathed for in its own time.
+
+<Figure name="inst-flute-drone" />
 
 ## Sliders
 
 <SliderTable instrument="flute">
 
 - How hard the player blows: too little and the pipe won't speak, more makes it louder and edgier, and more still overblows into the next register.
-- Breath noise in the jet, rising and falling with the breath.
+- How turbulent the jet is: its noise, in puffs in time with the note, and how far the note moves by itself as it is held. At none the note is still.
 - The spit at the start of each note, a burst of bright noise into the jet, louder as it lengthens.
 - Darkens the tone: a lowpass in the pipe's loop comes in to 8 kHz by about 83% of the travel and closes to about 4.7 kHz at the top.
 - How hard the jet drives the pipe through a soft saturation, brighter and edgier as it rises.
 - The pipe's width and shape: wider as it rises, a plain cylinder up to 30% and above it flaring into a bell, which sends more of the highs out and returns fewer into the pipe.
-- How long the breath takes to die away after the gate, shorter for a softer breath. In **Drone** it keeps breathing.
+- How long a note takes to fade after its gate, shorter for a softer breath. The note keeps its pitch as it fades, and the pipe rings on for a moment after the air has gone. In **Drone** it is grayed, since a drone is never let go.
 - A 5 Hz wobble in the pitch, up to half a semitone either way, and in the breath, deeper as the breath grows.
 
 </SliderTable>

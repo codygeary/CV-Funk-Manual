@@ -249,6 +249,11 @@
   "h": 640,
   "w": 1920
  },
+ "inst-flute-drone": {
+  "file": "inst-flute-drone.webp",
+  "h": 640,
+  "w": 1920
+ },
  "inst-glass": {
   "file": "inst-glass.webp",
   "h": 640,
@@ -356,6 +361,11 @@
  },
  "memory-default": {
   "file": "memory-default.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "memory-map": {
+  "file": "memory-map.webp",
   "h": 640,
   "w": 1920
  },

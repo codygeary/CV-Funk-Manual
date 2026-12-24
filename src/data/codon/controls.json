@@ -1592,7 +1592,7 @@
  "model-vega": [
   {
    "id": 5,
-   "tip": "B-A mix: 99% A",
+   "tip": "B-A mix: 99% A (idle)",
    "about": ""
   },
   {
@@ -1612,17 +1612,17 @@
   },
   {
    "id": 9,
-   "tip": "Emphasis: 4.4",
+   "tip": "Emphasis: 4.4 (idle)",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Filter contour: 47%",
+   "tip": "Filter contour: 47% (idle)",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Decay: 86 ms",
+   "tip": "Decay: 86 ms (idle)",
    "about": ""
   },
   {
@@ -2335,7 +2335,7 @@
   },
   {
    "id": 12,
-   "tip": "Twang bend: 0%",
+   "tip": "Bend: No bend",
    "about": ""
   },
   {
@@ -2375,7 +2375,7 @@
   },
   {
    "id": 23,
-   "tip": "Twang bend: none",
+   "tip": "Bend: none",
    "about": ""
   },
   {
@@ -2512,7 +2512,7 @@
   },
   {
    "id": 12,
-   "tip": "Twang bend: 0%",
+   "tip": "Bend: No bend",
    "about": ""
   },
   {
@@ -2552,7 +2552,7 @@
   },
   {
    "id": 23,
-   "tip": "Twang bend: none",
+   "tip": "Bend: none",
    "about": ""
   },
   {
@@ -22937,7 +22937,7 @@
   },
   {
    "id": 9,
-   "tip": "Step 5 length: 50%",
+   "tip": "Step 5 length: 80%",
    "about": ""
   },
   {
@@ -22977,7 +22977,7 @@
   },
   {
    "id": 20,
-   "tip": "Step 5 on",
+   "tip": "Step 5 accent",
    "about": ""
   },
   {
@@ -23545,12 +23545,12 @@
   },
   {
    "id": 6,
-   "tip": "Slot A2: empty",
+   "tip": "Slot A2: saved",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Slot A3: empty",
+   "tip": "Slot A3: saved",
    "about": ""
   },
   {
@@ -23565,12 +23565,12 @@
   },
   {
    "id": 10,
-   "tip": "Slot A6: empty",
+   "tip": "Slot A6: saved",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Slot A7: empty",
+   "tip": "Slot A7: saved",
    "about": ""
   },
   {
@@ -23585,12 +23585,12 @@
   },
   {
    "id": 17,
-   "tip": "Slot A2: empty (hold: save)",
+   "tip": "Slot A2: load (hold: save)",
    "about": ""
   },
   {
    "id": 18,
-   "tip": "Slot A3: empty (hold: save)",
+   "tip": "Slot A3: load (hold: save)",
    "about": ""
   },
   {
@@ -23605,12 +23605,12 @@
   },
   {
    "id": 21,
-   "tip": "Slot A6: empty (hold: save)",
+   "tip": "Slot A6: load (hold: save)",
    "about": ""
   },
   {
    "id": 22,
-   "tip": "Slot A7: empty (hold: save)",
+   "tip": "Slot A7: load (hold: save)",
    "about": ""
   },
   {
@@ -23636,6 +23636,183 @@
   {
    "id": 51,
    "tip": "Bank: A",
+   "about": ""
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: the instruments",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Hold: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "memory-map": [
+  {
+   "id": 5,
+   "tip": "Slot C1: saved",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Slot C2: empty",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Slot C3: saved",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Slot C4: saved",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Slot C5: empty",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Slot C6: saved",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "Slot C7: saved",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Slot C8: saved",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Slot C1: load (hold: save)",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Slot C2: empty (hold: save)",
+   "about": ""
+  },
+  {
+   "id": 18,
+   "tip": "Slot C3: load (hold: save)",
+   "about": ""
+  },
+  {
+   "id": 19,
+   "tip": "Slot C4: load (hold: save)",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Slot C5: empty (hold: save)",
+   "about": ""
+  },
+  {
+   "id": 21,
+   "tip": "Slot C6: load (hold: save)",
+   "about": ""
+  },
+  {
+   "id": 22,
+   "tip": "Slot C7: load (hold: save)",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "Slot C8: load (hold: save)",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Bank: C",
    "about": ""
   },
   {
@@ -23722,12 +23899,12 @@
   },
   {
    "id": 6,
-   "tip": "Slot A2: empty",
+   "tip": "Slot A2: saved",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Slot A3: empty",
+   "tip": "Slot A3: saved",
    "about": ""
   },
   {
@@ -23742,12 +23919,12 @@
   },
   {
    "id": 10,
-   "tip": "Slot A6: empty",
+   "tip": "Slot A6: saved",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Slot A7: empty",
+   "tip": "Slot A7: saved",
    "about": ""
   },
   {
@@ -23762,12 +23939,12 @@
   },
   {
    "id": 17,
-   "tip": "Slot A2: empty (hold: save)",
+   "tip": "Slot A2: load (hold: save)",
    "about": ""
   },
   {
    "id": 18,
-   "tip": "Slot A3: empty (hold: save)",
+   "tip": "Slot A3: load (hold: save)",
    "about": ""
   },
   {
@@ -23782,366 +23959,12 @@
   },
   {
    "id": 21,
-   "tip": "Slot A6: empty (hold: save)",
+   "tip": "Slot A6: load (hold: save)",
    "about": ""
   },
   {
    "id": 22,
-   "tip": "Slot A7: empty (hold: save)",
-   "about": ""
-  },
-  {
-   "id": 23,
-   "tip": "Slot A8: empty (hold: save)",
-   "about": ""
-  },
-  {
-   "id": 26,
-   "tip": "Run / stop",
-   "about": ""
-  },
-  {
-   "id": 29,
-   "tip": "Channel I / II",
-   "about": ""
-  },
-  {
-   "id": 49,
-   "tip": "MEMORY: save and load",
-   "about": ""
-  },
-  {
-   "id": 51,
-   "tip": "Bank: A",
-   "about": ""
-  },
-  {
-   "id": 70,
-   "tip": "VOICES: the instruments",
-   "about": ""
-  },
-  {
-   "id": 71,
-   "tip": "MODEL: the instrument",
-   "about": "Hold: instrument defaults"
-  },
-  {
-   "id": 72,
-   "tip": "ENV: envelopes",
-   "about": ""
-  },
-  {
-   "id": 73,
-   "tip": "LFO",
-   "about": ""
-  },
-  {
-   "id": 74,
-   "tip": "SOURCE: what plays",
-   "about": ""
-  },
-  {
-   "id": 75,
-   "tip": "QUANT: quantizer",
-   "about": ""
-  },
-  {
-   "id": 76,
-   "tip": "FX: effects",
-   "about": ""
-  },
-  {
-   "id": 77,
-   "tip": "MIXER",
-   "about": ""
-  },
-  {
-   "id": 87,
-   "tip": "MOD: EXT, FM and MOD in",
-   "about": ""
-  },
-  {
-   "id": 88,
-   "tip": "CLOCK",
-   "about": ""
-  },
-  {
-   "id": 89,
-   "tip": "MELODY",
-   "about": ""
-  },
-  {
-   "id": 90,
-   "tip": "CHORD: progression",
-   "about": ""
-  },
-  {
-   "id": 91,
-   "tip": "RHYTHM",
-   "about": ""
-  },
-  {
-   "id": 93,
-   "tip": "VIEW: visualizer",
-   "about": ""
-  },
-  {
-   "id": 94,
-   "tip": "SONG",
-   "about": ""
-  }
- ],
- "memory-coder-1": [
-  {
-   "id": 5,
-   "tip": "Slot A1: loaded",
-   "about": ""
-  },
-  {
-   "id": 6,
-   "tip": "Slot A2: empty",
-   "about": ""
-  },
-  {
-   "id": 7,
-   "tip": "Slot A3: empty",
-   "about": ""
-  },
-  {
-   "id": 8,
-   "tip": "Slot A4: saved",
-   "about": ""
-  },
-  {
-   "id": 9,
-   "tip": "Slot A5: empty",
-   "about": ""
-  },
-  {
-   "id": 10,
-   "tip": "Slot A6: empty",
-   "about": ""
-  },
-  {
-   "id": 11,
-   "tip": "Slot A7: empty",
-   "about": ""
-  },
-  {
-   "id": 12,
-   "tip": "Slot A8: empty",
-   "about": ""
-  },
-  {
-   "id": 16,
-   "tip": "Slot A1: load (hold: save)",
-   "about": ""
-  },
-  {
-   "id": 17,
-   "tip": "Slot A2: empty (hold: save)",
-   "about": ""
-  },
-  {
-   "id": 18,
-   "tip": "Slot A3: empty (hold: save)",
-   "about": ""
-  },
-  {
-   "id": 19,
-   "tip": "Slot A4: load (hold: save)",
-   "about": ""
-  },
-  {
-   "id": 20,
-   "tip": "Slot A5: empty (hold: save)",
-   "about": ""
-  },
-  {
-   "id": 21,
-   "tip": "Slot A6: empty (hold: save)",
-   "about": ""
-  },
-  {
-   "id": 22,
-   "tip": "Slot A7: empty (hold: save)",
-   "about": ""
-  },
-  {
-   "id": 23,
-   "tip": "Slot A8: empty (hold: save)",
-   "about": ""
-  },
-  {
-   "id": 26,
-   "tip": "Run / stop",
-   "about": ""
-  },
-  {
-   "id": 29,
-   "tip": "Channel I / II",
-   "about": ""
-  },
-  {
-   "id": 49,
-   "tip": "MEMORY: save and load",
-   "about": ""
-  },
-  {
-   "id": 51,
-   "tip": "Bank: A",
-   "about": ""
-  },
-  {
-   "id": 70,
-   "tip": "VOICES: the instruments",
-   "about": ""
-  },
-  {
-   "id": 71,
-   "tip": "MODEL: the instrument",
-   "about": "Hold: instrument defaults"
-  },
-  {
-   "id": 72,
-   "tip": "ENV: envelopes",
-   "about": ""
-  },
-  {
-   "id": 73,
-   "tip": "LFO",
-   "about": ""
-  },
-  {
-   "id": 74,
-   "tip": "SOURCE: what plays",
-   "about": ""
-  },
-  {
-   "id": 75,
-   "tip": "QUANT: quantizer",
-   "about": ""
-  },
-  {
-   "id": 76,
-   "tip": "FX: effects",
-   "about": ""
-  },
-  {
-   "id": 77,
-   "tip": "MIXER",
-   "about": ""
-  },
-  {
-   "id": 87,
-   "tip": "MOD: EXT, FM and MOD in",
-   "about": ""
-  },
-  {
-   "id": 88,
-   "tip": "CLOCK",
-   "about": ""
-  },
-  {
-   "id": 89,
-   "tip": "MELODY",
-   "about": ""
-  },
-  {
-   "id": 90,
-   "tip": "CHORD: progression",
-   "about": ""
-  },
-  {
-   "id": 91,
-   "tip": "RHYTHM",
-   "about": ""
-  },
-  {
-   "id": 93,
-   "tip": "VIEW: visualizer",
-   "about": ""
-  },
-  {
-   "id": 94,
-   "tip": "SONG",
-   "about": ""
-  }
- ],
- "memory-coder-2": [
-  {
-   "id": 5,
-   "tip": "Slot A1: loaded",
-   "about": ""
-  },
-  {
-   "id": 6,
-   "tip": "Slot A2: empty",
-   "about": ""
-  },
-  {
-   "id": 7,
-   "tip": "Slot A3: empty",
-   "about": ""
-  },
-  {
-   "id": 8,
-   "tip": "Slot A4: saved",
-   "about": ""
-  },
-  {
-   "id": 9,
-   "tip": "Slot A5: empty",
-   "about": ""
-  },
-  {
-   "id": 10,
-   "tip": "Slot A6: empty",
-   "about": ""
-  },
-  {
-   "id": 11,
-   "tip": "Slot A7: empty",
-   "about": ""
-  },
-  {
-   "id": 12,
-   "tip": "Slot A8: empty",
-   "about": ""
-  },
-  {
-   "id": 16,
-   "tip": "Slot A1: load (hold: save)",
-   "about": ""
-  },
-  {
-   "id": 17,
-   "tip": "Slot A2: empty (hold: save)",
-   "about": ""
-  },
-  {
-   "id": 18,
-   "tip": "Slot A3: empty (hold: save)",
-   "about": ""
-  },
-  {
-   "id": 19,
-   "tip": "Slot A4: load (hold: save)",
-   "about": ""
-  },
-  {
-   "id": 20,
-   "tip": "Slot A5: empty (hold: save)",
-   "about": ""
-  },
-  {
-   "id": 21,
-   "tip": "Slot A6: empty (hold: save)",
-   "about": ""
-  },
-  {
-   "id": 22,
-   "tip": "Slot A7: empty (hold: save)",
+   "tip": "Slot A7: load (hold: save)",
    "about": ""
   },
   {
@@ -24248,82 +24071,82 @@
  "memory-copy": [
   {
    "id": 5,
-   "tip": "Slot A1: loaded",
+   "tip": "Slot F1: empty",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Slot A2: empty",
+   "tip": "Slot F2: saved",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Slot A3: empty",
+   "tip": "Slot F3: empty",
    "about": ""
   },
   {
    "id": 8,
-   "tip": "Slot A4: saved",
+   "tip": "Slot F4: empty",
    "about": ""
   },
   {
    "id": 9,
-   "tip": "Slot A5: empty",
+   "tip": "Slot F5: saved",
    "about": ""
   },
   {
    "id": 10,
-   "tip": "Slot A6: empty",
+   "tip": "Slot F6: empty",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Slot A7: empty",
+   "tip": "Slot F7: empty",
    "about": ""
   },
   {
    "id": 12,
-   "tip": "Slot A8: empty",
+   "tip": "Slot F8: empty",
    "about": ""
   },
   {
    "id": 16,
-   "tip": "Slot A1: pick up",
+   "tip": "Slot F1: copy here",
    "about": ""
   },
   {
    "id": 17,
-   "tip": "Slot A2: empty",
+   "tip": "Slot F2: copy here",
    "about": ""
   },
   {
    "id": 18,
-   "tip": "Slot A3: empty",
+   "tip": "Slot F3: copy here",
    "about": ""
   },
   {
    "id": 19,
-   "tip": "Slot A4: pick up",
+   "tip": "Slot F4: copy here",
    "about": ""
   },
   {
    "id": 20,
-   "tip": "Slot A5: empty",
+   "tip": "Slot F5: copy here",
    "about": ""
   },
   {
    "id": 21,
-   "tip": "Slot A6: empty",
+   "tip": "Slot F6: copy here",
    "about": ""
   },
   {
    "id": 22,
-   "tip": "Slot A7: empty",
+   "tip": "Slot F7: copy here",
    "about": ""
   },
   {
    "id": 23,
-   "tip": "Slot A8: empty",
+   "tip": "Slot F8: copy here",
    "about": ""
   },
   {
@@ -24343,7 +24166,7 @@
   },
   {
    "id": 51,
-   "tip": "Bank: A",
+   "tip": "Bank: F",
    "about": ""
   },
   {
@@ -24430,12 +24253,12 @@
   },
   {
    "id": 6,
-   "tip": "Slot A2: empty",
+   "tip": "Slot A2: saved",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Slot A3: empty",
+   "tip": "Slot A3: saved",
    "about": ""
   },
   {
@@ -24450,12 +24273,12 @@
   },
   {
    "id": 10,
-   "tip": "Slot A6: empty",
+   "tip": "Slot A6: saved",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Slot A7: empty",
+   "tip": "Slot A7: saved",
    "about": ""
   },
   {
@@ -25517,7 +25340,7 @@
   },
   {
    "id": 11,
-   "tip": "Release: 280 ms",
+   "tip": "Release: 117 ms",
    "about": ""
   },
   {
@@ -25699,7 +25522,7 @@
   },
   {
    "id": 12,
-   "tip": "Twang bend: 0%",
+   "tip": "Bend: No bend",
    "about": ""
   },
   {
@@ -25739,7 +25562,7 @@
   },
   {
    "id": 23,
-   "tip": "Twang bend: none",
+   "tip": "Bend: none",
    "about": ""
   },
   {
@@ -25846,7 +25669,7 @@
   },
   {
    "id": 6,
-   "tip": "Water: 85%",
+   "tip": "Water: 53%",
    "about": ""
   },
   {
@@ -25866,7 +25689,7 @@
   },
   {
    "id": 10,
-   "tip": "Grain: 1.0 kHz",
+   "tip": "Grain: 320 Hz",
    "about": ""
   },
   {
@@ -26225,7 +26048,7 @@
   },
   {
    "id": 11,
-   "tip": "Release: 280 ms",
+   "tip": "Release: 117 ms",
    "about": ""
   },
   {
@@ -26402,7 +26225,7 @@
   },
   {
    "id": 11,
-   "tip": "Release: 280 ms",
+   "tip": "Release: 117 ms",
    "about": ""
   },
   {
@@ -26579,7 +26402,184 @@
   },
   {
    "id": 11,
-   "tip": "Release: 280 ms",
+   "tip": "Release: 117 ms",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Vibrato: 30%",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Breath: none",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Air: none",
+   "about": ""
+  },
+  {
+   "id": 18,
+   "tip": "Chiff: none",
+   "about": ""
+  },
+  {
+   "id": 19,
+   "tip": "Wood: none",
+   "about": ""
+  },
+  {
+   "id": 20,
+   "tip": "Edge: none",
+   "about": ""
+  },
+  {
+   "id": 21,
+   "tip": "Bore: none",
+   "about": ""
+  },
+  {
+   "id": 22,
+   "tip": "Release: none",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "Vibrato: none",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Instrument: FLUTE",
+   "about": "Push: the next setting"
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: the instruments",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Hold: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: progression",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
+ "inst-flute-drone": [
+  {
+   "id": 5,
+   "tip": "Breath: 55%",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Air: 30%",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Chiff: 24 ms",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Wood: 10%",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Edge: 60%",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Bore: 30%",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "Release: 117 ms (idle)",
    "about": ""
   },
   {
@@ -27611,17 +27611,17 @@
  "memory-sheet-rhythms": [
   {
    "id": 5,
-   "tip": "Slot A1: saved",
+   "tip": "Slot A1: loaded",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Slot A2: loaded",
+   "tip": "Slot A2: saved",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Slot A3: empty",
+   "tip": "Slot A3: saved",
    "about": ""
   },
   {
@@ -27636,12 +27636,12 @@
   },
   {
    "id": 10,
-   "tip": "Slot A6: empty",
+   "tip": "Slot A6: saved",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Slot A7: empty",
+   "tip": "Slot A7: saved",
    "about": ""
   },
   {
@@ -27661,7 +27661,7 @@
   },
   {
    "id": 18,
-   "tip": "Slot A3: empty (hold: save)",
+   "tip": "Slot A3: load (hold: save)",
    "about": ""
   },
   {
@@ -27676,12 +27676,12 @@
   },
   {
    "id": 21,
-   "tip": "Slot A6: empty (hold: save)",
+   "tip": "Slot A6: load (hold: save)",
    "about": ""
   },
   {
    "id": 22,
-   "tip": "Slot A7: empty (hold: save)",
+   "tip": "Slot A7: load (hold: save)",
    "about": ""
   },
   {
@@ -33491,7 +33491,7 @@
   },
   {
    "id": 11,
-   "tip": "Release: 4.0 s",
+   "tip": "Release: 1.7 s",
    "about": ""
   },
   {
@@ -33673,7 +33673,7 @@
   },
   {
    "id": 12,
-   "tip": "Twang bend: 0%",
+   "tip": "Bend: No bend",
    "about": ""
   },
   {
@@ -33713,7 +33713,7 @@
   },
   {
    "id": 23,
-   "tip": "Twang bend: none",
+   "tip": "Bend: none",
    "about": ""
   },
   {
@@ -33820,7 +33820,7 @@
   },
   {
    "id": 6,
-   "tip": "Water: 85%",
+   "tip": "Water: 53%",
    "about": ""
   },
   {
@@ -33840,7 +33840,7 @@
   },
   {
    "id": 10,
-   "tip": "Grain: 1.0 kHz",
+   "tip": "Grain: 320 Hz",
    "about": ""
   },
   {
@@ -36447,12 +36447,12 @@
   },
   {
    "id": 6,
-   "tip": "Slot A2: empty",
+   "tip": "Slot A2: saved",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Slot A3: empty",
+   "tip": "Slot A3: saved",
    "about": ""
   },
   {
@@ -36467,12 +36467,12 @@
   },
   {
    "id": 10,
-   "tip": "Slot A6: empty",
+   "tip": "Slot A6: saved",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Slot A7: empty",
+   "tip": "Slot A7: saved",
    "about": ""
   },
   {
@@ -36487,12 +36487,12 @@
   },
   {
    "id": 17,
-   "tip": "Slot A2: empty (hold: save)",
+   "tip": "Slot A2: load (hold: save)",
    "about": ""
   },
   {
    "id": 18,
-   "tip": "Slot A3: empty (hold: save)",
+   "tip": "Slot A3: load (hold: save)",
    "about": ""
   },
   {
@@ -36507,12 +36507,12 @@
   },
   {
    "id": 21,
-   "tip": "Slot A6: empty (hold: save)",
+   "tip": "Slot A6: load (hold: save)",
    "about": ""
   },
   {
    "id": 22,
-   "tip": "Slot A7: empty (hold: save)",
+   "tip": "Slot A7: load (hold: save)",
    "about": ""
   },
   {
@@ -36624,12 +36624,12 @@
   },
   {
    "id": 6,
-   "tip": "Slot A2: empty",
+   "tip": "Slot A2: saved",
    "about": ""
   },
   {
    "id": 7,
-   "tip": "Slot A3: empty",
+   "tip": "Slot A3: saved",
    "about": ""
   },
   {
@@ -36644,12 +36644,12 @@
   },
   {
    "id": 10,
-   "tip": "Slot A6: empty",
+   "tip": "Slot A6: saved",
    "about": ""
   },
   {
    "id": 11,
-   "tip": "Slot A7: empty",
+   "tip": "Slot A7: saved",
    "about": ""
   },
   {
@@ -36664,12 +36664,12 @@
   },
   {
    "id": 17,
-   "tip": "Slot A2: empty (hold: save)",
+   "tip": "Slot A2: load (hold: save)",
    "about": ""
   },
   {
    "id": 18,
-   "tip": "Slot A3: empty (hold: save)",
+   "tip": "Slot A3: load (hold: save)",
    "about": ""
   },
   {
@@ -36684,12 +36684,12 @@
   },
   {
    "id": 21,
-   "tip": "Slot A6: empty (hold: save)",
+   "tip": "Slot A6: load (hold: save)",
    "about": ""
   },
   {
    "id": 22,
-   "tip": "Slot A7: empty (hold: save)",
+   "tip": "Slot A7: load (hold: save)",
    "about": ""
   },
   {
@@ -39071,7 +39071,7 @@
   },
   {
    "id": 12,
-   "tip": "Twang bend: 0%",
+   "tip": "Bend: No bend",
    "about": ""
   },
   {
@@ -39111,7 +39111,7 @@
   },
   {
    "id": 23,
-   "tip": "Twang bend: none",
+   "tip": "Bend: none",
    "about": ""
   },
   {

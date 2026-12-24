@@ -92,7 +92,8 @@
     ]},
     "MEMORY": { "hue": "memory", "page": "memory", "screens": [
       ["memory", "The patch slots, by bank"],
-      ["memory-sheet", "A slot's sheet: what it holds"],
+      ["memory-map", "The map of all 64 slots, while the one loaded is in another bank"],
+      ["memory-sheet", "Another slot shown whole as its slider moves"],
       ["memory-undo", "A save over a filled slot, taken back with a press"],
       ["memory-copy", "Copy: tap a slot to pick it up, another to copy it there"]
     ]}

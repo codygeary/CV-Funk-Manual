@@ -226,6 +226,13 @@
    "file": "inst-flute.png"
   },
   {
+   "name": "inst-flute-drone",
+   "page": "flute",
+   "section": "Drone",
+   "caption": "Flute in Drone, where Release has nothing to do and its column is gray.",
+   "file": "inst-flute-drone.png"
+  },
+  {
    "name": "inst-twang",
    "page": "twang",
    "section": "Twang",
@@ -621,7 +628,7 @@
    "name": "rhythm-pulse-2",
    "page": "rhythm",
    "section": "Pulse",
-   "caption": "Pulse in channel I's half, its lane in two rows of step pills with steps 1 to 8 on the columns (the row with copper rims) and step 3 on x2, and Picus II in channel II's half.",
+   "caption": "Pulse in channel I's half, its lane in two rows of step pills with steps 1 to 8 on the columns (the row with copper rims), step 3 on x2 and step 5 an accent, and Picus II in channel II's half.",
    "file": "rhythm-pulse-2.png"
   },
   {
@@ -754,21 +761,28 @@
    "name": "memory",
    "page": "memory",
    "section": "MEMORY",
-   "caption": "MEMORY on Load, bank A, with A1 loaded and A4 saved, and the line under the cards saying that a press loads and a hold saves.",
+   "caption": "MEMORY on Load, bank A, with A1 loaded and shown whole in the picture, and each column a slot over its own slider and button.",
    "file": "memory.png"
+  },
+  {
+   "name": "memory-map",
+   "page": "memory",
+   "section": "The map",
+   "caption": "Bank C on the columns while A1 is loaded in bank A, so the picture is the map of all 64 slots.",
+   "file": "memory-map.png"
   },
   {
    "name": "memory-sheet",
    "page": "memory",
-   "section": "Load and save",
-   "caption": "The sheet for slot A1, opened by moving slider 1, with its instruments, chords, melody, rhythm and effects.",
+   "section": "Look before you load",
+   "caption": "Slot A4 shown whole after its slider moved, with its chords, melody, rhythm and effects, while A1 stays loaded.",
    "file": "memory-sheet.png"
   },
   {
    "name": "memory-sheet-rhythms",
    "page": "memory",
-   "section": "Load and save",
-   "caption": "Slot A2's sheet: channel I on Pulse as a gate wave, channel II's Penta phrase moving up each pass, and Picus II's hits with an accent, an off hit, a rest and a roll.",
+   "section": "Look before you load",
+   "caption": "Slot A2 shown whole: channel I on Pulse as a gate wave, channel II's Penta phrase moving up each pass, and Picus II's hits with an accent, an off hit, a rest and a roll.",
    "file": "memory-sheet-rhythms.png"
   },
   {
@@ -782,14 +796,14 @@
    "name": "memory-copy",
    "page": "memory",
    "section": "Copy, Move and Delete",
-   "caption": "MEMORY on Copy, ready to pick up a saved slot.",
+   "caption": "MEMORY on Copy, with A6 picked up and bank F on the columns, ready for the tap that says where the copy goes.",
    "file": "memory-copy.png"
   },
   {
    "name": "memory-default",
    "page": "memory",
    "section": "Default",
-   "caption": "MEMORY on Default, every slot's button loading Codon's fresh start.",
+   "caption": "MEMORY on Default, the columns one bar because every slot's button loads Codon's fresh start.",
    "file": "memory-default.png"
   },
   {

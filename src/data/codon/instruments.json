@@ -65,7 +65,7 @@
       {"name": "Wood", "bottom": "0%", "default": "10%", "top": "100%"},
       {"name": "Edge", "bottom": "0%", "default": "60%", "top": "100%"},
       {"name": "Bore", "bottom": "0%", "default": "30%", "top": "75%"},
-      {"name": "Release", "bottom": "2 ms", "default": "280 ms", "top": "4.0 s"},
+      {"name": "Release", "bottom": "1 ms", "default": "117 ms", "top": "1.7 s"},
       {"name": "Vibrato", "bottom": "0%", "default": "30%", "top": "100%"}
     ]
   },
@@ -80,7 +80,7 @@
       {"name": "Material", "bottom": "0%", "default": "20%", "top": "100%"},
       {"name": "Size", "bottom": "1.2 kHz", "default": "131 Hz", "top": "30 Hz"},
       {"name": "Decay", "bottom": "200 ms", "default": "3.9 s", "top": "24.0 s"},
-      {"name": "Twang bend", "bottom": "0%", "default": "0%", "top": "100%"}
+      {"name": "Bend", "bottom": "Slide 300c", "default": "No bend", "top": "Twang 300c"}
     ]
   },
   "glass": {
@@ -88,11 +88,11 @@
     "modes": ["Single", "Chord", "Octaves"],
     "sliders": [
       {"name": "Rotation", "bottom": "0.00 Hz", "default": "3.14 Hz", "top": "6.00 Hz"},
-      {"name": "Water", "bottom": "0%", "default": "85%", "top": "100%"},
+      {"name": "Water", "bottom": "0%", "default": "53%", "top": "100%"},
       {"name": "Pressure", "bottom": "x0.25", "default": "x1.00", "top": "x4.00"},
       {"name": "Damp", "bottom": "0%", "default": "10%", "top": "100%"},
       {"name": "Orbit", "bottom": "-100%", "default": "0%", "top": "100%"},
-      {"name": "Grain", "bottom": "100 Hz", "default": "1.0 kHz", "top": "4.0 kHz"},
+      {"name": "Grain", "bottom": "140 Hz", "default": "320 Hz", "top": "6.0 kHz"},
       {"name": "Sustain", "bottom": "0%", "default": "50%", "top": "100%"},
       {"name": "Axis wobble", "bottom": "0%", "default": "15%", "top": "100%"}
     ]
