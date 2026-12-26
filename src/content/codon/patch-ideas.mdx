@@ -7,35 +7,54 @@ hue: memory
 figures: []
 ---
 
-Each recipe starts from a fresh patch, which MEMORY's Default loads at any time.
+Each recipe starts from a fresh patch, which MEMORY's New patch loads at any time.
 
 ## A bass under a melody
 
 A fresh Codon already plays one: channel I's Ouros plays Notes on Picus I, and channel II's Vega, on its Bass preset, plays Penta on Picus II an octave lower.
-Press **RUN** to hear it, then move channel I's step sliders on **MELODY** to write your own line over the bass.
+Press **RUN** to hear it, then press **MELODY** until Notes is up and move channel I's step sliders to write your own line over the bass.
 
 ## Hear a progression before keeping it
 
-On **CHORD**'s Generate view, turn **Family** to one of the seven families and try its **Prog**, **Color** and **Var**.
-Press button 2 (pad) to loop the pages CODER is on with both channels holding the chords, a second time for double time and a third time to stop.
+On **CHORD**'s Presets, turn **Family** to one of the seven families and try its **Chords**, **Color** and **Version**.
+Press button 2 (pad) to loop the progression with both channels holding the chords, a second time for double time and a third time to stop.
 The Quantizer and Harmony follow whatever progression you keep, so the melodies move with it.
+
+## Chords from one melody
+
+On **QUANT**, turn channel I's **Extra notes** up to 2 or 3, and each note of its melody brings the song's chord with it.
+With channel II's **Extra notes** left off, the two channels play a tune, its chords and a bass line at once.
+Change a chord on **CHORD** while the song runs, and the notes under the melody change with it.
+
+## A song in seven
+
+On **CHORD**'s Lengths view, set the four chords to 4, 3, 4 and 3 beats, and the song runs in bars of seven.
+On **RHYTHM**, set Picus I's four stages to 4, 3, 4 and 3 **Beats**, so each stage plays over one chord.
+For a rhythm that is ready to play, press **RHYTHM** until Presets is up and turn **Family** to Seven.
 
 ## A second voice that harmonizes
 
 On **SOURCE**, set channel II's **Melody** to Harmony, and it follows channel I's notes.
-On **MELODY**, with channel II in focus, set **Line** to Arp and **Length** to 4 notes, and channel II walks the chord's tones under channel I's tune.
+On **MELODY**, with channel II selected, set **Line** to Arp and **Length** to 4 notes, and channel II walks the chord's tones under channel I's tune.
 
 ## Play Codon from a keyboard
 
 Patch a gate into **GATE I** and a pitch into **V/OCT I**, and each note you hold plays channel I over its sequence, running or not, while the sequence carries on underneath.
-With **Jacks** on **SOURCE** at To focus, the same keyboard plays whichever channel **I/II** picks.
+With **Jacks** on **SOURCE** at Selected, the same keyboard plays whichever channel **I/II** picks.
+With the song stopped, a polyphonic cable plays [whole chords](../source/#chords-from-a-keyboard).
 To play channel I from the keyboard alone, set **Jacks** to Take over before you plug the cables in, and when you pull them out, channel I goes back to what it played before.
+
+## Type a melody note by note
+
+With your keyboard in **V/OCT I** and **GATE I** and the song stopped, press **rec** on **SOURCE** and play one note after another, in any rhythm.
+Press **tie** to make a note longer and **rest** for silence, and then press **RUN**: the melody plays as channel I's loop, an eighth a step.
+Because a loop follows the chords through the Quantizer, change them on **CHORD** and the melody goes with them.
 
 ## Keep a phrase and change it
 
 With **RUN** on, press **rec** on **SOURCE**, play a phrase over channel I, and press **rec** again: the phrase plays on as channel I's loop.
 On **MELODY**, set the loop's **Length** to 1 bar and move its **Start** to pick another part of it, or press **rev** to play it backwards.
-To put its notes on a new rhythm, set channel I's **Gates** back to Picus on **SOURCE** and the loop's **Notes** to On gates, so each hit plays the loop's next note.
+To put its notes on a new rhythm, set channel I's **Rhythm** back to Picus on **SOURCE** and the loop's **Notes** to On hits, so each hit plays the loop's next note.
 
 ## Run the outside world through Codon
 
@@ -44,5 +63,7 @@ Sent to the mix, EXT runs through its own rail of effects on the Chain like a th
 
 ## A song in sections
 
-On **SONG**, set each slot's **Section** to a page of the progression and give it **Repeats** and a **Transpose**, then move CODER onto **End** to add slots or end the song.
-Each slot can also move each channel up to two octaves or rest it, so a verse and a chorus can sound different.
+Once A plays as you like it, turn CODER on **CHORD** to section B, which starts out playing all that A plays, and pick another progression for it on Presets.
+Press **MELODY** until Notes is up and move a step or two, and the song goes from A to a B that varies it, as [Sections](../sections/) describes.
+On **SONG**, give each block its **Repeats** and a **Transpose**, and move CODER onto **End** to add sections or end the song.
+Each block can also move each channel up to two octaves or rest it, so a verse and a chorus can sound different.

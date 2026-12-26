@@ -15,15 +15,15 @@ figures:
   - name: slim-env-shape
     caption: "ENV's Shape view, envelope 1 on the first four rows and envelope 2 on the last four."
   - name: slim-env-route
-    caption: "ENV's Route view, the instrument's sliders each with its envelope and how far it moves them."
+    caption: "ENV's Goes to view, the instrument's sliders each with its envelope and how far it moves them."
   - name: slim-lfo
     caption: "LFO: its depth, rate, five harmonics and drift rate, the harmonics' toggles letting them drift."
   - name: slim-lfo-route
-    caption: "LFO's Route view, each of the instrument's sliders with its modulator."
+    caption: "LFO's Goes to view, each of the instrument's sliders with its modulator."
   - name: slim-source
     caption: "SOURCE at the start: each channel on its own V/OCT and GATE jacks, its signal path running down into its instrument."
   - name: slim-source-follow
-    caption: "Channel II on Harmony and on channel I's gates, its notes folded into 2 octaves and played two clock steps behind."
+    caption: "Channel II on Harmony and on channel I's rhythm, its notes folded into 2 octaves and played two steps of the clock behind."
   - name: slim-harmony
     caption: "SOURCE's Harmony view, channel II harmonizing channel I."
   - name: slim-looper-recording
@@ -33,11 +33,11 @@ figures:
   - name: slim-mod-loop
     caption: "MOD loop with two bars of MOD, the head where the loop plays, and MOD from on Loop."
   - name: slim-quantizer
-    caption: "QUANT: the channel's Notes and Hold, and the chord's root and form."
+    caption: "QUANT: the channel's Notes and Held notes, the chord's root and type, and Extra notes."
   - name: slim-quantizer-scale-preset
     caption: "QUANT with Notes on the Minor scale, its keyboard showing the notes let through."
   - name: slim-quantizer-chord-idle
-    caption: "Both channels on their V/Oct jacks and channel I on the Minor scale: Chord form grayed, because a scale goes by the root alone."
+    caption: "Both channels on their V/Oct jacks and channel I on the Minor scale: Chord type grayed, because a scale goes by the root alone."
   - name: slim-fx-chain-with-effects
     caption: "FX's Chain, channel I through Fuzzy and then HotPot, the load at the top right."
   - name: slim-said-join
@@ -80,9 +80,9 @@ Pressing **MODEL** again steps the instrument's modes, and CODER on the page set
 
 ## ENV and LFO
 
-ENV has its Shape and Route views, with the envelopes' mode on CODER, and LFO has the LFO and its Route, as [ENV](../env/) and [LFO](../lfo/) describe.
+ENV has its Shape and Goes to views, with the envelopes' mode on CODER, and LFO has the LFO and Goes to, as [ENV](../env/) and [LFO](../lfo/) describe.
 On LFO, CODER sets the LFO's **Kind**, Free or Step Wave, as it sets ENV's mode, and on Free, holding a harmonic's row lets that harmonic drift.
-On Step Wave the stages are on the rows instead, holding a stage's row steps what the row sets (Level, Shape, Ratchet or Shift), and each stage lasts four of the clock's steps.
+On Step Wave its eight steps are on the rows instead, holding a row picks what the row sets (Level, Shape, Ratchet or Timing), and each of them lasts four steps of the clock.
 
 <Figure name="slim-env-shape" />
 
@@ -94,21 +94,23 @@ On Step Wave the stages are on the rows instead, holding a stage's row steps wha
 
 ## SOURCE
 
-SOURCE sets what plays each channel, as Codon's [SOURCE](../source/) does: channel I's **Melody**, **Gates**, **Range** and **Delay** on the first four rows, and channel II's on the last four.
+SOURCE sets what plays each channel, as Codon's [SOURCE](../source/) does: channel I's **Melody**, **Rhythm**, **Range** and **Delay** on the first four rows, and channel II's on the last four.
 A fresh Slim plays each channel from its own V/OCT and GATE jacks, and a channel follows the other only where its rows say so.
 
 | Row | Sets |
 |---|---|
 | **Melody** | what plays the channel's notes: its V/OCT jack, Harmony, the other channel's notes, or its [Loop](#the-loops) |
-| **Gates** | what plays its gates: its GATE jack, the other channel's gates, the clock at a rate from ÷4 to ×4, or its Loop |
+| **Rhythm** | what strikes them: its GATE jack, the other channel's rhythm, the clock at a rate from ÷4 to ×4, or its Loop |
 | **Range** | Off, or how many octaves the notes fold into, from 1 to 4 |
 | **Delay** | how many steps of the **CLOCK** jack late the channel plays, Off or 1 to 8, grayed and waiting while **CLOCK** is empty |
 
-So that a single sequence on V/OCT I and GATE I plays two parts, set channel II's **Melody** to Harmony and its **Gates** to channel I's.
-With the other channel's notes and gates instead, and a **Delay** on channel II, channel II plays channel I's line behind it as a canon.
+Holding the row of a channel's **Rhythm** while a jack plays it turns **vel** on or off: with it on, the gate's voltage sets [how loud each note is](../source/#loud-and-soft-notes).
 
-The picture stands each channel's signal path upright: what plays its notes and what plays its gates sit at the top, on traces running down into its instrument, and the instrument names its mode.
-A **Delay** lies across both traces as a capsule showing its steps, and while the channel's gate is open, its gates' trace and its instrument light up.
+So that a single sequence on V/OCT I and GATE I plays two parts, set channel II's **Melody** to Harmony and its **Rhythm** to channel I's.
+With the other channel's notes and rhythm instead, and a **Delay** on channel II, channel II plays channel I's line behind it as a canon.
+
+The picture stands each channel's signal path upright: what plays its notes and what plays its rhythm sit at the top, on traces running down into its instrument, and the instrument names its mode.
+A **Delay** lies across both traces as a capsule showing its steps, and while the channel's gate is open, its rhythm's trace and its instrument light up.
 
 <Figure name="slim-source" />
 
@@ -121,22 +123,22 @@ The picture shows which channel harmonizes the other, and shows Harmony idle whi
 
 ### The loops
 
-Pressing **SOURCE** twice more opens **Looper**, the loop of the channel in focus, and then **MOD loop**, the loop of the MOD jack.
+Pressing **SOURCE** twice more opens **Looper**, the selected channel's loop, and then **MOD loop**, the loop of the MOD jack.
 Each view records and plays its loop on the same rows, as [SOURCE](../source/#loops) and [MELODY](../melody/#loop) do on Codon:
 
 | Row | Sets | Held |
 |---|---|---|
 | **Take** | how long a take is: By hand, or 1, 2, 4, 8 or 16 bars | **rec** starts a take, and ends it |
 | **Take starts** | when it starts after **rec**: At once, Next bar or First note | |
-| **Start** | the step the loop plays from | **go** plays it from its start |
+| **Start** | where the loop plays from | **go** plays it from its start |
 | **Length** | how much of it plays | **pause** holds it, and lets it go on |
 | **Speed** | ¼×, ½×, 1× or 2× | **rev** plays it backwards |
-| **Notes**, on Looper | In time, or On gates, the loop's next note at each of the channel's gates | |
+| **Notes**, on Looper | In time, or On hits, the loop's next note at each hit of the channel's rhythm | |
 | **Smooth**, on MOD loop | how much the curve glides, up to half a second | |
 | **MOD from**, on MOD loop | what MOD plays: its Jack or its Loop | |
 
 So that a take needs one move, pushing CODER on either view is **rec**: push it, play, and push it again.
-As a take ends, the loop plays on without a gap: the channel's **Melody** goes to Loop, and its **Gates** too where the notes came from its GATE jack, or on MOD loop, **MOD from** goes to Loop.
+As a take ends, the loop plays on without a gap: the channel's **Melody** goes to Loop, and its **Rhythm** too where the notes came from its GATE jack, or on MOD loop, **MOD from** goes to Loop.
 With a channel already on its Loop, a new take records what you play over it, and keeps the rest.
 To clear a loop, hold **Take**'s button until the picture is empty and a message says that the loop is cleared.
 
@@ -151,11 +153,11 @@ With **CLOCK** empty, a take starts at once and its loop is as long as you playe
 
 ## QUANT
 
-Because the Slim has no progression of its own, QUANT sets the chord both channels follow (**Chord root** and **Chord form**) beside the channel's Quantizer (**Notes** and **Hold**), and then the channel's **Degree**, as Codon's QUANT and Scale set them.
-On the screen, **Chord form** names the form in full, such as Minor or Dominant 7th.
+Because the Slim has no progression of its own, QUANT sets the chord both channels follow (**Chord root** and **Chord type**) beside the channel's Quantizer (**Notes** and **Held notes**), and then the channel's [**Extra notes**](../quant/#extra-notes), the chord under each note of its melody.
+On the screen, **Chord type** names the type in full, such as Minor or Dominant 7th.
 **Notes** lists the chord's choices first (Off, Root + 5th, Triad and Chord), then the 16 scales from Major to Chromatic, each on the chord's root.
 Codon's own [QUANT](../quant/) page explains what each of these choices lets through.
-So that the page shows what shapes the notes, **Chord root** and **Chord form** gray out while nothing playing goes by them: a scale goes by the root alone, Off by neither, and a channel playing Harmony by both.
+So that the page shows what shapes the notes, **Chord root** and **Chord type** gray out while nothing playing goes by them: a scale goes by the root alone, Off by neither, and a channel playing Harmony or Extra notes by both.
 
 <Figure name="slim-quantizer" />
 
@@ -165,7 +167,7 @@ So that the page shows what shapes the notes, **Chord root** and **Chord form** 
 
 ## FX
 
-FX opens the Chain, with each stage of channel I's, channel II's and EXT's rails on a row, and CODER browses the effects.
+FX opens the Chain, with each place of channel I's, channel II's and EXT's rails on a row, and CODER browses the effects.
 When a rail comes to [share an effect](../chain/#sharing-an-effect) with another, or a channel comes to play through [Fuzzy in mono](../fuzzy/#mono), a message over the picture says so for a moment.
 Pressing **FX** again steps through each effect in use, its settings on the rows, as on [the Chain](../chain/) and each effect's page.
 On an effect's page, CODER sets the effect's mode, except that Echo runs Free until **CLOCK** is patched, because its modes need a clock.
@@ -183,9 +185,9 @@ Its bulb holds the degrees, a vermilion line at the end of its tube marks 100, a
 
 MIXER has three views: **Mix** holds each channel's level, duck, wet and filter, **EXT** sets where MOD, EXT and FM go and how much, and **View** is the visualizer.
 On Mix, a row dims while its button takes it out (**Mute**, **Dry** or **Flat**), and **Wet** dims while the channel has no effect.
-The EXT view's rows are the columns of Codon's [MOD](../mod/) page: FM's **Depth** and **Goes to**, EXT's **Level**, **Goes to** and **Wet**, and MOD's **Goes to**, **Replaces** and **Depth**.
+The EXT view's rows are the columns of Codon's [MOD](../mod/) page: FM's **Depth** and **Goes to**, EXT's **Level**, **Goes to** and **Wet**, and MOD's **Goes to**, **Instead of** and **Depth**.
 On the Slim the visualizer lives here rather than on a page of its own, with the same pictures as [VIEW](../view/).
-Its FX picture stacks the effects in use down the screen, up to four with the channel in focus first, each drawn as its own page draws it under a tab naming its channel and the effect.
+Its FX picture stacks the effects in use down the screen, up to four with the selected channel first, each drawn as its own page draws it under a tab naming its channel and the effect.
 With fewer than four effects in use, each grows taller to fill the screen.
 
 <Figure name="slim-mixer-mix" />

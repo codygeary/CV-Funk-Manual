@@ -12,8 +12,10 @@ figures:
 ---
 
 Vega recreates a classic 1970s bass-pedal synthesizer from its schematic: two sawtooth oscillators and **Snarl** into a transistor ladder filter.
-Because the ladder is costly to run four times over, Vega plays one note, the newest, as a lead or bass voice.
-With the LFO routed to any slider but **Decay**, a second ladder runs for the right side in antiphase, so Vega plays in stereo.
+Because the ladder is costly to run four times over, Vega has one filter for all its notes.
+A melody plays as a lead or bass voice, one note at a time, and the notes of a [chord](#chords) are mixed before the filter.
+A note that the next one replaces fades out under it at its own pitch, so a fast line runs together and no note is cut off.
+With the LFO on any slider but **Decay**, a second ladder runs for the right side in antiphase, so Vega plays in stereo.
 
 <Note>Vega is an independent simulation, and credit for the circuit, its presets and its voice goes to the designers of the original instrument.</Note>
 
@@ -21,7 +23,7 @@ With the LFO routed to any slider but **Decay**, a second ladder runs for the ri
 
 ## The picture
 
-The picture is the voice as it leaves the filter, locked to osc A so that it stands still, and **Beat** makes it drift slowly.
+The picture is the voice as it leaves the filter, locked to osc A, so what moves in it is osc B: it drifts very slowly with **Beat** in the middle, and faster the farther you turn it.
 
 ## Modes
 
@@ -40,12 +42,19 @@ The modes are the original's preset buttons, with **Panel** leaving every slider
 Because each preset fixes its **Decay** at the preset's own value, the presets keep their sound and no slider moves when you change mode.
 On **Panel**, **Decay** moves continuously, whereas the original's control is a switch.
 
+## Chords
+
+Vega plays a chord from [Extra notes](../quant/#extra-notes) or from a polyphonic cable, each note on its own two saws and all of them through the one filter.
+On the **Vega** and **Bass** presets, the chord sounds close to one with a filter for each note, whereas on **Panel** and **Tuba** its notes growl together.
+On **Panel**, the **Grit** slider sets how much they do.
+The filter opens with the first note held, closes with the last, and follows the melody's note up and down the keyboard.
+
 ## Sliders
 
 <SliderTable instrument="vega">
 
 - The balance of the two saws: osc A's share, the rest osc B.
-- Detunes osc B from its interval, so the two saws beat against each other, faster the farther from the middle. Its button, in place of its Mod, picks the interval on **Panel**: unison, a fourth, a fifth or an octave, pure ratios that stand still until detuned, while each preset sets its own.
+- Detunes osc B from its interval, so the two saws beat against each other, faster the farther from the middle. No analog instrument holds two oscillators exactly in tune, so with the slider at 0 osc B still wanders 0.5 to 2 cents sharp, which keeps a held note moving and gives notes in a row a slightly different weight. Its button, in place of its Mod, picks the interval on **Panel**: unison, a fourth, a fifth or an octave, each a pure ratio, while each preset sets its own.
 - How hard the saws and **EXT** drive the ladder, from clean to a growl, with the original's makeup gain after the ladder holding the level.
 - The original's filter pedal, which sets the ladder's cutoff before the contour opens it. The reading is for a C2, and the cutoff rises 0.4 octave with each octave of the note.
 - The ladder's resonance, which reaches the edge of oscillation at 8 and passes it toward the top.

@@ -15,7 +15,7 @@ figures:
 
 So that their cables leave the controls clear, all eleven jacks stand in one row along the top of the panel.
 From the left come each channel's notes (**V/OCT I**, **GATE I**, **V/OCT II** and **GATE II**), then **FM**, **EXT** and **MOD**, then **CLOCK** and **RESET**, and last the outputs **L** and **R** in their box at the right end.
-[Jacks and voltages](../jacks/) says what each one takes or sends.
+[Jacks and voltages](../jacks/) says what each one takes or sends, and at what voltages.
 
 ## The screen and CODER
 
@@ -36,16 +36,16 @@ Pushing CODER moves to the page's next setting, round to the first, and a page's
 
 Eighteen buttons stand over CODER in two pads of nine, the sound's pad on top and the sequence's under it, and each pad reads in rows of three, as the table lists them.
 The sound's pad runs from I/II, VIEW and MIXER through the modulation to the voice, and the sequence's runs from the notes through the chords and the form to RUN, CLOCK and MEMORY over CODER.
-So that a first press always lands in the same place, pressing a page's button lights it and opens the page on its main view.
-Each press after that shows the page's next view, round to the first.
+Pressing a page's button lights it and opens the page on its main view.
+Each press after that shows the page's next view, round to the first, and the dots beside the view's name show which one is up.
 
 | The sound | | The sequence | |
 |---|---|---|---|
-| **I/II** | the channel that the panel sets | **SOURCE** | what plays each channel: its melody, gates, jacks and delay, and its loop's rec |
-| **VIEW** | the visualizer | **MELODY** | Notes, Penta, Harmony, the V/Oct jack |
+| **I/II** | the channel that the panel sets | **SOURCE** | what plays each channel: its melody, rhythm, jacks and delay, and its loop's rec |
+| **VIEW** | the visualizer | **MELODY** | Notes, Penta, Orca, Harmony, the V/Oct jack |
 | **MIXER** | each channel's level, duck, wet and filter | **RHYTHM** | each channel's Picus, Pulse, the GATE jack |
 | **ENV** | the two envelopes | **QUANT** | each channel's Quantizer |
-| **LFO** | the LFO | **CHORD** | the chord progression |
+| **LFO** | the LFO | **CHORD** | the song's chords |
 | **MOD** | where MOD, EXT and FM go | **SONG** | the song's arrangement |
 | **VOICES** | each channel's instrument, mode, pitch and glide | **RUN** | start and stop the song |
 | **MODEL** | the instrument's own sliders | **CLOCK** | the tempo, and the CLOCK and RESET jacks |
@@ -53,8 +53,18 @@ Each press after that shows the page's next view, round to the first.
 
 **RUN** and **I/II** wear a copper ring because each switches a state rather than opening a page: RUN starts and stops the song, and I/II picks the channel that the panel sets and lights its lamp.
 
+## Where a page opens
+
+CHORD has [Presets](../chord-presets/), a view that writes ready-made chords, beside the views that you set by hand, and so do MELODY [on Notes](../melody/#presets) and RHYTHM [on a Picus](../rhythm/#presets).
+Because you want the one to start with and the others to go on with, what the page holds decides which of them a first press opens:
+
+- A page that is fresh, or that still plays a preset, opens on **Presets**.
+- A page that you have changed by hand, by a slider, a button or CODER on any other view, opens on the chords, the notes or the steps themselves.
+
+Picking another preset makes the page a preset's again.
+Each section of each channel goes by its own page, a new section by A's, and all of this is saved with the patch and its slots.
+
 ## Sliders and their buttons
 
 The eight sliders are the page's main settings, each with a button over it that is a step's switch, a setting's on and off, or its modulator.
-
-<Todo>Voltage ranges for each jack (a Jacks and voltages reference page).</Todo>
+The screen names the eight settings in the columns over the sliders, where a long name is shortened, such as Fb pos for Fb position, and the tooltip has the name in full.

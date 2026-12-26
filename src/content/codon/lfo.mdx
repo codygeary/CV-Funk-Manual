@@ -2,18 +2,20 @@
 title: LFO
 group: Sound
 order: 240
-summary: "Each channel's LFO, Free (a wave built from five harmonics that can drift) or Step Wave (eight shaped stages on the song's clock), and the sliders it moves."
+summary: "Each channel's LFO, Free (a wave built from five harmonics that can drift) or Step Wave (eight shaped steps on the song's clock), and the sliders it moves."
 hue: lfo
 figures:
   - name: lfo
     caption: The LFO view, its wave drawn from its harmonics.
+  - name: lfo-bars
+    caption: "Rate in bars at its slowest, one cycle in 1024 bars of the song."
   - name: lfo-2
-    caption: "The Route view: each of the instrument's sliders, its button routing the LFO there and its slider how far the LFO moves it."
+    caption: "The Goes to view: each of the instrument's sliders, its button putting the LFO on it and its slider how far the LFO moves it."
 ---
 
 Each channel has one LFO, of the kind the LFO view's mode picks: **Free** or **Step Wave**, CODER's last setting there, named **Kind**.
-Pressing **LFO** again steps between its two views: the LFO itself, Free or Step Wave, and its Route.
-While nothing is routed to a channel's LFO, its picture carries a small not routed tag: route the LFO to the instrument's sliders on the Route view, or to an effect, Penta or FM with their own buttons.
+Pressing **LFO** again steps between its two views: the LFO itself, Free or Step Wave, and Goes to.
+While a channel's LFO moves nothing, its picture carries a small tag, not in use: put the LFO on the instrument's sliders on the Goes to view, or on an effect, Penta, Orca or FM with their own buttons.
 
 ## Free
 
@@ -24,30 +26,46 @@ The LFO's wave is the sum of five harmonics, each with its own slider, so the fi
 The button over a harmonic lets it drift against the others, at a speed **Drift rate** sets from x0.25 to x4, so the wave slowly changes shape.
 Each drifting harmonic wanders up to a whole cycle out of line and back, and because every other setting of the LFO is on its sliders, CODER sets only the **Kind** on this view.
 
+### Rate in bars
+
+To move a setting so slowly that you hear a change once in several bars, press the button over **Rate**.
+The slider then sets how many of the song's bars one cycle lasts, from 1024 at the foot to 1 at the top, so up is still faster.
+So the LFO follows the song's tempo and meter, and it still runs free, because nothing in the song starts its cycle over.
+
+A slider with many settings needs the slowest rates: one of [Orca](../melody/#orca)'s Algos has 128, and from the middle of the slider at full **Depth** the LFO goes through all of them and back in a cycle.
+
+| Rate | An Algo changes at full Depth | At half Depth |
+|---|---|---|
+| **128 bars** | about every half bar | about every bar |
+| **512 bars** | about every 2 bars | about every 4 bars |
+| **1024 bars** | about every 4 bars | about every 8 bars |
+
+<Figure name="lfo-bars" />
+
 ## Step Wave
 
-Step Wave plays eight stages in turn on the song's clock, and each slider is a stage.
-The button over a stage steps what its slider sets, and the pill names it, so every stage's settings are on one screen:
+Step Wave plays eight steps in turn on the song's clock, and each slider is a step.
+The button over a step picks what its slider sets, and the pill names it, so every step's settings are on one screen:
 
-| Job | The stage's |
+| The slider sets | The step's |
 |---|---|
 | **Level** | how far it moves its sliders, either way from none at the middle |
 | **Shape** | its shape, morphing from one to the next along the slider: Hold, Rise, Fall, Pluck, Pulse, Sine, Square, Saw, Vee, Log, Bell and Plateau |
 | **Ratchet** | how many times its shape plays within it, x1 to x8 |
-| **Shift** | how early or late it starts, borrowing time from the stage before it, so the cycle keeps its length |
+| **Timing** | how early or late it starts, borrowing time from the step before it, so the cycle keeps its length |
 
-CODER sets how long each stage lasts, 1, 2, 4, 8 or 16 of the clock's steps, and a push moves it on to the **Kind**.
-Every stage plays, so a cycle is always eight stages long and a stage at no level is a rest.
-So that it stays in step with Pulse, Step Wave starts its cycle over when the song's patterns do: when RUN starts the song and at each reset.
-The stages' levels are their depth, so on Step Wave the LFO always runs at full depth, and the picture draws one cycle with a dot at the place playing.
+CODER sets how long **Each step** lasts, 1, 2, 4, 8 or 16 beats, and a push moves it on to the **Kind**.
+Every step plays, so a cycle is always eight steps long and a step at no level is a rest.
+So that it stays in step with Pulse, Step Wave starts its cycle over when the song's patterns do: when RUN or the **RESET** jack starts the song from its top.
+The steps' levels are their depth, so on Step Wave the LFO always runs at full depth, and the picture draws one cycle with a dot at the place playing.
 
-## Route
+## Goes to
 
 <Figure name="lfo-2" />
 
-The Route view has a column for each of the instrument's sliders, and the button over each routes the LFO there or takes it away, in place of an envelope routed there.
-Each slider sets how far the LFO moves the instrument's slider over it, from -100% at the foot through none at the middle to +100% at the top, so one LFO can open a filter while it closes another, the way ENV's Route sets each envelope's depth.
+The Goes to view has a column for each of the instrument's sliders, and the button over each puts the LFO on that slider or takes it off, in place of an envelope that was on it.
+Each slider sets how far the LFO moves the instrument's slider over it, from -100% at the foot through none at the middle to +100% at the top, so one LFO can open a filter while it closes another, the way ENV's Goes to view sets each envelope's depth.
 The instrument's own settings stay where they are on this view: they are MODEL's.
-These depths are the instrument's alone: an effect or Penta routed to the LFO takes it as the LFO's own view sets it.
+These depths are the instrument's alone: an effect, Penta or Orca on the LFO takes it as the LFO's own view sets it.
 
-<Note>A cable in **MOD** can take the place of the LFO, on the channels the MOD page sends it to. While it stands in for the LFO of the channel in focus, the LFO page's sliders set how much of MOD each routed slider takes, from inverted at the bottom through off in the middle to full at the top: see [MOD](../mod/).</Note>
+<Note>A cable in **MOD** can take the place of the LFO, on the channels the MOD page sends it to. While it stands in for the selected channel's LFO, the LFO page's sliders set how much of MOD each of the LFO's sliders takes, from inverted at the bottom through off in the middle to full at the top: see [MOD](../mod/).</Note>

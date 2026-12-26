@@ -2,100 +2,135 @@
 title: SONG
 group: Sequence
 order: 560
-summary: "The arrangement: the song as a timeline of sections, each slot's repeats, transpose, rate and channels, and each channel's melody and gates patterns under it."
+summary: "The arrangement: the song as a timeline of sections, each block's repeats, transpose, speed and channels, and each channel's melody and rhythm patterns under it."
 hue: song
 figures:
   - name: song
-    caption: "Slots, the song playing: B on the second of its two passes, each channel's lanes under the blocks beside its badge, and the chords of the slot under the cursor on CODER's card."
+    caption: "Blocks, the song playing: B on the second of its two rounds, each channel's lanes under the blocks beside its badge, and the chords of the block under the cursor on CODER's card."
   - name: song-2
-    caption: "Channel I's Notes Pattern, named I Notes in the info box, its cursor a ring round the lane's cell under the slot: the lane follows the song, so its first slider reads follows."
+    caption: "Channel I's Notes patterns, named I Notes in the info box, the cursor a ring round the lane's cell under the block: the lane follows the song, so its first slider reads follows."
+  - name: song-next
+    caption: "The cursor on End, whose block and CODER's card name the MEMORY slot that comes next."
 ---
 
-**SONG** sets the arrangement: the sections in the order they play, and the patterns each channel plays under them.
-Its screen is a timeline read from left to right, with a block for each slot of the song and, under it, a lane for each channel's melody and gates in use.
-Pressing **SONG** opens **Slots**, and pressing it again steps through a **Pattern** for each lane in use and then back to Slots.
-The info box names each Pattern by its lane, such as II Picus.
+**SONG** sets the arrangement: the [sections](../sections/) in the order they play, and the patterns each channel plays under them.
+Its screen is a timeline read from left to right: a row of blocks, each a section with its repeats, and under it a lane for each channel's melody and rhythm in use.
+Pressing **SONG** opens **Blocks**, and pressing it again steps through the [patterns](#patterns) of each lane in use and then back to Blocks.
+The info box names each of those views by its lane, such as II Picus.
 
 ## The timeline
 
-The top row, **Chords**, has a block for each slot of the song, up to 64 of them.
-Because each block is one of CHORD's pages, the row is drawn in CHORD's color.
+The top row, **Chords**, holds the song's blocks, up to 64 of them, and because each stands for a section's four chords, the row is drawn in CHORD's color.
 A block reads as the letter of its section and its repeats, such as D x4.
-A block is as wide as one pass of its section: a section of 16 steps is as wide as one of CHORD's cards, a section twice as long is twice as wide, and the repeats never widen it.
+A block is as wide as one round of its section: a section of 16 beats is as wide as one of CHORD's cards, a section twice as long is twice as wide, and the repeats never widen it.
 So that you can count a section's chords and see why its block is as wide as it is, its chords show in two shades by turns, each as wide as it plays.
-The block playing is lit, and the counter along a block's foot has a segment for each repeat: the passes played fill, and the one playing fills as it plays.
-A slot whose section has no chords is drawn hollow, because the song passes it by.
+The block playing is lit, and the counter along a block's foot has a segment for each repeat: the rounds played are full, and the one playing fills as it plays.
+A block whose section has all its chords off is drawn hollow, because the song passes it by.
 
-**End** follows the last slot and says what the song does when it gets there: it loops back to a slot, holds the last, or stops.
-Slots past End stay on the timeline, dimmed, and come back when End moves past them again.
+**End** follows the last block and says what the song does when it gets there: it loops back to a block, holds the last, or stops.
+Blocks past End stay on the timeline, dimmed, and come back when End moves past them again.
 
-On every view, CODER moves a cursor along the song, slot by slot and then onto End, and the timeline slides to keep the cursor in view.
-Pushing CODER jumps to End, and pushing it again goes back to the slot you left.
-CODER's card shows the chords of the slot under the cursor, two to a row in the order they play, with the chord playing lit while that slot plays.
+On every view, CODER moves a cursor along the song, block by block and then onto End, and the timeline slides to keep the cursor in view.
+The section of the block under the cursor is then [in hand](../sections/#one-section-in-hand) on CHORD, MELODY and RHYTHM, and SONG opens on a block that plays the section you were working on.
+Loading another of MEMORY's slots brings the cursor to the start of its song.
+Pushing CODER jumps to End, and pushing it again goes back to the block you left.
+CODER's card shows the chords of the block under the cursor, two to a row in the order they play, with the chord playing lit while that block plays.
 
 <Figure name="song" />
 
-## Slots
+## Blocks
 
-On Slots, the cursor is a box round the slot's block, and the columns set that slot, each button giving its column a second job:
+On Blocks, the cursor is a box round a block, and the columns set that block, each button giving its column a second job:
 
 | Column | Sets | Its button |
 |---|---|---|
-| **Section** | the section the slot plays, one of CHORD's pages | loops the slot |
-| **Repeats** | how many times the slot plays, x1 to x8, or at its foot End: the song ends at this slot | a fill on the slot's last repeat, its light orange, then on every repeat, its light white, then off |
-| **Transpose** | the slot's transpose | |
-| **Rate** | the slot's clock, at half, the same or twice the speed | |
-| **Ch I** and **Ch II** | each channel's octave in the slot, up to two either way | the channel plays or rests in the slot |
-| **Cut** | Cut, Copy or Delete | takes the slot out to the clip, copies it, or deletes it after asking for a second press |
-| **Paste** | | puts the clip in at the cursor |
+| **Section** | the section the block plays, A to P | loops the block |
+| **Repeats** | how many times the block plays, x1 to x8, or at its foot End: the song ends at this block | |
+| **Transpose** | how far the block's chords and melodies are moved | |
+| **Speed** | how fast the block plays: at half, the same or twice the song's tempo | |
+| **Ch I** and **Ch II** | each channel's octave in the block, up to two either way | the channel plays or rests in the block |
+| **Copy** or **Delete** | which of the two its button does | on Copy, copies the block and then reads cancel, so that another press lets go of the copy, and on Delete, asks first and deletes the block on a second press |
+| **Paste** | | puts the copied block in at the cursor |
 
-A fill plays over the last chord of the slot's section: Picus plays twice its hits, and each step of Pulse that is on plays twice.
-While a channel rests in the slot playing, its half of MODEL, ENV, MELODY and RHYTHM is veiled with RESTS and in this SONG slot, as a muted channel's is with MUTED.
+To move a block, copy it, paste it where it goes, and then delete the first one.
+With the cursor on End, **Paste** puts the copied block at the end of the song.
+
+While a channel rests in the block playing, its half of MODEL, ENV, MELODY and RHYTHM is veiled and reads "RESTS in this song block", as a muted channel's reads MUTED.
 
 With the cursor on End, the columns set the song's end instead.
-Moving **New slot** adds a slot on that section, so that you can write the song by typing its sections in at End.
-Raising **Repeats** brings back the slots kept past End, **At the end** picks Loop, Hold the last or Stop, and **Loop to** picks the slot that Loop goes back to.
+Moving **Add section** adds a block with that section, so that you can write the song by typing its sections in at End.
+A new section that you type in plays as A does until you change it.
+Raising **Repeats** brings back the blocks kept past End, and **At end** picks what the song does there:
 
-## The patterns
+| At end | The song |
+|---|---|
+| **Loop** (the default) | goes back to the block that **Loop to** names |
+| **Hold the last** | stays on its last block |
+| **Stop** | stops |
+| **Next memory** | goes on to the song in [MEMORY](../memory/)'s next slot |
 
-Under the song, each channel has up to two lanes, grouped beside a badge in the channel's color: its melody, on Notes or Penta, and its gates, on Picus or Pulse, each named for what plays it.
-A channel that plays the other channel's notes or gates, a jack or Harmony has no lane for that part.
+### From song to song
+
+So that a piece can go through several songs, or change its sound with its chords, **Next memory** plays the slots of a MEMORY bank one after another.
+The next slot is the next saved one in the bank, past the empty ones, and after the last comes the first again.
+It comes in on the beat, on an outside clock too, and its song starts at its first block with every pattern and loop from the top.
+End's block names the slot to come, such as **→ A2**.
+
+<Figure name="song-next" />
+
+To build such a piece, set **At end** to Next memory in each patch before you save it, because every slot keeps an end of its own.
+The piece stops at the slot whose song ends on Stop, and stays at one that ends on Loop or Hold the last.
+A slot that you [cue on MEMORY](../memory/#load-and-save) still comes in first, in place of the next section.
+
+Because going on loads another slot, which would drop any changes you haven't saved, an edited slot goes round from its top until you save it.
+A note on the screen says so the first time round, such as **A1 edited: loops until saved**.
+End's block then reads **edited**, and with the cursor on End, CODER's card reads **Save to go on** over the slot to come.
+Once you save the slot, the piece goes on when its song next ends.
+A patch that is in no slot, or in the only saved slot of its bank, goes round from its top.
+A Rack patch remembers which slot it was in when you saved it, so opened again it goes on from that slot.
+
+## The lanes
+
+Under the song, each channel has up to two lanes, grouped beside a badge in the channel's color: its melody, on Notes, Penta or Orca, and its rhythm, on Picus or Pulse, each named for what plays it.
+Orca's rhythm goes with its melody, so it has one lane for both.
+A channel that plays the other channel's notes or rhythm, a jack or Harmony has no lane for that part.
 With all four lanes in use, the song's blocks grow shorter to make room for them.
-Because each channel's lanes are its own patterns, the two channels can play different pages in different orders.
+Because each channel's lanes are its own patterns, the two channels can play different patterns in different orders.
 A channel keeps its patterns when it moves from Notes to Penta or from Picus to Pulse.
-Each lane shows what its channel plays during a block's pass, a page a cell as long as it plays on the blocks' scale, with the page playing lit and each round of the pattern in its own tone.
-Under the slot playing, the lanes show the pass playing, under the slots behind it what each played, and under the slots ahead what comes next, so the lanes stay true as the patterns go round the song's loops.
+Each lane shows what its channel plays during one round of a block: a cell for each pattern, as long as it plays on the blocks' scale, with the one playing lit and each time through the order in its own tone.
+Under the block playing, the lanes show the round playing, under the blocks behind it what each played, and under the blocks ahead what comes next, so the lanes stay true as the patterns go round the song's loops.
 
-So that a pattern longer than a section plays whole, and so that a song can grow over its passes, the patterns run straight through the song, across its sections and round its loops.
-They start over from their first page and step only when RUN starts the song or a reset arrives, from the **RESET** jack or **Restart**'s button on CLOCK.
-So a one-section song with Evolve on Penta, or with patterns of other lengths than the section, keeps developing from pass to pass instead of repeating.
-A pattern that follows the song plays, for each section, the page with that section's letter, and starts the page over at each section.
-A section whose page has nothing on it, or a section past H, plays page A instead, and the lane shows under each slot the page it plays.
-The rule is the same for every pattern on both channels, Pulse included, and Penta plays the page its channel's Melody lane plays.
-Notes steps on its channel's gates, so a Notes lane is drawn at one of its steps a clock step.
+So that a pattern longer than a section plays whole, and so that a song can grow over its rounds, the patterns run straight through the song, across its sections and round its loops.
+They start over from their first step only when a song starts from its top: when you press RUN, when a reset arrives from the **RESET** jack or **Restart**'s button on CLOCK, and when another of MEMORY's slots comes in.
+So a one-section song with Evolve on Penta or Orca, or with patterns of other lengths than the section, keeps developing from round to round instead of repeating.
+A lane that follows the song plays each section's own pattern, and starts it over at each section.
+A section that has none of its own plays A's, so the lane shows under each block the letter of the pattern it plays.
+The rule is the same for every pattern on both channels, Pulse included, and Penta and Orca play the pattern their channel's melody lane plays.
+Notes steps on its channel's rhythm, so a Notes lane is drawn at one of its steps a beat.
 
-## Pattern
+## Patterns
 
-Each Pattern is drawn as Slots is, with the lane's name lit.
-Its cursor is a ring outside its lane's cell under the slot, or round the lane's end in End's column, so the ring shows on a lit cell as well as a dark one.
+Each lane's view is drawn as Blocks is, with the lane's name lit.
+Its cursor is a ring outside its lane's cell under the block, or round the lane's end in End's column, so the ring shows on a lit cell as well as a dark one.
 
 <Figure name="song-2" />
 
-The eight sliders are the lane's order, from the 1st page on the left to the 8th, each slider picking a page from A to H.
-The slider after the last page reads End, and raising it adds a page to the order.
+The eight sliders are the lane's order, from the 1st pattern on the left to the 8th, each slider picking one from A to P.
+While a lane has an order of its own, CODER's card on MELODY or RHYTHM reads **Pattern** in place of **Section** for that channel.
+The slider after the last pattern reads End, and raising it adds a pattern to the order.
 Pulling a slider to its foot ends the order there, and pulling the first one to its foot makes the lane follow the song.
-Each slider's button steps that page's repeats: x1, x2, x4.
-Every order loops round, and in a fresh patch all four patterns follow the song until you give them orders of their own.
+Each slider's button steps that pattern's repeats: x1, x2, x4.
+Every order loops round, and in a fresh patch all four lanes follow the song until you give them orders of their own.
 
 ## Looping a section
 
-So that you can hear a page while you work on it, holding **MELODY**, **RHYTHM** or **CHORD** for a moment loops the page you are editing there, with its whole section.
-On Slots, the button on **Section** loops the slot under the cursor in the same way.
-So that the loop stays in time, it starts at the end of the pass playing: the song then holds that page's section, and the sequencer you are editing plays its page.
+So that you can hear a section while you work on it, holding **MELODY**, **RHYTHM** or **CHORD** for a moment loops the section in hand.
+On Blocks, the button on **Section** loops the block under the cursor in the same way.
+So that the loop stays in time, it starts at the end of the round playing: the song then holds that section.
 A sequencer on its own order keeps to that order.
-Picking another page to edit moves the loop to it at the end of the pass.
+Turning CODER to another section moves the loop to it at the end of the round.
 
-While the section loops, the page's pill in the info box reads LOOP and the page's letter, the info box is framed in gold, and **RUN**'s light breathes.
-Pressing any page's button lets the loop go, and the song carries on from the looped section once its pass ends.
+While the section loops, a pill in the info box reads LOOP and the section's letter, the info box is framed in gold, and **RUN**'s light breathes.
+Pressing any page's button lets the loop go, and the song carries on from the looped section once its round ends.
 On the page that loops, that press does nothing else, so its view stays as it was.
 Held while the song is stopped, **MELODY**, **RHYTHM** or **CHORD** starts the song on that section at once, and letting the loop go stops it again.

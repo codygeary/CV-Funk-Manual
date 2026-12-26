@@ -4,9 +4,37 @@
   {
    "name": "start",
    "page": "quick-start",
-   "section": "1. Patch the outputs",
+   "section": "1. Hear it",
    "caption": "A fresh Codon on VOICES, each channel's instrument over its last notes.",
    "file": "start.png"
+  },
+  {
+   "name": "quick-chords",
+   "page": "quick-start",
+   "section": "2. Pick the chords",
+   "caption": "CHORD after step 2: the Diatonic family's Pop Anthem, its four chords under A.",
+   "file": "quick-chords.png"
+  },
+  {
+   "name": "quick-melody",
+   "page": "quick-start",
+   "section": "3. Pick a melody",
+   "caption": "MELODY after step 3: a broken arpeggio, fitted to the chord that plays.",
+   "file": "quick-melody.png"
+  },
+  {
+   "name": "quick-rhythm",
+   "page": "quick-start",
+   "section": "5. Let the bass answer",
+   "caption": "RHYTHM after step 5: channel II, outlined, answers the hits of channel I.",
+   "file": "quick-rhythm.png"
+  },
+  {
+   "name": "quick-song",
+   "page": "quick-start",
+   "section": "7. Add a second section",
+   "caption": "SONG after step 7: A, then B, and round again from block 1.",
+   "file": "quick-song.png"
   },
   {
    "name": "voices",
@@ -32,8 +60,8 @@
   {
    "name": "melody-both-seqs",
    "page": "two-channels",
-   "section": "The channel in focus",
-   "caption": "MELODY with channel I on Notes and channel II on Penta, channel II in focus, bright and outlined.",
+   "section": "The selected channel",
+   "caption": "MELODY with channel I on Notes and channel II on Penta, channel II selected, bright and outlined.",
    "file": "melody-both-seqs.png"
   },
   {
@@ -49,6 +77,13 @@
    "section": "VOICES",
    "caption": "Channel I's Notes over 3 octaves, and channel II on Harmony with its Range Off, its notes as they come.",
    "file": "voices-range.png"
+  },
+  {
+   "name": "voices-chords",
+   "page": "voices",
+   "section": "VOICES",
+   "caption": "Chords from QUANT's Extra notes, three under channel I's melody and two under channel II's.",
+   "file": "voices-chords.png"
   },
   {
    "name": "model",
@@ -74,8 +109,8 @@
   {
    "name": "env-2",
    "page": "env",
-   "section": "Route",
-   "caption": "ENV's Route view, each of the instrument's sliders with the envelope that moves it and how far.",
+   "section": "Goes to",
+   "caption": "ENV's Goes to view, each of the instrument's sliders with the envelope that moves it and how far.",
    "file": "env-2.png"
   },
   {
@@ -86,10 +121,17 @@
    "file": "lfo.png"
   },
   {
+   "name": "lfo-bars",
+   "page": "lfo",
+   "section": "Free",
+   "caption": "Rate in bars at its slowest, one cycle in 1024 bars of the song.",
+   "file": "lfo-bars.png"
+  },
+  {
    "name": "lfo-2",
    "page": "lfo",
-   "section": "Route",
-   "caption": "The Route view: each of the instrument's sliders, its button routing the LFO there and its slider how far the LFO moves it.",
+   "section": "Goes to",
+   "caption": "The Goes to view: each of the instrument's sliders, its button putting the LFO on it and its slider how far the LFO moves it.",
    "file": "lfo-2.png"
   },
   {
@@ -264,14 +306,21 @@
    "name": "fx-chain-lanes",
    "page": "chain",
    "section": "The Chain",
-   "caption": "The Chain, with Fuzzy and Echo on channel I, Tatami and HotPot on II, and Haze on EXT, the third stage of I skipped.",
+   "caption": "The Chain, with Fuzzy and Echo on channel I, Tatami and HotPot on II, and Haze on EXT, the third effect of I skipped.",
    "file": "fx-chain-lanes.png"
+  },
+  {
+   "name": "fx-chain-pick-4",
+   "page": "chain",
+   "section": "An effect's own page",
+   "caption": "EXT's Haze selected: its column is outlined, its effect ringed on the map, and CODER's card names it.",
+   "file": "fx-chain-pick-4.png"
   },
   {
    "name": "fx-chain-merged",
    "page": "chain",
    "section": "Sharing an effect",
-   "caption": "Channel II merged onto channel I's rail at Fuzzy, so its later stages read \"on I\".",
+   "caption": "Channel II joined to channel I's rail at Fuzzy, so its later places read \"on I\".",
    "file": "fx-chain-merged.png"
   },
   {
@@ -492,10 +541,17 @@
    "file": "source-cable-waits.png"
   },
   {
+   "name": "source-orca",
+   "page": "source",
+   "section": "The columns",
+   "caption": "Channel I on Orca, one source for its notes and its rhythm.",
+   "file": "source-orca.png"
+  },
+  {
    "name": "source-delay",
    "page": "source",
    "section": "Delay",
-   "caption": "Channel II on Notes, two steps behind: Delay's capsule holds the notes waiting to play.",
+   "caption": "Channel II on Notes, two beats behind: Delay's capsule holds the notes waiting to play.",
    "file": "source-delay.png"
   },
   {
@@ -506,6 +562,13 @@
    "file": "source-punched-in.png"
   },
   {
+   "name": "source-vel",
+   "page": "source",
+   "section": "Punch-in",
+   "caption": "Channel I played by its V/OCT and GATE jacks with vel on, so the gate's voltage sets how loud each note is.",
+   "file": "source-vel.png"
+  },
+  {
    "name": "source-recording",
    "page": "source",
    "section": "Loops",
@@ -513,11 +576,46 @@
    "file": "source-recording.png"
   },
   {
+   "name": "source-typing",
+   "page": "source",
+   "section": "Loops",
+   "caption": "Channel I's loop typed with the song stopped, an eighth a step: seven steps of the bar are in, and the red step is the one the next note fills.",
+   "file": "source-typing.png"
+  },
+  {
+   "name": "source-typing-over",
+   "page": "source",
+   "section": "Loops",
+   "caption": "One wrong note put right in a finished loop: the notes that stay are gray, and the new one is copper.",
+   "file": "source-typing-over.png"
+  },
+  {
    "name": "source-loop",
    "page": "source",
    "section": "Loops",
-   "caption": "The take closed: channel I's Melody and Gates are on Loop, because its notes came from the jacks.",
+   "caption": "The take closed: channel I's Melody and Rhythm are on Loop, because its notes came from the jacks.",
    "file": "source-loop.png"
+  },
+  {
+   "name": "chord-section-new",
+   "page": "sections",
+   "section": "Making a second section",
+   "caption": "CHORD on section B before anything is changed there: CODER's card reads B, new, a note says that it starts as A, and B's card in the row holds A's chords.",
+   "file": "chord-section-new.png"
+  },
+  {
+   "name": "melody-section",
+   "page": "sections",
+   "section": "What is a section's own",
+   "caption": "MELODY on section B after two of channel I's steps were moved: the other six stayed as they were on A, and channel II's half still reads A's notes.",
+   "file": "melody-section.png"
+  },
+  {
+   "name": "song-sections",
+   "page": "sections",
+   "section": "In the song",
+   "caption": "SONG with three sections, each lane showing whose melody and rhythm plays under them: C, a copy of B, has its own chords and channel I's notes, and the rest is A's.",
+   "file": "song-sections.png"
   },
   {
    "name": "melody-rest",
@@ -530,29 +628,50 @@
    "name": "melody-short",
    "page": "melody",
    "section": "Notes",
-   "caption": "A page of five steps, step 2 muted and keeping its outline, steps 6 to 8 off, dimmed, blank and reading a dash.",
+   "caption": "A pattern of five steps, step 2 muted and keeping its outline, steps 6 to 8 off, dimmed, blank and reading a dash.",
    "file": "melody-short.png"
-  },
-  {
-   "name": "melody-slide",
-   "page": "melody",
-   "section": "Slide and Ratchet",
-   "caption": "The Slide view, with step 3 sliding 60% of its length and step 7 30%.",
-   "file": "melody-slide.png"
   },
   {
    "name": "melody-ratchet",
    "page": "melody",
-   "section": "Slide and Ratchet",
+   "section": "Ratchet and Slide",
    "caption": "The Ratchet view, with step 4 played three times and step 8 twice.",
    "file": "melody-ratchet.png"
+  },
+  {
+   "name": "melody-slide",
+   "page": "melody",
+   "section": "Ratchet and Slide",
+   "caption": "The Slide view, with step 3 sliding 60% of its length and step 7 30%.",
+   "file": "melody-slide.png"
+  },
+  {
+   "name": "melody-presets",
+   "page": "melody",
+   "section": "Presets",
+   "caption": "Presets with the tune Broken from the Arps family on channel I, its second half the first played backwards.",
+   "file": "melody-presets.png"
   },
   {
    "name": "melody-interval",
    "page": "melody",
    "section": "Penta",
-   "caption": "Penta's phrase about its middle, G#3, which the shift has walked four semitones under Bias, with the copper trace showing what plays.",
+   "caption": "Penta's phrase about its middle, Ab3, which the shift has walked four semitones under Center, with the copper trace showing what plays.",
    "file": "melody-interval.png"
+  },
+  {
+   "name": "melody-orca",
+   "page": "melody",
+   "section": "Orca",
+   "caption": "Channel I on Orca with Algo Y in hand: the line says how many notes the loop has and how far they reach, over a row for each voice with its melody and the note it plays.",
+   "file": "melody-orca.png"
+  },
+  {
+   "name": "melody-orca-evolve",
+   "page": "melody",
+   "section": "Orca",
+   "caption": "Evolve at 16% after a few rounds, with the notes that chance has changed in green.",
+   "file": "melody-orca-evolve.png"
   },
   {
    "name": "melody-ch2",
@@ -565,7 +684,7 @@
    "name": "melody-ch2-jack",
    "page": "melody",
    "section": "V/Oct In",
-   "caption": "V/Oct In, the note on the jack and the note it plays.",
+   "caption": "V/Oct In on channel II with no cable in its jack, where a patched one shows the note on the jack and the note it plays.",
    "file": "melody-ch2-jack.png"
   },
   {
@@ -590,39 +709,67 @@
    "file": "quant.png"
   },
   {
+   "name": "quant-extra",
+   "page": "quant",
+   "section": "Extra notes",
+   "caption": "Extra notes on 3 for channel I and 2 for channel II over a Cmaj7: channel I's keyboard lights all four notes it plays.",
+   "file": "quant-extra.png"
+  },
+  {
    "name": "quant-2",
    "page": "quant",
    "section": "Scale",
-   "caption": "The Scale view, Scale I and Scale II side by side on their keyboards, the buttons' keys and save over the columns, and each scale's Preset, Recall, Save to and Root under it.",
+   "caption": "The Scale view, Scale I and Scale II side by side on their keyboards, the buttons' keys and save over the columns, and each scale's Preset, Load, Save to and Root under it.",
    "file": "quant-2.png"
   },
   {
-   "name": "rhythm",
+   "name": "rhythm-score",
    "page": "rhythm",
    "section": "Picus I and Picus II",
-   "caption": "Both channels' rhythms, channel I's Picus I in focus and channel II's Picus II beside it.",
-   "file": "rhythm.png"
+   "caption": "Picus I selected, playing the second hit of its triplet, with accents on steps 1 and 5, and step 4 off, so the hit before it lasts the whole beat. Channel II's Picus II plays four plain quarters beside it.",
+   "file": "rhythm-score.png"
   },
   {
-   "name": "feel-late",
+   "name": "rhythm-round",
    "page": "rhythm",
-   "section": "Feel",
-   "caption": "Picus I's Feel on Late, its pod across the sliders, three peas right of their steps' times and step 6 off.",
-   "file": "feel-late.png"
+   "section": "Picus I and Picus II",
+   "caption": "A pattern of five steps over a round of eight hits: ↺ on button 6 starts it over, so its accents fall on the first, fourth and sixth hits.",
+   "file": "rhythm-round.png"
   },
   {
-   "name": "feel-vel",
+   "name": "rhythm-moves",
    "page": "rhythm",
-   "section": "Feel",
-   "caption": "Picus I's Feel on Vel, each pea as large as its step's velocity.",
-   "file": "feel-vel.png"
+   "section": "Picus I and Picus II",
+   "caption": "The same pattern with Melody moves on Accents: the notes keep one height until the next accent, so each new note of the melody starts there.",
+   "file": "rhythm-moves.png"
   },
   {
-   "name": "rhythm-ch2-feel",
+   "name": "feel-prob",
    "page": "rhythm",
-   "section": "Feel",
-   "caption": "Picus II's own Feel on Vel, channel II in focus beside channel I's Picus I.",
-   "file": "rhythm-ch2-feel.png"
+   "section": "Chance",
+   "caption": "Picus I's Chance, a pea over each step filled as far as its chance, with step 3 at 50%, step 5 at 0%, step 7 at 75% and step 6 off.",
+   "file": "feel-prob.png"
+  },
+  {
+   "name": "rhythm-presets",
+   "page": "rhythm",
+   "section": "Presets",
+   "caption": "Presets with the Tresillo family on three hits, the first an accent, each hit ringing on to the next.",
+   "file": "rhythm-presets.png"
+  },
+  {
+   "name": "rhythm-presets-answer",
+   "page": "rhythm",
+   "section": "Presets",
+   "caption": "Channel II on Answers I with two hits, which fall where channel I's tresillo leaves room.",
+   "file": "rhythm-presets-answer.png"
+  },
+  {
+   "name": "rhythm-presets-copy",
+   "page": "rhythm",
+   "section": "Presets",
+   "caption": "Channel I's rhythm on A copied and waiting: CODER picks where it goes, here section B, button 7 lets go of it and button 8 pastes it.",
+   "file": "rhythm-presets-copy.png"
   },
   {
    "name": "rhythm-pulse-2",
@@ -639,10 +786,24 @@
    "file": "rhythm-pulse.png"
   },
   {
+   "name": "rhythm-pulse-triplets",
+   "page": "rhythm",
+   "section": "Pulse",
+   "caption": "Pulse on 1/8T, a hit on each beat and one on its third triplet, every fourth column blank.",
+   "file": "rhythm-pulse-triplets.png"
+  },
+  {
+   "name": "rhythm-orca",
+   "page": "rhythm",
+   "section": "Orca",
+   "caption": "Orca's rhythm, a row for each voice, with voices 1 to 3 short and voice 4 held from each note to its next.",
+   "file": "rhythm-orca.png"
+  },
+  {
    "name": "rhythm-loop-2",
    "page": "rhythm",
    "section": "Loop",
-   "caption": "Both channels' gates on Loop, channel I's in focus, the head on the gate playing now.",
+   "caption": "Both channels' rhythms on Loop, channel I selected, the head on the note playing now.",
    "file": "rhythm-loop-2.png"
   },
   {
@@ -653,11 +814,32 @@
    "file": "clock.png"
   },
   {
-   "name": "clock-followed",
+   "name": "clock-in-7",
+   "page": "clock",
+   "section": "RUN and CLOCK",
+   "caption": "CLOCK while the song plays bars of seven, on the fifth beat.",
+   "file": "clock-in-7.png"
+  },
+  {
+   "name": "clock-late",
+   "page": "clock",
+   "section": "Late",
+   "caption": "Late with Swing at 67%, a shuffle: each & sounds right of its line, and the & of beat 2 is playing.",
+   "file": "clock-late.png"
+  },
+  {
+   "name": "clock-late-16",
+   "page": "clock",
+   "section": "Late",
+   "caption": "Late on sixteenths with each place set by hand, so Swing reads mixed.",
+   "file": "clock-late-16.png"
+  },
+  {
+   "name": "clock-box",
    "page": "clock",
    "section": "Following a clock",
-   "caption": "A clock on the CLOCK jack at 97 BPM: the Tempo column is dimmed and keeps Codon's own 120 BPM.",
-   "file": "clock-followed.png"
+   "caption": "A drum box on the CLOCK jack at 97 BPM: Auto has found its 24 pulses a beat, and the Tempo column is dimmed and keeps Codon's own 120 BPM.",
+   "file": "clock-box.png"
   },
   {
    "name": "clock-waits",
@@ -669,93 +851,121 @@
   {
    "name": "chord-states",
    "page": "chord",
-   "section": "Progression",
-   "caption": "The Progression view, the second chord skipped and the third long.",
+   "section": "Chords",
+   "caption": "The Chords view, the second chord skipped and the third long.",
    "file": "chord-states.png"
   },
   {
    "name": "chord-progression-pages",
    "page": "chord",
-   "section": "Progression",
-   "caption": "Page I, the start of a Lydian progression, named with its numerals and its feel.",
+   "section": "Chords",
+   "caption": "Section H on Chords, a Dorian vamp from Presets, open here to change chord by chord.",
    "file": "chord-progression-pages.png"
   },
   {
    "name": "chord",
    "page": "chord",
-   "section": "Generate",
-   "caption": "Generate on Manual, where the family writes nothing and the chords are set by hand.",
+   "section": "Presets",
+   "caption": "Presets on Manual, where the family writes nothing and the chords are set by hand.",
    "file": "chord.png"
   },
   {
+   "name": "chord-lengths",
+   "page": "chord",
+   "section": "Lengths",
+   "caption": "Lengths with chords of 4, 3, 4 and 3 beats, which make two bars of seven.",
+   "file": "chord-lengths.png"
+  },
+  {
+   "name": "chord-lengths-fours",
+   "page": "chord",
+   "section": "Lengths",
+   "caption": "Chords of 3, 3 and 2 beats, which stay in bars of four, and the last chord skipped, its beats struck out.",
+   "file": "chord-lengths-fours.png"
+  },
+  {
+   "name": "chord-lengths-playing",
+   "page": "chord",
+   "section": "Lengths",
+   "caption": "Four chords of 7 beats each while the song plays, on the third beat of the second bar.",
+   "file": "chord-lengths-playing.png"
+  },
+  {
    "name": "chord-generate-pages",
-   "page": "generate",
-   "section": "Generate",
-   "caption": "Generate on Jazz, pages A to G written, page B in hand.",
+   "page": "chord-presets",
+   "section": "CHORD's Presets",
+   "caption": "Presets with sections A to G written, B in hand on a progression from the Diatonic family, and a 12-bar blues over E to G.",
    "file": "chord-generate-pages.png"
   },
   {
    "name": "chord-generate-var6",
-   "page": "generate",
-   "section": "Variation",
-   "caption": "Lydian Glow on page I with Tritone turnaround: its last chord a half step above the first.",
+   "page": "chord-presets",
+   "section": "Version",
+   "caption": "Dorian Vamp on section H with Tritone turnaround: its last chord a half step above the first.",
    "file": "chord-generate-var6.png"
   },
   {
    "name": "chord-generate-var7",
-   "page": "generate",
-   "section": "Variation",
+   "page": "chord-presets",
+   "section": "Version",
    "caption": "The same with Approach the end: the next to last chord leading into the last.",
    "file": "chord-generate-var7.png"
   },
   {
    "name": "chord-generate-var9",
-   "page": "generate",
-   "section": "Variation",
-   "caption": "The same with Borrow bVII / V: the chord borrowed from the parallel minor.",
+   "page": "chord-presets",
+   "section": "Version",
+   "caption": "The same with Borrow bVII / V: its third chord turned into the harmonic minor's major V.",
    "file": "chord-generate-var9.png"
   },
   {
    "name": "chord-generate-loop",
-   "page": "generate",
+   "page": "chord-presets",
    "section": "Hearing a progression",
-   "caption": "A loop on the block E to G, the message saying a second press plays it in double time.",
+   "caption": "The arp loop on sections E to G, its button lit.",
    "file": "chord-generate-loop.png"
   },
   {
    "name": "chord-generate-loop-double",
-   "page": "generate",
+   "page": "chord-presets",
    "section": "Hearing a progression",
    "caption": "The same loop in double time, its button white.",
    "file": "chord-generate-loop-double.png"
   },
   {
    "name": "chord-generate-clip",
-   "page": "generate",
-   "section": "Moving pages",
-   "caption": "A cut page held, the band showing it faded where PASTE will put it.",
+   "page": "chord-presets",
+   "section": "Copying and deleting sections",
+   "caption": "Section B copied and waiting, the band showing it faded where the paste will put it and button 7 reading cancel.",
    "file": "chord-generate-clip.png"
   },
   {
    "name": "chord-generate-delete",
-   "page": "generate",
-   "section": "Moving pages",
-   "caption": "Delete on CUT's slider, page A marked red and asking for a second press.",
+   "page": "chord-presets",
+   "section": "Copying and deleting sections",
+   "caption": "Delete on slider 7, section A marked red and asking for a second press.",
    "file": "chord-generate-delete.png"
   },
   {
    "name": "song",
    "page": "song",
    "section": "The timeline",
-   "caption": "Slots, the song playing: B on the second of its two passes, each channel's lanes under the blocks beside its badge, and the chords of the slot under the cursor on CODER's card.",
+   "caption": "Blocks, the song playing: B on the second of its two rounds, each channel's lanes under the blocks beside its badge, and the chords of the block under the cursor on CODER's card.",
    "file": "song.png"
   },
   {
    "name": "song-2",
    "page": "song",
-   "section": "Pattern",
-   "caption": "Channel I's Notes Pattern, named I Notes in the info box, its cursor a ring round the lane's cell under the slot: the lane follows the song, so its first slider reads follows.",
+   "section": "Patterns",
+   "caption": "Channel I's Notes patterns, named I Notes in the info box, the cursor a ring round the lane's cell under the block: the lane follows the song, so its first slider reads follows.",
    "file": "song-2.png"
+  },
+  {
+   "name": "song-next",
+   "page": "song",
+   "section": "Blocks",
+   "caption": "The cursor on End, whose block and CODER's card name the MEMORY slot that comes next.",
+   "file": "song-next.png"
   },
   {
    "name": "memory",
@@ -768,7 +978,7 @@
    "name": "memory-map",
    "page": "memory",
    "section": "The map",
-   "caption": "Bank C on the columns while A1 is loaded in bank A, so the picture is the map of all 64 slots.",
+   "caption": "Bank C on the columns while A1 is loaded in bank A, so the picture is the map of all 64 slots, with color on bank C and A1 alone.",
    "file": "memory-map.png"
   },
   {
@@ -782,7 +992,7 @@
    "name": "memory-sheet-rhythms",
    "page": "memory",
    "section": "Look before you load",
-   "caption": "Slot A2 shown whole: channel I on Pulse as a gate wave, channel II's Penta phrase moving up each pass, and Picus II's hits with an accent, an off hit, a rest and a roll.",
+   "caption": "Slot A2 shown whole: channel I on Pulse as a gate wave, channel II's Penta phrase moving up each round, and Picus II's hits with an accent, an off hit, a rest and a roll.",
    "file": "memory-sheet-rhythms.png"
   },
   {
@@ -795,15 +1005,15 @@
   {
    "name": "memory-copy",
    "page": "memory",
-   "section": "Copy, Move and Delete",
-   "caption": "MEMORY on Copy, with A6 picked up and bank F on the columns, ready for the tap that says where the copy goes.",
+   "section": "Copy and Delete",
+   "caption": "MEMORY on Copy, with A6 picked up and bank F on the columns, where each button reads paste and a tap says where the copy goes.",
    "file": "memory-copy.png"
   },
   {
    "name": "memory-default",
    "page": "memory",
-   "section": "Default",
-   "caption": "MEMORY on Default, the columns one bar because every slot's button loads Codon's fresh start.",
+   "section": "New patch",
+   "caption": "MEMORY on New patch, the columns one bar because every slot's button loads Codon's fresh start.",
    "file": "memory-default.png"
   },
   {
@@ -824,14 +1034,14 @@
    "name": "slim-source-clocked",
    "page": "slim",
    "section": "The CLOCK jack",
-   "caption": "CLOCK patched and no GATE: channel I's Gates on the clock at ×2, its trace running into its instrument.",
+   "caption": "CLOCK patched and no GATE: channel I's Rhythm on the clock at ×2, its trace running into its instrument.",
    "file": "slim-source-clocked.png"
   },
   {
    "name": "slim-voices-browsing",
    "page": "slim-playing",
    "section": "Rows and CODER",
-   "caption": "VOICES with CODER on the page's own setting, the instrument of the channel in focus, its row outlined.",
+   "caption": "VOICES with CODER on the page's own setting, the selected channel's instrument, its row outlined.",
    "file": "slim-voices-browsing.png"
   },
   {
@@ -880,7 +1090,7 @@
    "name": "slim-env-route",
    "page": "slim-pages",
    "section": "ENV and LFO",
-   "caption": "ENV's Route view, the instrument's sliders each with its envelope and how far it moves them.",
+   "caption": "ENV's Goes to view, the instrument's sliders each with its envelope and how far it moves them.",
    "file": "slim-env-route.png"
   },
   {
@@ -894,7 +1104,7 @@
    "name": "slim-lfo-route",
    "page": "slim-pages",
    "section": "ENV and LFO",
-   "caption": "LFO's Route view, each of the instrument's sliders with its modulator.",
+   "caption": "LFO's Goes to view, each of the instrument's sliders with its modulator.",
    "file": "slim-lfo-route.png"
   },
   {
@@ -908,7 +1118,7 @@
    "name": "slim-source-follow",
    "page": "slim-pages",
    "section": "SOURCE",
-   "caption": "Channel II on Harmony and on channel I's gates, its notes folded into 2 octaves and played two clock steps behind.",
+   "caption": "Channel II on Harmony and on channel I's rhythm, its notes folded into 2 octaves and played two steps of the clock behind.",
    "file": "slim-source-follow.png"
   },
   {
@@ -943,7 +1153,7 @@
    "name": "slim-quantizer",
    "page": "slim-pages",
    "section": "QUANT",
-   "caption": "QUANT: the channel's Notes and Hold, and the chord's root and form.",
+   "caption": "QUANT: the channel's Notes and Held notes, the chord's root and type, and Extra notes.",
    "file": "slim-quantizer.png"
   },
   {
@@ -957,7 +1167,7 @@
    "name": "slim-quantizer-chord-idle",
    "page": "slim-pages",
    "section": "QUANT",
-   "caption": "Both channels on their V/Oct jacks and channel I on the Minor scale: Chord form grayed, because a scale goes by the root alone.",
+   "caption": "Both channels on their V/Oct jacks and channel I on the Minor scale: Chord type grayed, because a scale goes by the root alone.",
    "file": "slim-quantizer-chord-idle.png"
   },
   {

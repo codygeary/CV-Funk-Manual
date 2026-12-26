@@ -9,18 +9,24 @@ figures:
     caption: "Channel I playing a tune on Notes inside its 2-octave window, from C3 to C5."
   - name: voices-range
     caption: "Channel I's Notes over 3 octaves, and channel II on Harmony with its Range Off, its notes as they come."
+  - name: voices-chords
+    caption: "Chords from QUANT's Extra notes, three under channel I's melody and two under channel II's."
 ---
 
 **VOICES** sets each channel's instrument, for both channels at once: the first four columns are channel I's and the last four channel II's, each four under a band that names the instrument in its color.
-Under each channel's name, the picture plots the channel's last notes against the octaves, the newest at the right, on one scale for both channels, and beside the name it says what plays the channel's notes and gates.
+Under each channel's name, the picture plots the channel's last notes against the octaves, the newest at the right, on one scale for both channels, and beside the name it says what plays the channel's melody and rhythm.
 
 <Figure name="voices-melody" />
 
 The trace is thick while a note's gate is open, slopes through a glide and thins to a line that holds the pitch through the rests.
 
-The shaded band is the channel's [Range](../quant/#range) window, as many octaves tall as the window holds, at the height where the channel's **Octave**, Penta's **Bias** and the song's transposes put it, and the channel's notes stay inside it.
+The shaded band is the channel's [Range](../quant/#range) window, as many octaves tall as the window holds, at the height where the channel's **Octave**, Penta's **Center** and the song's transposes put it, and the channel's notes stay inside it.
 
 <Figure name="voices-range" />
+
+The notes that [Extra notes](../quant/#extra-notes) plays under a melody show as finer lines below it, and they can reach under the window.
+
+<Figure name="voices-chords" />
 
 ## The columns
 
@@ -33,7 +39,7 @@ The shaded band is the channel's [Range](../quant/#range) window, as many octave
 
 So that one slider reaches every pitch, the button over **Octave** steps what that column sets, from octaves to semitones to cents and back.
 A fresh patch sets channel II's **Octave** to −1 and channel I's to 0, so that channel II's bass sounds under the melody.
-CODER turns the instrument of the channel in focus, and an outline marks its column.
+CODER turns the selected channel's instrument, and an outline marks its column.
 
 VOICES sets each channel's instrument and pitch, whereas what plays each channel, and when, is set on [SOURCE](../source/).
-[MODEL](../model/) then shapes the instrument in focus with its own eight sliders.
+[MODEL](../model/) then shapes the selected channel's instrument with its own eight sliders.

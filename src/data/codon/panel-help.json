@@ -46,11 +46,11 @@
       "page": "melody"
     },
     "QUANT": {
-      "job": "Opens QUANT: each channel's Quantizer and scale.",
+      "job": "Opens QUANT: each channel's Quantizer, its extra notes and the two scales.",
       "page": "quant"
     },
     "RHYTHM": {
-      "job": "Opens RHYTHM: Picus I and II, Pulse, the GATE jack or the loop, as the channel plays it.",
+      "job": "Opens RHYTHM: Picus I and II with their ready rhythms, Pulse, the GATE jack or the loop, as the channel plays it.",
       "page": "rhythm"
     },
     "RUN": {
@@ -58,11 +58,11 @@
       "page": "clock"
     },
     "CLOCK": {
-      "job": "Opens CLOCK: the tempo, the swing, and the CLOCK and RESET jacks.",
+      "job": "Opens CLOCK: the tempo, how late each place of the beat sounds, and the CLOCK and RESET jacks.",
       "page": "clock"
     },
     "CHORD": {
-      "job": "Opens CHORD: the chord progression, generated or set by hand.",
+      "job": "Opens CHORD: the song's chords, ready-made or set by hand, and how long each chord lasts.",
       "page": "chord"
     },
     "SONG": {

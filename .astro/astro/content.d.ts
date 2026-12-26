@@ -173,6 +173,13 @@ declare module 'astro:content' {
   collection: "codon";
   data: InferEntrySchema<"codon">
 } & { render(): Render[".mdx"] };
+"chord-presets.mdx": {
+	id: "chord-presets.mdx";
+  slug: "chord-presets";
+  body: string;
+  collection: "codon";
+  data: InferEntrySchema<"codon">
+} & { render(): Render[".mdx"] };
 "chord.mdx": {
 	id: "chord.mdx";
   slug: "chord";
@@ -225,13 +232,6 @@ declare module 'astro:content' {
 "fuzzy.mdx": {
 	id: "fuzzy.mdx";
   slug: "fuzzy";
-  body: string;
-  collection: "codon";
-  data: InferEntrySchema<"codon">
-} & { render(): Render[".mdx"] };
-"generate.mdx": {
-	id: "generate.mdx";
-  slug: "generate";
   body: string;
   collection: "codon";
   data: InferEntrySchema<"codon">
@@ -358,6 +358,13 @@ declare module 'astro:content' {
 "rhythm.mdx": {
 	id: "rhythm.mdx";
   slug: "rhythm";
+  body: string;
+  collection: "codon";
+  data: InferEntrySchema<"codon">
+} & { render(): Render[".mdx"] };
+"sections.mdx": {
+	id: "sections.mdx";
+  slug: "sections";
   body: string;
   collection: "codon";
   data: InferEntrySchema<"codon">

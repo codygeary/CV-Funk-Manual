@@ -23,12 +23,55 @@ On an instrument preset such as Vega's Tuba, the grayed sliders are fixed by the
 
 Every note passes through the channel's Quantizer, which fits it to the chord: a fresh Codon channel's Quantizer is on Chord and moves your notes onto the chord's own, whereas a fresh Slim channel's is Off.
 Set the channel's **Snap to** on **QUANT** (on the Slim, its **Notes**) to Off to hear every note as played.
-The notes you punch in from the jacks go through it as well, so on Off they play as you send them, and so does a [loop](../source/#loops).
+The notes and chords you play from the jacks go through it as well, so on Off they play as you send them, and so does a [loop](../source/#loops).
+
+## My keyboard plays one note at a time
+
+In Rack, MIDI to CV sends one key at a time until you right-click it and set **Polyphony channels** to 4 or more.
+Codon then plays [chords from the keyboard](../source/#chords-from-a-keyboard) while the song is stopped, and one note at a time over a running song.
+For chords over a running song, turn up **Extra notes** on [QUANT](../quant/#extra-notes), which plays the song's chord under each key you press.
+
+## My keyboard's notes are all equally loud
+
+A gate from a jack plays a full note whatever its voltage, until you turn on **vel**, the button over **Jacks** on **SOURCE** (on the Slim, hold the **Rhythm** row).
+The gate's voltage then sets [how loud each note is](../source/#loud-and-soft-notes), so your keyboard has to send its velocity as the height of its gates.
+In Rack, MIDI to CV sends the velocity on a jack of its own, so run its **GATE** through a VCA that its **VEL** controls.
+
+## Can I write a melody without playing it in time?
+
+Stop the song, press **rec** on **SOURCE** and play the notes one by one, each of them filling a step of the channel's loop.
+[Step by step](../source/#step-by-step) describes the ties, the rests and how to put a wrong note right.
+
+## My recorded loop is not quite in time
+
+Set the loop's [Grid](../rhythm/#loop), CODER's setting on **RHYTHM** while the channel's **Rhythm** is on Loop, to 1/4, 1/8, 1/8T or 1/16.
+The take stays as you played it, so Off brings your own timing back.
+
+## Codon runs at double or half my drum box's tempo
+
+Set **Pulses a beat** on [CLOCK](../clock/#pulses-a-beat) to the number of pulses that your box sends for each beat, because Auto can take a box slower than 80 or faster than 160 BPM for one at double or half its tempo.
+If your patch is from before Codon had this setting, it stands on 1, so set it to Auto once.
+
+## My new melody doesn't play
+
+A melody or a rhythm plays only where its [section](../sections/) is in the song, so the screen says "Section B won't play: not in the song" when it is not.
+Move CODER to End on [SONG](../song/#blocks) and add the section with **Add section**.
+On a channel with [an order of its own](../song/#patterns), add the pattern to that order.
+
+## How do I play triplets?
+
+On [Pulse](../rhythm/#triplets), turn **Speed** to 1/4T, 1/8T or 1/16T, and on a loop, set **Grid** to 1/8T.
+On a Picus, set a stage to 3 hits in 1 beat, or 3 in 2 for slower ones, or pick the Shuffle family on its [Presets](../rhythm/#presets).
+
+## How do I play in seven or in five?
+
+Set the chords' lengths on **CHORD**'s [Lengths](../chord/#lengths): four chords of 7 beats make bars of seven, and so do 4 and 3 in turn.
+There is no setting for the bar, because the clock's boxes, its [Late](../clock/#late) and the loops all follow the chords.
 
 ## Channel II is silent or plays something else
 
-Channel II has its own melody and its own gates, both set on **SOURCE**: a fresh Codon plays it from Penta and Picus II, an octave down, as a bass.
-Each channel plays only its own jacks, so with one pair of cables patched, set channel II's **Melody** to channel I and its **Gates** to channel I's on SOURCE, or its **Melody** to Harmony for a second part.
+Channel II has its own melody and its own rhythm, both set on **SOURCE**: a fresh Codon plays it from Penta and Picus II, an octave down, as a bass.
+Each channel plays only its own jacks, so with one pair of cables patched, set channel II's **Melody** to channel I and its **Rhythm** to channel I's on SOURCE, or its **Melody** to Harmony for a second part.
 
 ## The Chain's load turns vermilion
 
@@ -38,12 +81,19 @@ Past 100 degrees it turns vermilion as a warning while the sound goes on, and fe
 ## Where is a page's mode?
 
 On Codon, a page's mode is CODER's last setting there: push CODER until its card names the mode, such as **Envelope** on ENV or **Mode** on MODEL, then turn CODER.
-An effect's page is the exception: there each push of CODER steps the effect's mode, and turning CODER goes back to the Chain.
+An effect's page is the exception: there each push of CODER goes to the effect's next mode, and turning CODER goes back to the Chain.
+On MEMORY, too, each push steps what the slots' buttons do, while turning CODER picks the bank.
 The modes come up in a list beside CODER's card, the first at the bottom, so turning clockwise moves up to the next.
 On the Slim, ENV's and an effect's mode is CODER's own setting on the page, though Echo runs Free until **CLOCK** is patched.
 The Slim's MODEL modes come by pressing **MODEL** again.
 
+## Under which license can I use Codon?
+
+Codon as a whole is under the [GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.html), because its Orca is built on the engine of [Orca's Heart](https://github.com/scanner-darkly/orcas-heart) by scanner-darkly, which is under that license.
+Codon's own source files can also be used under the MIT license.
+Neither has a say in the music you make with it.
+
 ## How do I save a patch?
 
 Press **MEMORY**, then hold a slot's button for 1 second until it saves, and tap a slot to load it.
-[MEMORY](../memory/) explains the banks, the preview and copying, moving and deleting.
+[MEMORY](../memory/) explains the banks, the preview, copying and deleting.

@@ -44,6 +44,21 @@
   "h": 640,
   "w": 1920
  },
+ "chord-lengths": {
+  "file": "chord-lengths.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "chord-lengths-fours": {
+  "file": "chord-lengths-fours.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "chord-lengths-playing": {
+  "file": "chord-lengths-playing.webp",
+  "h": 640,
+  "w": 1920
+ },
  "chord-long-edit": {
   "file": "chord-long-edit.webp",
   "h": 640,
@@ -51,6 +66,11 @@
  },
  "chord-progression-pages": {
   "file": "chord-progression-pages.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "chord-section-new": {
+  "file": "chord-section-new.webp",
   "h": 640,
   "w": 1920
  },
@@ -64,8 +84,23 @@
   "h": 640,
   "w": 1920
  },
- "clock-followed": {
-  "file": "clock-followed.webp",
+ "clock-box": {
+  "file": "clock-box.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "clock-in-7": {
+  "file": "clock-in-7.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "clock-late": {
+  "file": "clock-late.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "clock-late-16": {
+  "file": "clock-late-16.webp",
   "h": 640,
   "w": 1920
  },
@@ -94,18 +129,8 @@
   "h": 640,
   "w": 1920
  },
- "feel-late": {
-  "file": "feel-late.webp",
-  "h": 640,
-  "w": 1920
- },
  "feel-prob": {
   "file": "feel-prob.webp",
-  "h": 640,
-  "w": 1920
- },
- "feel-vel": {
-  "file": "feel-vel.webp",
   "h": 640,
   "w": 1920
  },
@@ -124,8 +149,8 @@
   "h": 640,
   "w": 1920
  },
- "fx-chain-pick-1": {
-  "file": "fx-chain-pick-1.webp",
+ "fx-chain-pick-4": {
+  "file": "fx-chain-pick-4.webp",
   "h": 640,
   "w": 1920
  },
@@ -294,6 +319,11 @@
   "h": 640,
   "w": 1920
  },
+ "lfo-bars": {
+  "file": "lfo-bars.webp",
+  "h": 640,
+  "w": 1920
+ },
  "melody-both-loops": {
   "file": "melody-both-loops.webp",
   "h": 640,
@@ -329,6 +359,21 @@
   "h": 640,
   "w": 1920
  },
+ "melody-orca": {
+  "file": "melody-orca.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "melody-orca-evolve": {
+  "file": "melody-orca-evolve.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "melody-presets": {
+  "file": "melody-presets.webp",
+  "h": 640,
+  "w": 1920
+ },
  "melody-ratchet": {
   "file": "melody-ratchet.webp",
   "h": 640,
@@ -336,6 +381,11 @@
  },
  "melody-rest": {
   "file": "melody-rest.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "melody-section": {
+  "file": "melody-section.webp",
   "h": 640,
   "w": 1920
  },
@@ -439,23 +489,63 @@
   "h": 640,
   "w": 1920
  },
+ "quant-extra": {
+  "file": "quant-extra.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "quick-chords": {
+  "file": "quick-chords.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "quick-melody": {
+  "file": "quick-melody.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "quick-rhythm": {
+  "file": "quick-rhythm.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "quick-song": {
+  "file": "quick-song.webp",
+  "h": 640,
+  "w": 1920
+ },
  "rhythm": {
   "file": "rhythm.webp",
   "h": 640,
   "w": 1920
  },
- "rhythm-2": {
-  "file": "rhythm-2.webp",
-  "h": 640,
-  "w": 1920
- },
- "rhythm-ch2-feel": {
-  "file": "rhythm-ch2-feel.webp",
-  "h": 640,
-  "w": 1920
- },
  "rhythm-loop-2": {
   "file": "rhythm-loop-2.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "rhythm-moves": {
+  "file": "rhythm-moves.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "rhythm-orca": {
+  "file": "rhythm-orca.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "rhythm-presets": {
+  "file": "rhythm-presets.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "rhythm-presets-answer": {
+  "file": "rhythm-presets-answer.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "rhythm-presets-copy": {
+  "file": "rhythm-presets-copy.webp",
   "h": 640,
   "w": 1920
  },
@@ -466,6 +556,21 @@
  },
  "rhythm-pulse-2": {
   "file": "rhythm-pulse-2.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "rhythm-pulse-triplets": {
+  "file": "rhythm-pulse-triplets.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "rhythm-round": {
+  "file": "rhythm-round.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "rhythm-score": {
+  "file": "rhythm-score.webp",
   "h": 640,
   "w": 1920
  },
@@ -644,6 +749,16 @@
   "h": 640,
   "w": 1920
  },
+ "song-next": {
+  "file": "song-next.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "song-sections": {
+  "file": "song-sections.webp",
+  "h": 640,
+  "w": 1920
+ },
  "source-cable-waits": {
   "file": "source-cable-waits.webp",
   "h": 640,
@@ -659,6 +774,11 @@
   "h": 640,
   "w": 1920
  },
+ "source-orca": {
+  "file": "source-orca.webp",
+  "h": 640,
+  "w": 1920
+ },
  "source-punched-in": {
   "file": "source-punched-in.webp",
   "h": 640,
@@ -666,6 +786,21 @@
  },
  "source-recording": {
   "file": "source-recording.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "source-typing": {
+  "file": "source-typing.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "source-typing-over": {
+  "file": "source-typing-over.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "source-vel": {
+  "file": "source-vel.webp",
   "h": 640,
   "w": 1920
  },
@@ -746,6 +881,11 @@
  },
  "voices": {
   "file": "voices.webp",
+  "h": 640,
+  "w": 1920
+ },
+ "voices-chords": {
+  "file": "voices-chords.webp",
   "h": 640,
   "w": 1920
  },

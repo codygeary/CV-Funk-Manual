@@ -2,46 +2,84 @@
 title: Quick start
 group: Start
 order: 10
-summary: From a fresh Codon to a song playing, your own sound on it, and a saved patch, in six steps.
+summary: From a fresh Codon to a saved song of two sections in eight steps, each a button and a slider or two.
 hue: copper
 figures:
   - name: start
     caption: A fresh Codon on VOICES, each channel's instrument over its last notes.
+  - name: quick-chords
+    caption: "CHORD after step 2: the Diatonic family's Pop Anthem, its four chords under A."
+  - name: quick-melody
+    caption: "MELODY after step 3: a broken arpeggio, fitted to the chord that plays."
+  - name: quick-rhythm
+    caption: "RHYTHM after step 5: channel II, outlined, answers the hits of channel I."
+  - name: quick-song
+    caption: "SONG after step 7: A, then B, and round again from block 1."
 ---
 
-## 1. Patch the outputs
+## 1. Hear it
 
 Patch **L** and **R**, the two jacks in the box at the right end of the top row, to your mixer or audio interface, or **L** alone if you have one cable.
+Press **RUN**, and both channels repeat a note on every beat: channel I plays Ouros, and channel II plays Vega as a bass, an octave lower.
+Press **RUN** again to stop, and once more to start from the top.
 
 <Figure name="start" />
 
-## 2. Press RUN
+<Note title="If a slider does nothing">So that no setting jumps as you go from page to page, a slider waits until it reaches its setting before it moves it. Run it once all the way up and down, and it catches on the way. [Controls](../controls/) says more, and how to switch this off.</Note>
 
-**RUN** starts the song: both channels play from their own sequencers, on Codon's own clock.
-Press **RUN** again to stop the song, and once more to start it again from the top.
+## 2. Pick the chords
 
-A fresh Codon plays Ouros on channel I from Notes and Vega's Bass preset on channel II from Penta, an octave lower, each on its own Picus, over four C minor chords.
-Every Notes step starts at its center, so channel I repeats one note until you move its sliders on [MELODY](../melody/).
+Press **CHORD**, which opens on its Presets: ready-made chords, sorted into families.
+Slider 1 picks the **Family**, from Diatonic and Jazz to Cinematic, and slider 2 picks the **Chords** within it.
+Both channels follow the four chords from then on, because every note is fitted to the chord that plays.
 
-## 3. Play over it
+<Figure name="quick-chords" />
 
-So that you can play over the song from a keyboard or a sequencer, patch a gate into **GATE I** and a pitch into **V/OCT I**.
-Each note then plays channel I over its sequence, fitted to the chord, and the sequence comes back when you let go.
-To play both channels from the one keyboard, set channel I's **Jacks** on [SOURCE](../source/#punch-in) to To focus: **I/II**, at the top left of the buttons, then picks the channel you play and lights its lamp.
-To keep a phrase you played, press **rec**, the button over channel I's **Melody** on SOURCE, and press it again to close the [loop](../source/#loops).
+## 3. Pick a melody
 
-## 4. Pick an instrument
+Press **MELODY**, which opens on its Presets too, for channel I.
+Slider 1 picks a **Family**, such as Arps or Riffs, slider 2 picks the **Tune**, and slider 3 says what its second half does, such as Higher or Backwards.
 
-Press **VOICES** to see both channels side by side: the first column of each channel's half is its instrument, one of Codon's eight, set with its slider or with CODER.
-**MODEL** then shows that instrument's own eight sliders, which shape its sound.
+<Figure name="quick-melody" />
 
-## 5. Shape it
+## 4. Pick a rhythm
 
-Each page's sliders are its main settings, and the button over each slider is that setting's switch.
-CODER turns the setting that the screen names in its info box, and pushing CODER moves to the page's next setting, the last of which is the page's mode.
+Press **RHYTHM**: slider 1 picks a **Family**, such as Tresillo or Shuffle, slider 2 sets how many **Hits** it has, and slider 3 how many of them are **Accents**.
 
-<Note title="Two ways the sliders work">Right-click the panel to choose a mode: with *Hardware* a slider picks up its setting, waiting until it reaches the setting before it moves it, and with *VCV* the sliders jump to the settings. [Controls](../controls/) describes both.</Note>
+## 5. Let the bass answer
 
-## 6. Save
+Press **I/II**, at the top left of the buttons, to select channel II, and push slider 1 to its top.
+The Family then reads **Answers I**, which puts the bass first where channel I leaves room.
+Press **MELODY** and move a few of the first five sliders, which are the five notes of the bass's phrase.
 
-To save the patch, press **MEMORY** and hold a slot until it saves, and to load a patch, tap its slot, as [MEMORY](../memory/) describes.
+<Figure name="quick-rhythm" />
+
+## 6. Choose the sounds
+
+Press **VOICES**: slider 1 picks channel I's instrument and slider 5 channel II's, eight to choose from.
+To shape the selected channel's instrument with sliders of its own, press **MODEL**.
+Press **FX** to add effects: slider 1 puts one on channel I, and slider 4 one on channel II.
+**MIXER** then sets how loud each channel is, with sliders 1 and 5.
+
+## 7. Add a second section
+
+A **section** is a letter, A to P, that holds chords with their melodies and rhythms, and so far everything you made is in A.
+Press **CHORD** and turn CODER, the knob at the lower right, one click to **B**, which plays all that A does until you change it.
+Pick other **Chords** with slider 2, and B joins the song after A.
+
+Press **SONG** to see the two as blocks: CODER goes from block to block, and slider 2 sets how often each repeats.
+To give B a melody or a rhythm of its own, change it on **MELODY** or **RHYTHM** while CODER's card there reads Section B.
+
+<Figure name="quick-song" />
+
+## 8. Save it
+
+Press **MEMORY** and hold the button over any slider for a second, until its label reads loaded.
+The slot now holds the whole song with its sounds, and a tap on its button brings it back.
+
+## Where to go from here
+
+- **Set every note yourself.** Press **CHORD**, **MELODY** or **RHYTHM** again to go from the Presets to [the chords](../chord/), [the notes](../melody/) and [the hits](../rhythm/), and change what a preset wrote.
+- **Play over it.** Patch a keyboard's gate into **GATE I** and its pitch into **V/OCT I**, and each key [plays channel I](../source/#punch-in) over the song, fitted to the chord.
+- **Record what you play.** Press **rec** over channel I's Melody on [SOURCE](../source/#loops), and again to close the loop.
+- **Change the tempo.** Press [**CLOCK**](../clock/) and turn CODER, or patch a drum box into the **CLOCK** jack, and Codon follows it.

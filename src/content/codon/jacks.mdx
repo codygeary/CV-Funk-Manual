@@ -8,7 +8,9 @@ figures: []
 ---
 
 Both modules share their jacks' meanings, and Codon adds RESET for its sequencer.
+Every input takes voltages from -12 to +12 V, the whole range of a Eurorack system.
 A gate counts as high above 1 V and as low again below 0.5 V, on every jack that takes one.
+Its voltage makes no difference to the note, unless **vel** on [SOURCE](../source/#loud-and-soft-notes) lets it set how loud the note is.
 
 ## The notes
 
@@ -20,9 +22,10 @@ A gate counts as high above 1 V and as low again below 0.5 V, on every jack that
 | **GATE II** | channel II's gate |
 
 Each channel on its jacks plays its own V/OCT and GATE.
-So that one pair of cables can play both channels, SOURCE can set a channel to play the other channel's notes and gates instead.
+So that one pair of cables can play both channels, SOURCE can set a channel to play the other channel's notes and rhythm instead.
 On Codon, a pair of jacks punches in: its notes play over the channel's sequence while the gate is high, through the channel's Quantizer, and the sequence comes back as the gate falls.
-SOURCE's **Jacks** column can give a pair another job, such as playing the channel in focus or taking its channel over, as [Punch-in](../source/#punch-in) describes.
+SOURCE's **Jacks** column can give a pair another job, such as playing the selected channel or taking its channel over, as [Punch-in](../source/#punch-in) describes.
+A polyphonic cable in a pair plays a chord of up to four notes, on Codon while the song is stopped and on the Slim at any time, as [Chords from a keyboard](../source/#chords-from-a-keyboard) describes.
 On the Slim, whose channels play from their jacks, SOURCE offers Harmony, the clock and the channel's loop beside them.
 
 ## Sound and modulation in
@@ -34,19 +37,19 @@ On the Slim, whose channels play from their jacks, SOURCE offers Harmony, the cl
 | **MOD** | a modulator that stands in for a channel's LFO, Env 1 or Env 2, on the channels the MOD page sends it to |
 
 FM's scale is each instrument's own: Alloy, Flute, Glass and Twang move a semitone a volt at full depth, Mala and Zephyr take it as linear FM, and Ouros and Vega through their own circuits.
-In the LFO's place, ±5 V on MOD moves a routed slider half its travel at full depth, and ±10 V its whole travel.
+In the LFO's place, ±5 V on MOD moves a slider half its travel at full depth, and ±10 V its whole travel.
 In an envelope's place, 10 V on MOD is the envelope at its peak, and a voltage below 0 V, or a negative depth, turns the envelope's moves the other way.
 
 ## The clock
 
 | Jack | Takes |
 |---|---|
-| **CLOCK** | a clock: on Codon each pulse is one step, and the time between pulses sets the tempo while CLOCK's **Follow CLOCK** is on Yes |
-| **RESET** | on Codon, a trigger or a gate, as CLOCK's **RESET jack** says: Reset, Run (gate) or Run/Stop |
+| **CLOCK** | a clock from any drum box or sequencer: on Codon it sets the tempo while CLOCK's **Follow CLOCK** is on Yes, with as many [pulses a beat](../clock/#pulses-a-beat) as the box sends |
+| **RESET** | on Codon, a trigger or a gate, as CLOCK's **RESET jack** says: Restart, Run on gate or Start / stop |
 
-On **Reset**, a trigger sends the song back to step 1, whereas the other two run the song: on **Run (gate)** it runs while the jack is high, and on **Run/Stop** each trigger starts or stops it.
+On **Restart**, a trigger plays the song from its top, whereas the other two run the song: on **Run on gate** it runs while the jack is high, and on **Start / stop** each trigger starts or stops it.
 On the Slim, a clock on **CLOCK** gives Echo its modes on its beat.
-A channel whose **Gates** is on the clock then plays at its own rate on the clock's beat, with no cable in its GATE jack, as [Codon Slim](../slim/#the-clock-jack) describes.
+A channel whose **Rhythm** is on the clock then plays at its own rate on the clock's beat, with no cable in its GATE jack, as [Codon Slim](../slim/#the-clock-jack) describes.
 
 ## Out
 

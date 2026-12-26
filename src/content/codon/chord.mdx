@@ -2,47 +2,88 @@
 title: CHORD
 group: Sequence
 order: 550
-summary: "The chord progression: set by hand chord by chord on Progression, or written from music theory on Generate, over 16 pages."
+summary: "The chords of each section: set by hand on Chords, each chord as long as you like on Lengths, or ready-made progressions on Presets."
 hue: chord
 figures:
   - name: chord-states
-    caption: The Progression view, the second chord skipped and the third long.
+    caption: The Chords view, the second chord skipped and the third long.
   - name: chord-progression-pages
-    caption: Page I, the start of a Lydian progression, named with its numerals and its feel.
+    caption: Section H on Chords, a Dorian vamp from Presets, open here to change chord by chord.
   - name: chord
-    caption: "Generate on Manual, where the family writes nothing and the chords are set by hand."
+    caption: "Presets on Manual, where the family writes nothing and the chords are set by hand."
+  - name: chord-lengths
+    caption: "Lengths with chords of 4, 3, 4 and 3 beats, which make two bars of seven."
+  - name: chord-lengths-fours
+    caption: "Chords of 3, 3 and 2 beats, which stay in bars of four, and the last chord skipped, its beats struck out."
+  - name: chord-lengths-playing
+    caption: "Four chords of 7 beats each while the song plays, on the third beat of the second bar."
 ---
 
 **CHORD** holds the song's chord progression, which the Quantizer and Harmony follow.
-The progression has 16 pages, A to P, each with four chords, and each page is one of the song's sections on [SONG](../song/).
-A fresh song plays page A, four Cm chords, and every other page is empty, its chords off, so the song passes those pages by.
+Each of the song's [sections](../sections/), A to P, has four chords.
+A fresh song plays section A, four Cm chords, and every other section is new: it shows A's chords until you change one.
 
-**CHORD** has two views, stepped by pressing **CHORD** again: Progression, where you set the chords by hand, and Generate, which writes them.
-Coming to CHORD from another page always opens Progression first.
-On both views, CODER moves through the 16 pages, and the same band of seven page cards runs across the top.
-On Progression, a push of CODER moves it on to **Steps a chord** and then to the song's **Key**, so that chords set by hand need no visit to Generate, where the same two settings are sliders.
+**CHORD** has three views, stepped by pressing **CHORD** again: [Presets](#presets) writes whole progressions, [Chords](#chords) sets them by hand, and [Lengths](#lengths) sets how long each one lasts.
+Coming to CHORD from another page opens Presets while the section's chords are fresh or a preset's, and Chords once you have [changed any of it by hand](../the-panel/#where-a-page-opens).
+On all three, CODER picks the **Section**, and on Chords and Presets the same band of seven section cards runs across the top.
+On Chords and Lengths, a push of CODER moves it on to the song's **Key**, so that chords set by hand need no visit to Presets, where the key is a slider.
 A key is named by its major and its relative minor, such as Eb / Cm, spelled with flats in a flat key.
 **Auto key** is the key Codon reads from the chords, with their progression's name when the song holds a whole one.
-So that the pages on either side stay in view, the outlined page stays on the fourth card, the middle one, while the pages move under it, a card at each step of CODER.
-The outline moves to the first or the last cards only at either end of the 16 pages.
-Holding **CHORD** for a moment loops the page CODER is on as its section, as [SONG](../song/#looping-a-section) describes.
+So that the sections on either side stay in view, the outlined one stays on the fourth card, the middle one, while the sections move under it, a card at each step of CODER.
+The outline moves to the first or the last cards only at either end of the 16 sections.
+Holding **CHORD** for a moment loops the section in hand, as [SONG](../song/#looping-a-section) describes.
 
-## Progression
+## Chords
 
-The Progression view sets each chord of the outlined page by hand, one box over two columns a chord: its root on the left and its form on the right, so the two read as the chord's name.
-The button over a chord steps it through on, off (skipped) and 2x (played for twice its steps).
-On an empty page, the chord you dial comes on, and a page past the song's end then joins the song, unless you have made your own Song chain on [SONG](../song/).
-A page with chords that the song never plays has its letter dimmed in the row of pages, and CODER's note on it reads not in the song, so you know to add it on SONG.
-The line over the cards names the page's progression when Codon knows it, with its numerals and its feel.
+The Chords view sets each chord of the outlined section by hand, one box over two columns a chord: its root on the left and its type, such as minor or a seventh, on the right, so the two read as the chord's name.
+The button over a chord steps it through on, off (skipped) and 2x (played for twice its beats).
+In a new section, the first chord you change keeps A's other three, and the section [joins the song](../sections/#in-the-song).
+A section with chords that the song never plays has its letter dimmed in the row of cards, and a note on it reads not in the song, so you know to add it on [SONG](../song/).
+When CODER moves to a section, a note over the cards names its progression for a moment if Codon knows it, with its numerals and its feel.
 
 <Figure name="chord-states" />
 
 <Figure name="chord-progression-pages" />
 
-## Generate
+## Lengths
 
-Generate writes a whole progression from one of seven families (Diatonic, Modal, Blues, Jazz, Circle, Classical and Cinematic), with a color and a variation, in the song's key.
-Its buttons loop the pages so that you can hear them, and its last two columns cut, copy, delete and paste whole pages.
-[Generate](../generate/) has its own page in this manual, with every family's progressions.
+So that a song can run in seven, in five or in bars of changing length, each chord lasts as many beats as you give it.
+The left slider under a chord's box sets its beats, from 1 to 16, and the box reads them under the chord's name.
+The button over a chord steps it through on, off and 2x, as on Chords, and a chord on 2x reads the beats it then plays, twice as many as its slider sets.
+The picture draws the section over time, each chord as wide as it lasts, with the beats under the chords counted in their bars.
+
+<Figure name="chord-lengths" />
+
+### The bars
+
+Codon has no setting for the bar, because the chords' lengths say it:
+
+| The chords' beats | The bars |
+|---|---|
+| 7, 7, 7, 7 | four bars of seven |
+| 4, 3, 4, 3 | two bars of seven |
+| 5, 5, 4 | two bars of five and one of four |
+| 3, 3, 3, 3 | four bars of three |
+| 3, 3, 2 | two bars of four, the chords changing off the beat |
+
+Codon reads the bars from the shortest pattern of lengths that repeats.
+Where that pattern adds up to whole bars of four, or to fewer than three beats, the bars are four beats long.
+Otherwise a chord of five beats or more is a bar of its own, and shorter chords side by side in the pattern make one bar together.
+
+<Figure name="chord-lengths-fours" />
+
+Everything that goes by the bar follows these: the numbered boxes on [CLOCK](../clock/), its [Late](../clock/#late), and the takes of the [loops](../source/#loops).
+
+<Figure name="chord-lengths-playing" />
+
+To give all four chords one length again, move the **Beats** slider on [Presets](../chord-presets/), which reads mixed while they differ.
+A copied section keeps its chords' own lengths, whereas one that Presets writes starts with all four alike.
+
+## Presets
+
+Presets writes a whole progression from one of seven families (Diatonic, Modal, Blues, Jazz, Circle, Classical and Cinematic), with a color and a version, in the song's key.
+Chords that you set by hand are kept while you try others over them, and turning **Family** back to Manual brings them back.
+The buttons loop the sections so that you can hear them, and the last two columns copy, delete and paste whole sections.
+[CHORD's Presets](../chord-presets/) has its own page in this manual, with every family's progressions.
 
 <Figure name="chord" />

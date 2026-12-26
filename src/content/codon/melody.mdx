@@ -2,44 +2,54 @@
 title: MELODY
 group: Sequence
 order: 510
-summary: "The notes the channel in focus plays: its step sequencer, an interval walk, a harmony of the other channel, the V/Oct jack, or its loop."
+summary: "The notes the selected channel plays: its step sequencer, an interval walk, Orca's four voices, a harmony of the other channel, the V/Oct jack, or its loop."
 hue: melody
 figures:
   - name: melody-rest
     caption: Notes at rest, each column reading its step's degree over the chord and the note it plays, with step 6 muted.
   - name: melody-short
-    caption: A page of five steps, step 2 muted and keeping its outline, steps 6 to 8 off, dimmed, blank and reading a dash.
-  - name: melody-slide
-    caption: The Slide view, with step 3 sliding 60% of its length and step 7 30%.
+    caption: A pattern of five steps, step 2 muted and keeping its outline, steps 6 to 8 off, dimmed, blank and reading a dash.
   - name: melody-ratchet
     caption: The Ratchet view, with step 4 played three times and step 8 twice.
+  - name: melody-slide
+    caption: The Slide view, with step 3 sliding 60% of its length and step 7 30%.
+  - name: melody-presets
+    caption: "Presets with the tune Broken from the Arps family on channel I, its second half the first played backwards."
   - name: melody-interval
-    caption: Penta's phrase about its middle, G#3, which the shift has walked four semitones under Bias, with the copper trace showing what plays.
+    caption: Penta's phrase about its middle, Ab3, which the shift has walked four semitones under Center, with the copper trace showing what plays.
+  - name: melody-orca
+    caption: "Channel I on Orca with Algo Y in hand: the line says how many notes the loop has and how far they reach, over a row for each voice with its melody and the note it plays."
+  - name: melody-orca-evolve
+    caption: "Evolve at 16% after a few rounds, with the notes that chance has changed in green."
   - name: melody-ch2
     caption: Harmony's lines over the chord, its sliders grouped as LINE, PITCH and CHANCE.
   - name: melody-ch2-jack
-    caption: V/Oct In, the note on the jack and the note it plays.
+    caption: V/Oct In on channel II with no cable in its jack, where a patched one shows the note on the jack and the note it plays.
   - name: melody-loop
     caption: "Channel I on Loop, all four bars playing, the head on the note it plays now, and channel II's half blank because it plays Penta."
   - name: melody-both-loops
     caption: "Both channels on Loop: channel I plays two of its four bars at half speed, the brackets round them, and channel II's loop is paused."
 ---
 
-**MELODY** shows the source that plays the notes of the channel in focus, chosen on [SOURCE](../source/), and pressing **MELODY** again steps through that source's views.
-The sources are Notes, Penta, Harmony, the V/Oct jack, the channel's own Loop and the other channel's notes, and every note they play passes through the channel's Quantizer on [QUANT](../quant/).
+**MELODY** shows the source that plays the notes of the selected channel, chosen on [SOURCE](../source/), and pressing **MELODY** again steps through that source's views.
+The sources are Notes, Penta, Orca, Harmony, the V/Oct jack, the channel's own Loop and the other channel's notes, and every note they play passes through the channel's Quantizer on [QUANT](../quant/).
 
 ## Notes
 
-Notes is an eight-step sequencer with eight pages, A to H, and the channel's melody pattern on **SONG** sets the order the pages play in.
-Each channel has its own Notes, with its own steps, lengths, Slide and Ratchet on every page, and MELODY shows the Notes of the channel in focus.
+Notes is an eight-step sequencer with a pattern for each of the song's [sections](../sections/), A to P.
+A new section plays A's notes, and its first step that you move gives it notes of its own, with the other steps kept as they were.
+Each channel has its own Notes, with its own steps, lengths, Slide and Ratchet in every section, and MELODY shows the Notes of the selected channel.
 Each slider sets its step's note, in semitones either way from the middle of the channel's range, and the step's column reads the note it plays now, fitted to the chord, with its degree over the chord.
 The button over a step mutes it, and its slider keeps the note for when the step is back on.
+Notes has four views: [Presets](#presets), which writes ready-made tunes, then the notes, [Ratchet and Slide](#ratchet-and-slide).
+Coming to MELODY from another page opens Presets while the section's notes are fresh or a preset's, and the notes once you have [changed any of it by hand](../the-panel/#where-a-page-opens).
 
-So that the picture, the columns and the sliders agree, the screen always shows the page you edit, and both channels' pictures show that page.
-Beside the view's name, the info box always shows two letters: the page you edit, outlined, then the page playing, in gold, so editing the page that plays reads B B.
-While the song is stopped, the gold letter dims to the page it goes on from.
-While another page plays, a dot at the right of the picture follows the note playing now, gold while its gate is open.
-Holding **MELODY** for a moment loops the page you are editing with its whole section, as [SONG](../song/#looping-a-section) describes.
+So that the picture, the columns and the sliders agree, the screen always shows the section in hand, on both channels' pictures.
+A half whose steps are still A's says **A's notes** beside its badge.
+Beside the view's name, the info box always shows two letters: the section in hand, outlined, then the section playing, in gold, so editing the section that plays reads B B.
+While the song is stopped, the gold letter dims to the section it goes on from.
+While another section plays, a dot at the right of the picture follows the note playing now, gold while its gate is open.
+Holding **MELODY** for a moment loops the section in hand, as [SONG](../song/#looping-a-section) describes.
 
 The picture draws what you set and what plays in two layers: the bars, quiet and side by side, show what you set, and a copper trace over them shows what plays.
 Each bar runs from a middle line (the sliders' center) up or down to its slider's place, between a top and a foot at the ends of the channel's range, so the melody keeps its shape whatever the chord.
@@ -53,45 +63,79 @@ To watch the melody itself as it plays, **VOICES** plots each channel's last not
 
 While you set the steps, the screen keeps this layout, with the two channels' pictures side by side over the eight named columns.
 
-CODER sets **Edit page**, the page the sliders show, and **Steps on this page**, from 1 to 8.
+CODER sets the **Section**, whose steps the sliders show, and **Steps in use**, from 1 to 8.
+On a channel that plays its patterns in [an order of its own](../song/#patterns), CODER sets the **Pattern** instead.
 The steps past that length are off: their columns dim and read a dash, as every Off does, and the picture leaves them blank.
 Unlike an off step, a muted step is a rest that still takes its time, so it keeps its outline.
 Notes has no mode, so the steps play as written.
 
 <Figure name="melody-short" />
 
-## Slide and Ratchet
+## Ratchet and Slide
 
-Notes has two more views, Slide and Ratchet, each a value for every step, which pressing **MELODY** again steps through.
-Both work inside the step: **Slide** glides into the step's note over a share of the step, going straight to the note on its lowest setting, Jump, and **Ratchet** plays the note once, or 2, 3 or 4 times within the step.
-The copper trace draws a slide as a ramp from the note the step before played, and a ratchet as its repeats.
+Past the notes themselves, Notes has two more views that you set by hand, Ratchet and Slide, each a value for every step.
+Both work inside the step: **Ratchet** plays the note once, or 2, 3 or 4 times within the step, and **Slide** glides into the step's note over a share of the step, going straight to the note on its lowest setting, Jump.
+The copper trace draws a ratchet as its repeats, and a slide as a ramp from the note the step before played.
+
+<Figure name="melody-ratchet" />
 
 <Figure name="melody-slide" />
 
-<Figure name="melody-ratchet" />
+## Presets
+
+So that you can start from a tune instead of eight steps in a row, **Presets** writes one into the section in hand, with its picture above the columns.
+Every tune is made of four notes and what its second half does with them, and it counts the notes of the chord, so it fits whatever progression plays.
+
+| Column | Sets |
+|---|---|
+| **Family** | the kind of tune: Arps, Riffs or Bass, or Manual for your own |
+| **Tune** | one of the family's six |
+| **2nd half** | what the second half makes of the first: Same, Higher, Lower, Backwards, Upside Down, or Home, which ends on the root |
+| **Start** | where on the chord the tune begins, from the third below the root to the octave |
+
+| Family | Its tunes |
+|---|---|
+| **Arps** | Up, Down, Broken, Alberti, Harp, Wide |
+| **Riffs** | One Note, Hook, Reach, Step In, Leap Back, Question |
+| **Bass** | Octaves, Fifths, Pump, Drop, Stride, Low |
+
+A tune has as many notes as the channel's Picus has steps, so it goes round together with the rhythm.
+In a tune wider than the channel's **Range**, the notes past its ends fold back by octaves.
+Everything it writes is on the steps, so press **MELODY** to go on to Notes and change any of them.
+
+Your own notes are kept while you try tunes over them, and turning **Family** back to Manual brings them back.
+Columns 7 and 8 copy the section's notes to another section or to the other channel, and **Delete** gives the section A's notes back.
+
+<Figure name="melody-presets" />
 
 ## Penta
 
 Penta walks a five-step phrase around the keyboard: sliders 1 to 5 are the phrase, each step a pitch up to an octave either way of the middle.
-Each channel has its own Penta, with its own pages, phrase, Evolve and Bias, so two channels on Penta walk two phrases, and MELODY shows the Penta of the channel in focus.
+Each channel has its own Penta, with its own phrase, Evolve and Center in every section, so two channels on Penta walk two phrases, and MELODY shows the Penta of the selected channel.
 To play one line on both channels, set one channel's **Melody** to the other channel's notes, so that it hears that channel's Notes or Penta.
 Because the steps are free and the chord and the shifts so far decide where each one falls, each step's value reads as the note it lands on now.
 The buttons over the steps switch them off, so the phrase passes them by: an off step's column reads a dash and the picture leaves it blank.
 Slider 6, **Order**, walks the five steps round the **Circle** (1 2 3 4 5) or the **Star** (1 3 5 2 4, every second step, as a pentagram is drawn), each forward or back (**Circle back**, **Star back**).
-Slider 8, **Shift a pass**, moves the whole phrase by up to 12 semitones either way each time round, and at its middle the phrase stays put.
-The shift is free too, and below one semitone it reads in hundredths, so a small shift drifts the phrase through the scale and its steps change note one at a time, each on its own pass.
-Every note plays inside a window as wide as the channel's Range, round Bias: a note that a step, the shift or Evolve would carry past the window's edge folds back by octaves, so the line never leaves it.
+In a fresh patch each hit of the rhythm plays the next step of the order, however many silent places lie between the hits, and [Melody moves](../rhythm/#melody-moves) can wait for a beat or an accent instead.
+Slider 8, **Shift**, moves the whole phrase by up to 12 semitones either way each time round, and at its middle the phrase stays put.
+The shift is free too, and below one semitone it reads in hundredths, so a small shift drifts the phrase through the scale and its steps change note one at a time.
+Every note plays inside a window as wide as the channel's Range, round Center: a note that a step, the shift or Evolve would carry past the window's edge folds back by octaves, so the line never leaves it.
 
-Slider 7, **Evolve**, is the chance at each pass's end that a step changes, either moving a note or two up or down from where it lands or trading places with another step.
-The picture and the columns show the phrase as it has become, and turning **Evolve** back to Off keeps it that way, so you can let a phrase wander and lock it when you hear one you like.
+Slider 7, **Evolve**, changes a note of the phrase now and then: it sets how many notes change each time the phrase comes round, on average, from 3% to 100%.
+At 25% that is about one note in four times round, and at the top, where the column reads Max, about one each time.
+Chance decides when a change comes and which step it takes, so some times round change nothing and a few change more than one note.
+The step moves up or down by a few of the notes the Quantizer lets through, or it borrows the note of another step.
+Because a step that has left its written note soon goes back to it, one or two of the five are away at a time and the phrase stays the one you wrote.
+The picture and the columns show the phrase as it has become, and turning **Evolve** back to Off keeps it that way, so you can lock a turn of the phrase when you hear one you like.
 Moving a step's slider writes that step back into the phrase, and the phrase as it has become is saved with the patch.
-The buttons over Order, Evolve and the shift each route a modulator to their slider, as the effects' buttons do: none, the channel's LFO, envelope 1 or envelope 2, so a slow LFO on Evolve lets the phrase loosen and settle by turns.
+The buttons over Order, Evolve and the shift each pick what moves their slider, as the effects' buttons do: none, the channel's LFO, envelope 1 or envelope 2, so a slow LFO on Evolve lets the phrase loosen and settle by turns.
 
-Penta has eight pages, in step with its channel's Notes, so the channel's melody [Pattern](../song/#pattern) on SONG arranges both.
-Penta's pages show as Notes' do: the page you edit, the page playing beside its letter, and, while another page plays, the dot for the note playing now.
-CODER sets **Edit page** and **Bias**, which leans the walk up or down.
+Penta has a pattern for each section too, in step with its channel's Notes, so the [order](../song/#patterns) of the channel's melody on SONG arranges both.
+The section in hand, the one playing and the dot for the note playing now show as they do on Notes.
+In a new section, the phrase starts out as A's has become by then, with all that **Evolve** has changed in it.
+CODER sets the **Section** and **Center**, the note that the walk goes round, higher or lower.
 
-The picture draws each step as a bar from the phrase's middle (Bias plus the shift so far) up or down to its slider's pitch, so the phrase keeps its shape whatever the chord.
+The picture draws each step as a bar from the phrase's middle (Center plus the shift so far) up or down to its slider's pitch, so the phrase keeps its shape whatever the chord.
 The picture's top and foot are a step's reach, an octave either way.
 The copper trace shows the notes the steps land on now, and faint lines mark the chord's root (thicker) and fifth (thinner), so the chords move the lines and the trace rather than the bars.
 The names of the foot, the middle and the top run along the picture's top, as on Notes.
@@ -100,6 +144,65 @@ The path **Order** walks is drawn in copper, the circle or the star, and the oth
 The step playing is lit with its way to the next step on, an arc round the circle or a line of the star, so its way round shows, and an off step is hollow.
 
 <Figure name="melody-interval" />
+
+## Orca
+
+Orca plays four voices at once, melody and rhythm together, from one algorithm.
+It is a port of [Orca's Heart](https://github.com/scanner-darkly/orcas-heart) by scanner-darkly, and its settings keep the names and the numbers they have there.
+To hear it, set a channel's **Melody** to Orca on [SOURCE](../source/): its **Rhythm** comes along, and you get your old rhythm back when you leave it.
+
+Inside Orca, eight clocks switch on and off, each at its own speed.
+The clocks that are on at a step add up to each voice's note, and they open and close its gate too, so the melody and the rhythm always belong together.
+MELODY sets the notes, and [RHYTHM](../rhythm/#orca) sets how they are played.
+
+| Slider | Sets |
+|---|---|
+| **Algo X** | the speeds of the eight clocks, 0 to 127 |
+| **Algo Y** | which of the clocks each voice's note and gate use, 0 to 127 |
+| **Shift** | how many notes the voices move up, all alike up to 6, and from 7 on each voice one more than the voice before it |
+| **Evolve** | how many of the notes chance changes, Off or 2% to 30% |
+| **Oct 1** to **Oct 4** | each voice's octave, up to two either way |
+
+The two Algos pick the pattern, so sweep them until you hear one you like.
+Algo Y goes from narrow melodies to wide ones on the whole, while Algo X jumps from one pattern to another.
+To let the pattern change by itself once in several bars, put the LFO on an Algo and set the LFO's [Rate in bars](../lfo/#rate-in-bars).
+The buttons over sliders 1 to 4 each pick what moves their slider: none, the channel's LFO, envelope 1 or envelope 2.
+The buttons over sliders 5 to 8 take a voice out and bring it back.
+CODER sets the **Section**, and each section can have an Orca of its own.
+
+<Figure name="melody-orca" />
+
+The picture has a row for each voice, with the whole loop across it.
+A note stands as high in its row as it sounds and is as long as its gate, and a thin line keeps its pitch up to the voice's next note.
+At the end of the row stand the voice's number and its note, gold while it sounds.
+The line above the rows says what the slider you moved last changes:
+
+| Slider | The line says |
+|---|---|
+| **Algo X** and **Algo Y** | how many notes the loop has, with the lowest and the highest of them |
+| **Shift** | how many notes the voices move up |
+| **Evolve** | how many of the loop's notes are changed now, or "Every round the same" |
+| **Oct** | the voice's lowest and highest note |
+
+With the channel's **Range** on, the line under the two Algos gives the count of notes alone, because the notes are then folded into the Range's octaves.
+
+### Chance in the clocks
+
+Because the melody and the rhythm come from the same clocks, **Evolve** works on the clocks: now and then one of them reads wrong for a single step.
+A slip gives a note another pitch, leaves one out or adds one, and it goes home again after about four rounds.
+The slider sets the share of the notes that are changed, so at 6% about every second round is the same as the one before it, and at 30% about a third of the notes are others.
+Changed notes are green, and they show half a loop before they play.
+Turning **Evolve** to Off brings the loop back as it was, and so does starting the song with RUN.
+
+<Figure name="melody-orca-evolve" />
+
+### Its place in the song
+
+Every voice plays the notes that the channel's **Snap to** lets through on the chord playing, so the four stay in tune with the song and with each other.
+On channel I Orca plays its voices 1 to 4 and on channel II 5 to 8, so the same settings on both channels are the whole of Orca.
+QUANT's **Extra notes** and VOICES' **Glide** do nothing on an Orca channel, because its four voices are taken, and both are dimmed.
+What hears one note at a time, such as the other channel or a loop you record, hears the newest note.
+The numbers of Algo X and Algo Y match the eight-voice Orca's Heart, whereas the Rack module of that name has a smaller engine and plays something else on the same numbers.
 
 ## Harmony
 
@@ -118,6 +221,7 @@ Its sliders come in three groups, LINE, PITCH and CHANCE, and the button over ea
 | **Passing** | the chance of a scale step on the way to a new chord tone |
 
 **Line** sets what the part does: Follow keeps to the followed note, Counter mirrors the melody about where it has been lately and lands on a chord tone, and Arp walks the chord's tones, starting again on each chord.
+Where the channel's rhythm comes from its Picus, [Melody moves](../rhythm/#melody-moves) picks the hits that take the line's next note, and the others repeat the last one.
 A slider whose setting goes unheard, such as Shape while the line is on Follow, is dimmed.
 The picture draws both channels' lines over the chord's root and fifth, each line ending in the note it plays now, named on the right in its channel's color.
 
@@ -126,27 +230,27 @@ The picture draws both channels' lines over the chord's root and fifth, each lin
 ## V/Oct In
 
 On V/Oct In, the channel plays the notes on its V/OCT jack, and the page shows the note coming in and the note it plays.
-CODER has nothing to set here: whether the jack's gates wait for the clock is set on [RHYTHM](../rhythm/#the-gate-jack-and-the-clock), where the gates are played.
+CODER has nothing to set here: whether the gates on its GATE jack wait for the clock is set on [RHYTHM](../rhythm/#the-gate-jack-and-the-clock).
 
 <Figure name="melody-ch2-jack" />
 
 ## Loop
 
-On Loop, the channel plays the loop that you [recorded on SOURCE](../source/#loops), and MELODY sets how the loop plays.
+On Loop, the channel plays the loop that you [recorded or typed on SOURCE](../source/#loops), and MELODY sets how the loop plays.
 The two halves are the two channels' own loops, and a half stays blank while its channel plays something else.
 
 <Figure name="melody-loop" />
 
 | Column | Sets | Its button |
 |---|---|---|
-| **Start** | the step the loop plays from, named by its bar, such as Bar 2 | **go** plays the loop from its start |
-| **Length** | how much of the loop plays, from 1 step to 16 bars, or All | **pause** holds the loop, and lets it go on |
+| **Start** | where the loop plays from, named by its bar, such as Bar 2 | **go** plays the loop from its start |
+| **Length** | how much of the loop plays, from 1 beat to 16 bars, or All | **pause** holds the loop, and lets it go on |
 | **Speed** | ¼×, ½×, 1× or 2× the speed it was played at | **rev** plays it backwards |
-| **Notes** | In time, as the notes were played, or On gates, the loop's next note at each of the channel's own gates | |
+| **Notes** | In time, as the notes were played, or On hits, the loop's next note at each hit of the channel's own rhythm | |
 
-CODER sets the **Length** of the loop of the channel in focus.
+CODER sets the **Length** of the selected channel's loop.
 On the picture, the head runs along the notes and orange brackets mark the part that plays, with the loop's whole length named at the top right.
-**On gates** puts a recorded melody on the rhythm of Picus or Pulse, so it counts only where the channel's **Gates** are its own, and it is dimmed while they are on Loop.
-Because a loop keeps the song's steps, one that you paused or slowed comes back in time, and it starts from its top when the song does.
+**On hits** puts a recorded melody on the rhythm of Picus or Pulse, so it counts only where the channel's **Rhythm** is its own, and it is dimmed while that is on Loop.
+Because a loop keeps to the song's beats, one that you paused or slowed comes back in time, and it starts from its top when the song does.
 
 <Figure name="melody-both-loops" />

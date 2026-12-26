@@ -1,74 +1,86 @@
 ---
-title: Generate
+title: CHORD's Presets
 group: Sequence
 order: 555
-summary: "CHORD's generator: families of progressions written from music theory, their colors and variations, the song's key, loops to hear them, and moving pages around."
+summary: "Ready-made progressions on CHORD: seven families written from music theory, their colors and versions, the song's key, loops to hear them, and copying and deleting sections."
 hue: chord
 figures:
   - name: chord-generate-pages
-    caption: Generate on Jazz, pages A to G written, page B in hand.
+    caption: Presets with sections A to G written, B in hand on a progression from the Diatonic family, and a 12-bar blues over E to G.
   - name: chord-generate-var6
-    caption: "Lydian Glow on page I with Tritone turnaround: its last chord a half step above the first."
+    caption: "Dorian Vamp on section H with Tritone turnaround: its last chord a half step above the first."
   - name: chord-generate-var7
     caption: "The same with Approach the end: the next to last chord leading into the last."
   - name: chord-generate-var9
-    caption: "The same with Borrow bVII / V: the chord borrowed from the parallel minor."
+    caption: "The same with Borrow bVII / V: its third chord turned into the harmonic minor's major V."
   - name: chord-generate-loop
-    caption: A loop on the block E to G, the message saying a second press plays it in double time.
+    caption: The arp loop on sections E to G, its button lit.
   - name: chord-generate-loop-double
     caption: The same loop in double time, its button white.
   - name: chord-generate-clip
-    caption: A cut page held, the band showing it faded where PASTE will put it.
+    caption: "Section B copied and waiting, the band showing it faded where the paste will put it and button 7 reading cancel."
   - name: chord-generate-delete
-    caption: Delete on CUT's slider, page A marked red and asking for a second press.
+    caption: Delete on slider 7, section A marked red and asking for a second press.
 ---
 
-**Generate** is CHORD's second view, where a family writes a whole progression from music theory onto the pages and you choose among its progressions, colors and variations by ear.
-Pressing **CHORD** on the Progression view opens Generate, and pressing it once more goes back to Progression, where each chord can be set by hand, as [CHORD](../chord/) describes.
+**Presets** is the view of CHORD where a family writes a whole progression from music theory into the song's [sections](../sections/) and you choose among its progressions, colors and versions by ear.
+CHORD opens on it until you change a chord by hand, and pressing **CHORD** goes on to [Chords](../chord/#chords), where you set each chord yourself, and [Lengths](../chord/#lengths), as [CHORD](../chord/) describes.
 
 <Figure name="chord-generate-pages" />
 
 ## How a progression is written
 
-A progression is a whole form, from 4 to 16 chords, written four chords a page from the page CODER is on, over as many pages as it needs, so a 12-bar blues fills three pages.
-The pages a progression fills form a block, drawn as one card with no gap between its pages, and a block moves as one when you cut or paste it.
-On an empty page, a progression fills that page and the empty pages after it first, and moves the pages after them along only as far as it still needs.
-If the empty page lies past the pages in use, the progression starts right after the last of them instead, and CODER moves there with it, so the pages stay one run.
-Where the progression runs past the song's end, the song grows to take it, each new slot playing its own page, unless you have made your own Song chain.
-The pages are written only when **Family**, **Prog**, **Color** or **Var** turns, so chords you change by hand afterward stay as you set them.
+A progression is a whole one, from 4 to 16 chords, written four chords a section from the section CODER is on, over as many sections as it needs, so a 12-bar blues fills three of them.
+The sections that a progression fills belong together: the band draws them as one card with no gap between its parts, and they stay together when you copy, paste or delete them.
+In a new section, a progression fills that section and the new ones after it first, and moves the sections after them along only as far as it still needs.
+A section that moves along takes its melodies and rhythms with it, and its blocks in the song follow.
+If the new section lies past the ones in use, the progression starts right after the last of them instead, and CODER moves there with it, so the sections stay one run.
+The sections that a progression fills [join the song](../sections/#in-the-song), and play A's melodies and rhythms until you change them.
+The chords are written only when **Family**, **Chords**, **Color** or **Version** turns, so chords you change by hand afterward stay as you set them.
 On *Hardware* the sliders pick up their settings here as on every page, so a slider touched by chance waits instead of writing a progression.
+
+### Trying one after another
+
+So that trying costs you nothing, Codon keeps what a progression goes over:
+
+- **Your own chords** come back as you turn **Family** back to Manual, and the song with them, as long as you have changed no other chord or block in the meantime.
+- **The melodies and rhythms** of a section that a shorter progression takes out come back with the next one that is long enough.
 
 Every chord comes from the scale it lives in, so a family never writes a wrong interval.
 A chord in the key has the key's scale, and a chord from outside it keeps its source's scale: a borrowed chord has the parallel key's, and a secondary dominant the dominant scale of the chord it leads to.
-A chord's color, such as a seventh or a ninth, is used only when all its notes are in that chord's scale, and the next plainer form is taken when they are not.
+A chord's color, such as a seventh or a ninth, is used only when all its notes are in that chord's scale, and the next plainer chord is taken when they are not.
 
-## The page band
+## The band of sections
 
-The band across the top shows seven of the sixteen pages, each card listing its four chords, with a skipped chord drawn dim.
-So that the pages around it stay in view, the block CODER is on stays on the fourth card, the middle one, while the pages move under it, a card at each step.
-Only at either end does the block move to the first or the last cards.
-An outline marks the page or block CODER is on, while color marks what plays: the page playing now has its letter in copper, and the chord playing is lit gold.
-What the last press did, such as copying a page, shows for a moment over the band, and while a cut page waits, CODER's card reads **Paste at** and the page where it will land.
+The band across the top shows seven of the sixteen sections, each card listing its four chords, with a skipped chord drawn dim.
+A section that is there with no chords of its own reads **A's chords**, and a new one is blank until CODER is on it.
+So that the sections around it stay in view, the card CODER is on stays the fourth, the middle one, while the sections move under it, a card at each step.
+Only at either end does it move to the first or the last cards.
+An outline marks the card CODER is on, while color marks what plays: the section playing now has its letter in copper, and the chord playing is lit gold.
+What the last press did, such as copying a section, shows for a moment over the band, and while a copied section waits, CODER's card reads **Paste at** and the section where it will land.
 
 ## The columns
 
 | Column | Sets |
 |---|---|
 | **Family** | Manual, or one of the seven families of progressions |
-| **Prog** | the family's progression |
+| **Chords** | the family's progression |
 | **Color** | the chords' color: Triads, Sevenths, Ninths, Sixths, Sus or Power |
-| **Var** | a variation on the progression |
+| **Version** | the progression as written, or with a [change](#version) |
 | **Key** | the song's key: Auto, or C to B |
-| **Steps** | how many steps each chord of the page CODER is on lasts, from 1 to 16 |
-| **CUT** and **PASTE** | moving pages, on columns 7 and 8 |
+| **Beats** | how many beats each chord of the section CODER is on lasts, from 1 to 16, all four alike, or mixed where [Lengths](../chord/#lengths) sets them apart |
+| **Copy** or **Delete**, and **Paste** | whole sections, on columns 7 and 8 |
 
-An empty page's **Family** reads Manual: on **Manual**, Generate writes nothing and its **Prog**, **Color** and **Var** columns are empty, so the chords are yours to set on the Progression view.
+On **Manual**, Presets writes nothing and its **Chords**, **Color** and **Version** columns are empty, so the chords are yours to set on the Chords view.
+On a section whose chords you set by hand, the columns name the progression that Codon recognizes in them, and where it recognizes none they stay as you last had them.
+A new section shows A's family, and the first progression you pick there becomes its own.
+The buttons over the columns loop a section on Manual too, as [Hearing a progression](#hearing-a-progression) describes, so you can listen to chords set by hand too.
 
 ## The families
 
 The tables name each progression by its numerals (a numeral in lowercase is a minor chord), and give it a short name for lists and a line on its feel.
 Most minor progressions sit in the key's relative minor and keep its key signature, whereas Modal's and Cinematic's minor progressions sit on the key's tonic itself.
-A family writes each chord for 4 steps, except Rhythm changes, which moves twice as fast at 2.
+A family writes each chord for 4 beats, except Rhythm changes, which moves twice as fast at 2.
 
 ### Diatonic
 
@@ -111,7 +123,7 @@ Modal writes vamps and walks in the church modes, each on the key's tonic, so th
 
 ### Blues
 
-Blues writes the classic forms in dominant sevenths, from the 8-bar to the 16-bar, so a progression fills two to four pages.
+Blues writes the classic forms in dominant sevenths, from the 8-bar to the 16-bar, so a progression fills two to four sections.
 
 | Progression | Name | Its feel | Chords |
 |---|---|---|---|
@@ -195,7 +207,7 @@ Cinematic writes the moves of film music, many of them chromatic mediants that j
 
 ## Color
 
-The color is laid on every chord the family writes, taking the richest form of that color whose notes all fit the chord's scale.
+The color is laid on every chord the family writes, taking the richest chord of that color whose notes all fit the chord's scale.
 
 | Color | Each chord |
 |---|---|
@@ -206,18 +218,18 @@ The color is laid on every chord the family writes, taking the richest form of t
 | **Sus** | a suspended chord, the second or fourth in place of the third |
 | **Power** | the root and fifth alone, whatever the chord's quality |
 
-## Variation
+## Version
 
-A variation changes one thing about the written progression, so you can try a twist without leaving the progression.
-The variations differ in where they act: the four after **As written** work within each page's four chords, the two turnarounds and **Approach the end** change the progression's end, and the two borrowings change the chord they name wherever it falls.
+A version changes one thing about the written progression, so you can try a twist without leaving the progression.
+The versions differ in where they act: the four after **As written** work within each section's four chords, the two turnarounds and **Approach the end** change the progression's end, and the two borrowings change the chord they name wherever it falls.
 
-| Var | What it changes |
+| Version | What it changes |
 |---|---|
 | **As written** | nothing |
-| **Relative 2nds** | each page's second chord swapped for its relative, a major chord for the minor a third below and a minor chord for the major a third above |
-| **Relative 4ths** | each page's fourth chord swapped for its relative |
-| **Rotate** | each page's chords moved one place earlier, the first moving to the end |
-| **Reverse** | each page's chords played in reverse order |
+| **Relative 2nds** | each section's second chord swapped for its relative, a major chord for the minor a third below and a minor chord for the major a third above |
+| **Relative 4ths** | each section's fourth chord swapped for its relative |
+| **Rotate** | each section's chords moved one place earlier, the first moving to the end |
+| **Reverse** | each section's chords played in reverse order |
 | **Turnaround V7** | the last chord turned into a dominant seventh that leads back to the first |
 | **Tritone turnaround** | the last chord turned into a dominant a half step above the first |
 | **Approach the end** | the next to last chord turned into a dominant that leads into the last |
@@ -238,36 +250,39 @@ With **Key** set to a key from C to B, every chord moves into that key, so a who
 
 ## Hearing a progression
 
-So that you can hear a progression while choosing it, buttons 1 to 4 loop the block CODER is on, each in a style, and the loop follows CODER as it moves.
+So that you can hear a progression while choosing it, buttons 1 to 4 loop the progression CODER is on, each in a style, and the loop follows CODER as it moves.
 
 | Button | The loop plays |
 |---|---|
 | **play** | the patch's own parts |
 | **pad** | both channels holding the chord, channel I its root low and channel II its third |
-| **arp** | channel I the root, and channel II up the chord's notes, a step each |
+| **arp** | channel I the root, and channel II up the chord's notes, a beat each |
 | **bass** | channel I the root and fifth, with channel II quiet |
 
 A second press plays pad, arp or bass in double time, with its button white, and a third press stops the loop, as a second press does for play.
 If the sequencer is stopped, a loop starts it, and stopping the loop stops the sequencer again.
-A page with no chords on it has nothing to loop, so its button says the page is empty.
+A section whose chords are all off has nothing to loop, so its button says that it has no chords.
 
 <Figure name="chord-generate-loop" />
 
 <Figure name="chord-generate-loop-double" />
 
-## Moving pages
+## Copying and deleting sections
 
-Columns 7 and 8, which the generator leaves free, move whole pages, and a page in a block always moves with the rest of its block.
-Slider 7 chooses what **CUT**'s button does, and **PASTE** on column 8 is always paste.
+Columns 7 and 8 copy, paste and delete whole [sections](../sections/), and so that you can see that the melodies and rhythms go too, they read **All of B**.
+A section that shares its progression with others always goes with them, as in **All of C-E**.
+Slider 7 chooses what button 7 does to the section CODER is on, and the button's pill says what a press does.
 
 | Slider 7 | Button 7 |
 |---|---|
-| **Cut** | takes the page out at once, and the pages after it close up |
-| **Copy** | takes a copy of the page and leaves it where it is |
-| **Delete** | asks first, marking the page red, and a second press takes it out for good |
+| **Copy** | copies the section and leaves it where it is, and then reads cancel, so that another press lets go of the copy |
+| **Delete** | asks first, marking the section red and reading "delete?", and a second press takes the section out for good, the ones after it closing up |
 
-**PASTE** puts the page you cut or copied back in, before the page CODER is on, and the band shows it there, faded, until you press it.
-A delete lets go of its question when CODER moves or after 3 seconds, so a stray press never removes a page.
+Button 8, **Paste**, puts the copied section in before the one CODER is on, and the band shows it there, faded, until you press it.
+To move a section, copy it, paste it where it goes, and then delete the first one.
+
+So that a stray press never removes a section, the question goes away when CODER moves or after 3 seconds.
+Because deleting a section also takes its blocks out of a song you have arranged on [SONG](../song/), the question counts them, as in "Delete B and 2 song blocks? Press again".
 
 <Figure name="chord-generate-clip" />
 

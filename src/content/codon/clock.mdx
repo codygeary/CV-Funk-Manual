@@ -2,13 +2,19 @@
 title: RUN and CLOCK
 group: Sequence
 order: 540
-summary: "RUN starts and stops the song, and CLOCK sets its tempo and swing and what the CLOCK and RESET jacks do."
+summary: "RUN starts and stops the song, and CLOCK sets its tempo, how late each place of the beat sounds, and what the CLOCK and RESET jacks do."
 hue: clock
 figures:
   - name: clock
     caption: "CLOCK at 120 BPM on Codon's own tempo, the second beat of the bar playing."
-  - name: clock-followed
-    caption: "A clock on the CLOCK jack at 97 BPM: the Tempo column is dimmed and keeps Codon's own 120 BPM."
+  - name: clock-in-7
+    caption: "CLOCK while the song plays bars of seven, on the fifth beat."
+  - name: clock-late
+    caption: "Late with Swing at 67%, a shuffle: each & sounds right of its line, and the & of beat 2 is playing."
+  - name: clock-late-16
+    caption: "Late on sixteenths with each place set by hand, so Swing reads mixed."
+  - name: clock-box
+    caption: "A drum box on the CLOCK jack at 97 BPM: Auto has found its 24 pulses a beat, and the Tempo column is dimmed and keeps Codon's own 120 BPM."
   - name: clock-waits
     caption: "A cable in the CLOCK jack and no clock coming: Codon waits for it, ready to start on beat 1."
 ---
@@ -16,22 +22,60 @@ figures:
 **RUN** starts and stops the sequencer, and starting from stopped plays the song from its top.
 
 **CLOCK** sets the tempo and what the clock jacks do.
-The picture shows the tempo you hear, large, with where it comes from under it, and beside it four numbered boxes, one for each beat of the bar, the beat playing now lit.
+The picture shows the tempo you hear, large, with where it comes from under it, and beside it a numbered box for each beat of the bar, the beat playing now lit.
 
 <Figure name="clock" />
+
+The bar is as long as the chords' lengths on [CHORD](../chord/#the-bars) make it, so a song in seven shows seven boxes.
+
+<Figure name="clock-in-7" />
 
 | Column | Sets |
 |---|---|
 | **Tempo** | the song's tempo, from 30 to 300 BPM |
-| **Swing** | how far every other step is pushed late, from 50% (straight) to 75% |
-| **Multiplier** | the tempo halved (/2), as set (x1) or doubled (x2) |
+| **Speed** | the tempo halved (/2), as set (x1) or doubled (x2) |
 | **Follow CLOCK** | whether a cable in the **CLOCK** jack sets the tempo |
-| **Restart** | its button sends the song back to step 1 |
-| **RESET jack** | what the **RESET** jack does: Reset, Run (gate) or Run/Stop |
+| **Pulses a beat** | how many pulses your drum box or sequencer sends for each beat, or [Auto](#pulses-a-beat), which finds it |
+| **Restart** | its button, **go**, plays the song from its top |
+| **RESET jack** | what the **RESET** jack does: Restart, Run on gate or Start / stop |
 
 CODER sets **Tempo** a BPM at a time, for the fine steps a slider cannot make, and its push does nothing here, as on the other pages whose CODER has one setting.
 With **Follow CLOCK** on Yes, a cable in the **CLOCK** jack sets the tempo, and on No, Codon keeps its own tempo with or without one.
 While the song runs, a change of **Follow CLOCK** lands at the next bar, so you can take it back before then.
+
+Pressing **CLOCK** again opens [Late](#late), where you set the swing.
+
+## Late
+
+Because music leans on some notes and lets others drag, **Late** sets how late each place of the beat sounds.
+It is one setting for both channels and everything that the clock plays, so all the parts swing together.
+
+The eight sliders are the places of the bar as you count them aloud, 1 & 2 & 3 & 4 & in a fresh patch.
+A slider at its foot reads a dash and its place is on time, and higher up the place sounds later, up to 90% of the way to the next one.
+The picture draws each beat of the bar with a line where a place is on time and a dot where it sounds, and the dot playing now is lit.
+
+For a swing, turn CODER: **Swing** moves every second slider together, from 50%, where all is on time, through 67%, a shuffle, to 75%, halfway to the next place, and beyond.
+Once you have moved one of those four by hand, Swing reads mixed and still moves them all by the same amount.
+
+<Figure name="clock-late" />
+
+A push of CODER goes on to **Grid**, which sets how far apart the places are:
+
+| Grid | The sliders are | Swing drags |
+|---|---|---|
+| **1/4** | the beats, 1 2 3 4 | every second beat |
+| **1/8** (the default) | the eighths, 1 & 2 & 3 & 4 & | the notes halfway between the beats |
+| **1/16** | the sixteenths of two beats, 1 e & a 2 e & a, played twice in a bar of four | the sixteenths between the eighths |
+
+Pick the grid that your notes fall on, because a swing on sixteenths changes nothing in a pattern of eighths.
+In a bar too short for all eight places, the sliders past its end are blank.
+
+<Figure name="clock-late-16" />
+
+What falls between two places keeps its share of the way from one to the next, so no note is lost and none overtakes another.
+Pulse, Picus, loops, slides, ratchets and Step Wave all follow Late, on Codon's own tempo and on a clock from the **CLOCK** jack.
+A loop recorded with Late on plays back as you played it, and comes out straight once every place is on time.
+The effects' clocked times and the mixer's **Duck** keep to the plain tempo.
 
 ## Following a clock
 
@@ -41,21 +85,55 @@ So that you can see why a song waits or runs at another tempo, the words under t
 |---|---|
 | **own tempo** | Codon plays at its own **Tempo** |
 | **stopped** | the song is stopped, and the box of beat 1 is outlined, where it starts |
-| **from CLOCK** | the **CLOCK** jack sets the tempo, and the number is the tempo measured from it |
+| **from CLOCK** | the **CLOCK** jack sets the tempo with one pulse a beat, and the number is the tempo measured from it |
+| **CLOCK, 24 a beat** | the same, with that many pulses counted into each beat |
 | **waits for CLOCK** | a cable is in **CLOCK** and no clock comes, so the number reads - - - |
-| **RESET runs it** | the **RESET** jack is on Run (gate) and runs the song in RUN's place |
+| **RESET runs it** | the **RESET** jack is on Run on gate and runs the song in RUN's place |
 
-While the **CLOCK** jack sets the tempo, the **Tempo** column and CODER's card are dimmed: they keep Codon's own tempo, which comes back when you pull the cable out.
+While the **CLOCK** jack sets the tempo, each beat of the clock is one beat of the song, halved or doubled by the **Speed** here and by a block's **Speed** on [SONG](../song/#blocks).
+The **Tempo** column and CODER's card are then dimmed: they keep Codon's own tempo, which comes back when you pull the cable out.
+Codon measures the tempo between the pulses, so for the first beat it goes by the last tempo that this patch followed, which is saved with the patch.
 
-<Figure name="clock-followed" />
+<Figure name="clock-box" />
 
-Codon takes a clock as stopped once four of its beats have passed without a pulse, and at least 1.5 seconds.
-The song then waits for the clock rather than playing on, and on the other pages the screen says "RUN waits for CLOCK".
+The song never runs ahead of its clock: when the pulses stop, it plays the beat it is in to the end, and waits.
+Once four beats have passed without a pulse, and at least 1.5 seconds, Codon takes the clock as stopped: this page reads "waits for CLOCK", and the other pages say "RUN waits for CLOCK".
+A step of [Pulse](../rhythm/#pulse) that is tied into the next one ends then too, so that no note drones on while the clock stands still.
 
 <Figure name="clock-waits" />
 
+## Playing with a drum box
+
+So that the melody stays on the drum box's beat, Codon counts the box's pulses: the first one is beat 1, and the song moves on by a beat whenever a beat's worth of them has come.
+
+1. Patch the box's clock or sync output to **CLOCK**, whatever kind of clock it sends.
+2. Patch the box's reset or start output, if it has one, to **RESET**, and leave **RESET jack** on Restart.
+3. Press **RUN** on Codon, which stays silent until the box starts, and then start the box.
+
+### Pulses a beat
+
+Because boxes differ in how often they send a pulse, from once a beat to 48 times, **Pulses a beat** on **Auto** works it out from the box's first two pulses.
+Of 1, 2, 4, 24 and 48 it takes the number that gives the likeliest tempo, which is right for any box playing between 80 and 160 BPM.
+Codon then keeps to it through stops and changes of tempo, for as long as the tempo stays between 40 and 240 BPM.
+
+If your box sends 8, 12 or 96 pulses a beat, or the screen shows double or half its tempo, set the number yourself.
+Because the setting belongs to your box and not to the song, a [MEMORY](../memory/) slot leaves it as it is, and it is saved with the Rack patch.
+A patch from before Codon had this setting opens on 1, so set it to Auto once.
+
+| When the box | Codon |
+|---|---|
+| starts | plays beat 1 on its first pulse |
+| sends a reset together with its first pulse | starts on that pulse, whichever of the two cables is the faster |
+| is already playing as you press **RUN** | comes in with beat 1 on the box's next beat |
+| stops | plays the beat to its end and waits, and goes on from the next beat when the pulses come back |
+| changes its tempo | keeps its place in the song, and takes the new tempo as the pulses come |
+
+When a beat comes early, the notes that no longer fit into the one before are counted without being heard, so the melody and the rhythm are where they belong on the next beat.
+Because a pause says nothing about the tempo, the effects' clocked times and the mixer's **Duck** keep the tempo from before the stop.
+A clock that drops to less than half its speed looks like a stop at first, so Codon follows it from the second slow pulse.
+
 ## The RESET jack
 
-On **Reset**, a trigger on the **RESET** jack sends the song back to step 1, as **Restart**'s button does.
-The other two settings let the jack run the song: on **Run (gate)** the song runs while the jack is high, and on **Run/Stop** each trigger starts or stops it, each start from the top.
-While a cable is in **RESET** on **Run (gate)**, only the gate starts and stops the song, so a press of **RUN** says "The RESET jack holds RUN".
+On **Restart**, a trigger on the **RESET** jack plays the song from its top, as the button over **Restart** does.
+The other two settings let the jack run the song: on **Run on gate** the song runs while the jack is high, and on **Start / stop** each trigger starts or stops it, each start from the top.
+While a cable is in **RESET** on **Run on gate**, only the gate starts and stops the song, so a press of **RUN** says "The RESET jack holds RUN".

@@ -4,7 +4,8 @@
     "VOICES": { "hue": "voices", "page": "voices", "screens": [
       ["start", "Both channels: each one's instrument, mode, octave and glide"],
       ["voices-melody", "A melody playing, its notes trailing across the picture"],
-      ["voices", "VOICES with the info box naming CODER's setting"]
+      ["voices", "VOICES with the info box naming CODER's setting"],
+      ["voices-chords", "Chords under both melodies, from QUANT's Extra notes"]
     ]},
     "MODEL": { "hue": "model", "page": "model", "screens": [
       ["model", "The instrument's own eight sliders"],
@@ -15,21 +16,21 @@
       ["wave-alloy", "Alloy's picture: its ring of eight nodes"]
     ]},
     "ENV": { "hue": "env", "page": "env", "screens": [
-      ["env", "Envelope 1's shape"],
-      ["env-2", "Envelope 2"],
+      ["env", "Shape: each envelope's rise, fall and curves"],
+      ["env-2", "Goes to: the sliders each envelope moves, and how far"],
       ["env-coder-pushed", "CODER on the envelope's next setting"]
     ]},
     "LFO": { "hue": "lfo", "page": "lfo", "screens": [
       ["lfo", "The LFO's wave, drawn from its harmonics"],
-      ["lfo-2", "The LFO with its rate and depth changed"]
+      ["lfo-2", "Goes to: the sliders the LFO moves, and how far"]
     ]},
     "MOD": { "hue": "extmod", "page": "mod", "screens": [
       ["extmod", "MOD, EXT and FM: where each goes, and how much"],
       ["mod-loop", "MOD's loop: its start, length, speed and glide"]
     ]},
-    "FX": { "hue": "fx", "page": "fx", "screens": [
+    "FX": { "hue": "fx", "page": "chain", "screens": [
       ["fx-chain-lanes", "The Chain: each channel's effects in order"],
-      ["fx-chain-pick-1", "CODER picking an effect on the Chain"],
+      ["fx-chain-pick-4", "One effect selected on the Chain, which CODER's push opens"],
       ["fx-hotpot", "HotPot"],
       ["fx-delay-underwater", "Echo"],
       ["fx-haze", "Haze"],
@@ -50,45 +51,54 @@
       ["view-fx-1", "FX: an effect's picture in its bezel"]
     ]},
     "SOURCE": { "hue": "source", "page": "source", "screens": [
-      ["source-cable-waits", "What plays each channel: its melody, its gates and its jacks"],
+      ["source-cable-waits", "What plays each channel: its melody, its rhythm and its jacks"],
       ["source-punched-in", "A note punched in on channel I from its jacks"],
-      ["source-recording", "Channel I recording its loop"]
+      ["source-recording", "Channel I recording its loop"],
+      ["source-vel", "vel on, so the gate's voltage sets how loud channel I's notes are"]
     ]},
     "MELODY": { "hue": "melody", "page": "melody", "screens": [
+      ["melody-presets", "Presets: a tune from a family"],
       ["melody-rest", "Notes at rest: each step's note and its degree over the chord"],
-      ["melody-slide", "Notes' Slide layer"],
+      ["melody-section", "A section with some notes of its own, the other channel on A's"],
+      ["melody-ratchet", "Notes' Ratchet view"],
+      ["melody-slide", "Notes' Slide view"],
       ["melody-interval", "Penta"],
-      ["melody-both-seqs", "Both channels' sequencers, the one in focus bright"],
+      ["melody-both-seqs", "Both channels' sequencers, the selected one bright"],
       ["melody-ch2-view", "Channel II on Harmony"],
       ["melody-loop", "Channel I on its loop: its start, length and speed"]
     ]},
     "QUANT": { "hue": "quant", "page": "quant", "screens": [
       ["quant", "Each channel's Quantizer"],
-      ["quant-2", "The Quantizer with its scale changed"]
+      ["quant-extra", "Extra notes: the chord under each channel's melody"],
+      ["quant-2", "Scale: Scale I and Scale II side by side"]
     ]},
     "RHYTHM": { "hue": "rhythm", "page": "rhythm", "screens": [
+      ["rhythm-presets", "Presets: a rhythm from a family, on as many hits as you like"],
       ["rhythm", "Both channels' rhythms: Picus I and Picus II"],
-      ["rhythm-2", "Picus I over its Feel: Late"],
-      ["feel-prob", "Picus I's Feel: Chance"],
-      ["rhythm-ch2-feel", "Picus II over its own Feel: Vel"],
+      ["feel-prob", "Picus I's Chance, step by step"],
       ["rhythm-pulse-2", "Pulse: each channel's sixteen steps"]
     ]},
     "RUN": { "hue": "copper", "page": "clock", "screens": [] },
     "CLOCK": { "hue": "clock", "page": "clock", "screens": [
-      ["clock", "The tempo, the beat, and the CLOCK and RESET jacks"]
+      ["clock", "The tempo, the beat, and the CLOCK and RESET jacks"],
+      ["clock-in-7", "The boxes of a bar of seven"],
+      ["clock-box", "A drum box on CLOCK, sending 24 pulses a beat"]
     ]},
     "CHORD": { "hue": "chord", "page": "chord", "screens": [
-      ["chord-states", "Progression: each chord's root and form"],
-      ["chord-generate-pages", "Generate: a progression from a family"],
-      ["chord-generate-loop", "Generate looping the block under CODER"],
-      ["chord-long-edit", "Generate: the page cards' long chord names"]
+      ["chord-generate-pages", "Presets: a progression from a family"],
+      ["chord-states", "Chords: each chord's root and type"],
+      ["chord-lengths", "Lengths: each chord's beats, and the bars they make"],
+      ["chord-section-new", "A new section, which starts out on A's chords"],
+      ["chord-generate-loop", "Presets looping the progression under CODER"],
+      ["chord-long-edit", "Presets: the section cards' long chord names"]
     ]},
     "SONG": { "hue": "song", "page": "song", "screens": [
-      ["song", "Slots: the song as a timeline, the sequencers' lanes under it"],
-      ["song-2", "A Pattern: a sequencer's order under the song"]
+      ["song", "Blocks: the song as a timeline, the sequencers' lanes under it"],
+      ["song-sections", "Three sections, each lane showing whose melody and rhythm plays"],
+      ["song-2", "A lane's patterns: a sequencer's own order under the song"]
     ]},
     "I/II": { "hue": "copper", "page": "two-channels", "screens": [
-      ["melody-ch2", "MELODY with Channel II in focus"]
+      ["melody-ch2", "MELODY with channel II selected"]
     ]},
     "MEMORY": { "hue": "memory", "page": "memory", "screens": [
       ["memory", "The patch slots, by bank"],

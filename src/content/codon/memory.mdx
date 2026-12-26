@@ -2,23 +2,23 @@
 title: MEMORY
 group: Keep
 order: 600
-summary: "Eight banks of eight slots, each keeping a whole patch with its loops: a map of them all, load, save, undo a save, copy, move, delete, and Codon's fresh start."
+summary: "Eight banks of eight slots, each keeping a whole patch with its loops: a map of them all, load, save, undo a save, copy, delete, and Codon's fresh start."
 hue: memory
 figures:
   - name: memory
     caption: MEMORY on Load, bank A, with A1 loaded and shown whole in the picture, and each column a slot over its own slider and button.
   - name: memory-map
-    caption: Bank C on the columns while A1 is loaded in bank A, so the picture is the map of all 64 slots.
+    caption: Bank C on the columns while A1 is loaded in bank A, so the picture is the map of all 64 slots, with color on bank C and A1 alone.
   - name: memory-sheet
     caption: Slot A4 shown whole after its slider moved, with its chords, melody, rhythm and effects, while A1 stays loaded.
   - name: memory-sheet-rhythms
-    caption: "Slot A2 shown whole: channel I on Pulse as a gate wave, channel II's Penta phrase moving up each pass, and Picus II's hits with an accent, an off hit, a rest and a roll."
+    caption: "Slot A2 shown whole: channel I on Pulse as a gate wave, channel II's Penta phrase moving up each round, and Picus II's hits with an accent, an off hit, a rest and a roll."
   - name: memory-undo
     caption: "A patch just saved over slot A4: its button reads undo for 5 seconds, its column draining as the time runs out."
   - name: memory-copy
-    caption: MEMORY on Copy, with A6 picked up and bank F on the columns, ready for the tap that says where the copy goes.
+    caption: MEMORY on Copy, with A6 picked up and bank F on the columns, where each button reads paste and a tap says where the copy goes.
   - name: memory-default
-    caption: MEMORY on Default, the columns one bar because every slot's button loads Codon's fresh start.
+    caption: MEMORY on New patch, the columns one bar because every slot's button loads Codon's fresh start.
 ---
 
 **MEMORY** keeps patches in 64 slots, eight banks of eight, and each slot holds [everything you hear](#what-a-slot-holds), so a load brings a patch back as it sounded when you saved it.
@@ -30,13 +30,15 @@ A reopened Rack patch comes back on the page and view it was saved on, and if th
 ## The page
 
 CODER picks the bank, from A to H, and each of the eight columns is one of the bank's slots, over its own slider and button.
-A column shows the slot's name and its two instruments, channel I's over channel II's, under a pill that reads now, edited, saved or empty.
+A column shows the slot's name and its two instruments, channel I's over channel II's, under a pill that reads loaded, edited, saved or empty.
 The slot loaded has a copper edge around its column.
 
 The picture above the columns shows one slot whole: its key and tempo on the top line, then its chords, melody, rhythm and effects.
 It shows the slot you hold or whose slider you move, and otherwise the one loaded.
-Because a press that loads throws away the changes you have not saved, the right end of the top line says what a press does on the view you are on, on Load: Press to load, Hold to save.
-Pressing **MEMORY** again steps through what a slot's button does: Load, Copy, Move, Delete and Default.
+Because a press that loads throws away the changes you have not saved, the right end of the top line says what a press does, on Load: Press to load, Hold to save.
+
+Pushing CODER steps through what a slot's button does: Load, Copy, Delete and New patch, with the one you are on named on CODER's card under the bank.
+So that **MEMORY** always means load and save, the page opens on Load, and pressing **MEMORY** on Copy, Delete or New patch goes back there.
 
 ## The map
 
@@ -46,15 +48,19 @@ Banks A to D run down the left half of the map and E to H down the right, eight 
 <Figure name="memory-map" />
 
 A saved slot is a block in its two instruments' colors, channel I's at the lower left and channel II's at the upper right, and an empty slot is a faint block.
-The bank on the columns is in full color with its letter lit, and the other banks are dimmed.
-The slot loaded stays in full color in whatever bank it is, and the top line names it, as in "A1 loaded".
+So that the bank in reach stands out, the bank on the columns has its colors and its letter lit, whereas a saved slot in any other bank is plain gray.
+The slot loaded keeps its colors in whatever bank it is, and the top line names it, as in "A1 loaded".
 With no slot loaded, that line counts the saved ones instead, as in "29 of 64 saved".
 
 ## Load and save
 
 On Load, a tap on a saved slot loads it, and holding a slot's button for 1 second saves the patch there: its pill reads save and its column fills while you hold.
-Once you change a setting after loading or saving a slot, its button reads edited instead of now, and tapping it again brings the patch back as it was saved.
-While the song runs, a tapped slot reads cued and waits for the next section to start, so the change lands in time, and a second tap brings it in at once.
+Once you change a setting after loading or saving a slot, its button reads edited instead of loaded, and tapping it again brings the patch back as it was saved.
+So that a change of song lands in time, a slot you tap while the song runs reads cued and waits for the section playing to end.
+Its own song then starts from its first block, with every pattern and loop from the top and without losing a beat, on an outside clock too.
+A second tap brings it in on the next beat instead.
+Tapping the slot that is already playing takes your changes back and leaves the song where it is: it waits for the section in the same way, and a second tap acts at once.
+To have the song go through a bank's slots by itself, set its end to [Next memory](../song/#from-song-to-song) on SONG.
 
 ## Look before you load
 
@@ -66,8 +72,8 @@ The picture goes back to the loaded slot 3 seconds after the slider stops, or as
 So that slots can be told apart at a glance, the picture draws each channel's melody and rhythm as they play, channel I's over channel II's, each in its instrument's color.
 A melody on Notes is drawn as its line, and one on Penta as its phrase played twice, the second time moved by its shift.
 A rhythm on a Picus is drawn as its hits over its beats, with an accent larger, an off hit hollow and a roll as a dash, whereas Pulse and Clock are drawn as gate waves.
-A channel playing the other's gates shows the other's rhythm.
-Because a slot cannot know a melody or rhythm that comes from a jack, the picture names the jack instead.
+A channel playing the other's rhythm shows the other's rhythm.
+Because a slot cannot know a melody or rhythm that comes from a jack, the picture names the jack instead, and it names Orca too, in both places.
 
 <Figure name="memory-sheet-rhythms" />
 
@@ -80,7 +86,7 @@ A press in that time puts the old patch back in the slot, while the sound you we
 <Figure name="memory-undo" />
 
 Saving into the same slot again within the 5 seconds keeps the undo on the patch that was there first.
-Any load, copy, move or delete ends the undo, as does another view or leaving **MEMORY**, and the save then stands.
+Any load, copy or delete ends the undo, as does pushing CODER or leaving **MEMORY**, and the save then stands.
 
 ## What a slot holds
 
@@ -90,26 +96,32 @@ What belongs to your panel rather than to the patch stays as it is when you load
 - the page and view on the screen
 - [VIEW](../view/)'s picture and its settings
 - [SOURCE](../source/#punch-in)'s **Jacks**, so a keyboard you play on keeps its job from patch to patch
-- [CLOCK](../clock/#the-reset-jack)'s **RESET jack**
+- [CLOCK](../clock/#the-reset-jack)'s **RESET jack**, and its [**Pulses a beat**](../clock/#pulses-a-beat), which belongs to your drum box
 - the way the sliders work, *Hardware* or *VCV*, as [Controls](../controls/) describes
 
 A load during a take of a loop drops the take, and the slot's own loop plays instead.
 A slot saved before slots kept the loops, or the [MOD](../mod/) page's settings, leaves the ones you have as they are.
 
-## Copy, Move and Delete
+## Copy and Delete
 
-On Copy and Move, tap a saved slot to pick it up, and its button blinks until you tap where it goes, in this bank or another one CODER turns to.
-While you turn to another bank, the map keeps the slot you picked up in full color, and the top line names it, as in "A6 picked".
-Tapping the picked slot again lets it go without copying or moving anything.
-A copy onto a saved slot asks first, its pill reading "over?", and needs a second tap within 2 seconds, whereas a move onto a saved slot swaps the two.
+On Copy and on Delete, the pill over each slot's button says what a tap there does.
+
+On Copy, each saved slot reads copy, and a tap picks it up: its button blinks and reads cancel, and every other slot reads paste.
+Tap the slot where the copy goes, in this bank or another one CODER turns to, or tap cancel to let go of the copy.
+While you turn to another bank, the map keeps the slot you picked up in its colors, and the top line names it, as in "A6 copied".
+So that a copy never replaces a patch by accident, a tap on a saved slot asks first, its pill reading "over?", and a second tap within 3 seconds copies over it.
+After the paste, the buttons go back to Load.
 
 <Figure name="memory-copy" />
 
-On Delete, the first tap asks, the slot's pill reading "delete?" and its button blinking, and a second tap within 2 seconds deletes it for good.
+On Delete, each saved slot reads delete: the first tap asks, the pill reading "delete?" and the button blinking, and a second tap within 3 seconds deletes the slot for good.
+The buttons stay on Delete, so that you can clear several slots in a row.
 
-## Default
+To move a patch to another slot, copy it there and then delete the first one.
 
-On Default, any slot's button loads Codon's fresh start, the patch a new Codon begins with, and leaves every slot as it was.
+## New patch
+
+On New patch, any slot's button loads Codon's fresh start, the patch a new Codon begins with, and leaves every slot as it was.
 After that load, the buttons go back to Load, so the next press is an ordinary one.
 
 <Figure name="memory-default" />

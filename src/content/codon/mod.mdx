@@ -40,11 +40,11 @@ The last three columns are MOD, a modulator from outside that stands in for one 
 | Column | Sets |
 |---|---|
 | **Goes to** | the channels MOD plays: Ch I, Ch II or Both, with the **rec** button over it for MOD's loop |
-| **Replaces** | what it stands in for on those channels: the LFO, Env 1 or Env 2 |
+| **Instead of** | what it stands in for on those channels: the LFO, Env 1 or Env 2 |
 | **Depth** | how far it moves them, either way from none at the center, with a button over it that picks what MOD plays: the **jack** or its **loop** |
 
-In the LFO's place, MOD moves the instrument's sliders that the LFO's Route sends to the LFO, and while it does, the [LFO](../lfo/) page's sliders set how much of MOD each of them takes.
-In an envelope's place, MOD rides that envelope's own routes and depths, set on [ENV](../env/), whose Route view tags them MOD.
+In the LFO's place, MOD moves the instrument's sliders that the LFO is on, and while it does, the [LFO](../lfo/) page's sliders set how much of MOD each of them takes.
+In an envelope's place, MOD moves that envelope's sliders by that envelope's depths, set on [ENV](../env/), whose Goes to view tags them MOD.
 The LFO or ENV page draws MOD's trace for as long as MOD stands in, and once MOD is unpatched, every channel's own LFO and envelopes play again.
 
 CODER sets EXT's **Level**, and pushing it moves to **Take length** and **Take starts**, which time a take of MOD's loop.
@@ -67,7 +67,7 @@ Pressing **MOD** again opens the Loop view, whose columns set how the loop plays
 
 | Column | Sets | Its button |
 |---|---|---|
-| **Start** | the step the loop plays from | **go** plays the loop from its start |
+| **Start** | where the loop plays from | **go** plays the loop from its start |
 | **Length** | how much of the loop plays, or All | **pause** holds the loop, and lets it go on |
 | **Speed** | ¼×, ½×, 1× or 2× the speed it was played at | **rev** plays it backwards |
 | **Smooth** | how much the curve glides, up to half a second, across the loop's end as well | |

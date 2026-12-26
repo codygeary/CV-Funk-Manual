@@ -6,9 +6,11 @@ summary: "FX's main page: each channel's effects in order, how to reach an effec
 hue: fx
 figures:
   - name: fx-chain-lanes
-    caption: The Chain, with Fuzzy and Echo on channel I, Tatami and HotPot on II, and Haze on EXT, the third stage of I skipped.
+    caption: The Chain, with Fuzzy and Echo on channel I, Tatami and HotPot on II, and Haze on EXT, the third effect of I skipped.
+  - name: fx-chain-pick-4
+    caption: "EXT's Haze selected: its column is outlined, its effect ringed on the map, and CODER's card names it."
   - name: fx-chain-merged
-    caption: "Channel II merged onto channel I's rail at Fuzzy, so its later stages read \"on I\"."
+    caption: "Channel II joined to channel I's rail at Fuzzy, so its later places read \"on I\"."
   - name: said-join-mono
     caption: "Channel II joining channel I's Fuzzy, the screen saying for a moment that it plays in mono from there."
   - name: fx-chain-ext-joins
@@ -21,30 +23,31 @@ Like the instruments, every effect is a CVfunk design, rebuilt from its CVfunk m
 
 <Figure name="fx-chain-lanes" />
 
-## Setting the stages
+## Placing the effects
 
-The eight columns are the stages: three for channel I, three for channel II and two for EXT, each group under its own header.
-EXT's two stages are the map's last two columns, so EXT's rail is empty in the map's first column.
-A stage's slider picks its effect, and the button over it skips the stage, so you can hear the chain without it.
+The eight columns are the places that an effect can take: three for channel I, three for channel II and two for EXT, each group under its own header.
+EXT's two places are the map's last two columns, so EXT's rail is empty in the map's first column.
+A column's slider picks its effect, and the button over it skips that effect, so you can hear the chain without it.
 So that you can pass over effects without hearing each one, the slider only browses while you hold it: the column names the effect it is on, and that effect is set when you let go.
+An empty place takes the slider at once, on *Hardware* too, because nothing sounds there that could jump.
 On the Slim, CODER browses the same way, and the effect is set once CODER rests for a moment.
 
 The map draws each effect as a block in the effect's own color, the same color as on its column and its own page.
 On the desktop, each block shows its effect's glyph and name, with HotPot's rail or Fuzzy's circuit after it where the block has room, so the effect itself always reads first.
 Copper traces join the blocks and meet at a via where rails mix into a shared effect.
-A skipped stage, or one whose effect is in use elsewhere, shows as a small pill with its glyph, and the traces run on under it.
+A skipped effect, or one that is in use elsewhere, shows as a small pill with its glyph, and the traces run on under it.
 The rails end in the output mixer, whose three faders stand at the levels of channel I, channel II and EXT on MIXER, and the mixer's stereo pair runs out to the two jacks, L and R.
 
 ## Sharing an effect
 
-When two rails choose the same effect at the same stage, they share one copy of it: the lower rail joins the upper one there, and its later stages read "on I" or "on II".
+When two rails choose the same effect at the same place, they share one copy of it: the lower rail joins the upper one there, and its later places read "on I" or "on II".
 The screen says so when you let go of the slider, such as "II joins I's HotPot", and the Slim's says the same over its picture.
 That line reads the same whichever channel took the effect last, because channel II always joins channel I's rail, and EXT joins either one.
-Because the lower rail's later stages no longer play, the Chain draws them dimmed, with no signal into them.
-An effect that only those stages name still opens from the Chain, under a MERGED veil that says what the rail joined.
+Because the lower rail's later effects no longer play, the Chain draws them dimmed, with no signal into them.
+An effect that only those places name still opens from the Chain, under a JOINED veil that says what the rail joined.
 
 Because [Fuzzy is mono](../fuzzy/#mono), the screen also says when a channel comes to play through it: "Fuzzy plays I in mono", or "II joins I's Fuzzy, in mono" when a channel joins a rail that plays in mono from there on.
-For as long as that holds, the stage reads "Fuzzy, mono" in its tooltip, and on its row on the Slim.
+For as long as that holds, its column reads "Fuzzy, mono" in its tooltip, and on its row on the Slim.
 
 <Figure name="said-join-mono" />
 
@@ -54,26 +57,39 @@ A copy it shares plays on for the other channel, and an effect that only dry cha
 A channel muted on **MIXER** has its source block on the left veiled and its numeral dimmed, and its traces go unlit, because no sound leaves it.
 A shared effect runs once and costs once, and the rest of the rail after it is the upper rail's.
 [Dusk](../dusk/#two-channels-into-one-dusk) is the exception: it keeps two channels apart by running once for each, so a shared Dusk costs twice.
-Because EXT's stages are the last two columns, EXT can join the channels' last effect with an effect of its own ahead of it, for example as HotPot's third rail beside channel I's and channel II's.
+Because EXT's places are the last two columns, EXT can join the channels' last effect with an effect of its own ahead of it, for example as HotPot's third rail beside channel I's and channel II's.
 Each channel's level acts before the effect they share, so each level sets how much of its voice goes in, and the two keep their balance through the rest of the rail.
 
 <Figure name="fx-chain-merged" />
 
 <Figure name="fx-chain-ext-joins" />
 
-Each copy stays in the column it was placed in for as long as a rail there uses it, so changing one stage never moves an effect you already hear onto its other copy.
-When both copies are in use and a third column picks the same effect, that stage reads "in use" and passes its sound through.
-On an effect's page, **I/II** shows its other copy: where each channel has its own, the copy of the channel it brings into focus, and otherwise the copy EXT plays, if it plays one.
+Each copy stays in the column it was placed in for as long as a rail there uses it, so changing one place never moves an effect you already hear onto its other copy.
+When both copies are in use and a third column picks the same effect, that place reads "in use" and passes its sound through.
+On an effect's page, **I/II** shows its other copy: where each channel has its own, the copy of the channel it selects, and otherwise the copy EXT plays, if it plays one.
 
 ## An effect's own page
 
-To open an effect's own page, bring the Chain's ring to the effect and push CODER.
-Pressing **FX** always opens the Chain, and each press again moves the ring to the next effect in use, round, as turning CODER does.
+To open an effect's own page, select it on the Chain and push CODER.
+One place is selected at a time, and the whole page shows which: its column is outlined, its effect has a pale gold ring on the map, and CODER's card names the effect that a push opens.
+
+<Figure name="fx-chain-pick-4" />
+
+| To select | Do this |
+|---|---|
+| **any place** | move its slider or press the button over it |
+| **the next effect in use** | turn CODER, or press **FX** again, going round past the last one |
+
+Because picking an effect on a slider selects its place, a push of CODER right after it opens that effect.
+A skipped effect opens as well when you select it by its slider or button, whereas CODER's turn passes over it.
+On an empty place CODER's card reads "Empty" and the push does nothing, and two places that share an effect are one stop for CODER.
+
+Pressing **FX** on a page outside the effects opens the Chain, with the effect that you last selected still selected.
 On an effect's page, its picture stands over the columns, which stay up, and FX on [VIEW](../view/#fx) shows the same picture across the whole screen.
 
 On an effect's page, pushing CODER steps the effect's mode round, such as Echo's **Time**, Haze's **Kind** or HotPot's **Motion**, and because Fuzzy and Tatami have no mode, the push does nothing on their pages.
-CODER's card there reads Turn, back to Chain: turning CODER goes back to the Chain with the ring on that effect, and pressing **FX** goes back with the ring on the next one.
-The buttons over an effect's sliders route its modulators, as on MODEL: none, the LFO, envelope 1 or envelope 2.
+CODER's card there reads Turn, back to Chain: turning CODER goes back to the Chain with that effect selected, and pressing **FX** goes back with the next one selected.
+The buttons over an effect's sliders pick what moves each of them, as on MODEL: none, the LFO, envelope 1 or envelope 2.
 
 ## The budget
 

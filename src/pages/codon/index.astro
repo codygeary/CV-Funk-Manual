@@ -39,20 +39,20 @@ const big = [
     pedals: ['splutter', 'rasp', 'sustainer', 'kaleido', 'roundhouse', 'buzzsaw', 'kaiju', 'hornet'],
   },
   {
-    hue: H.chord, layout: 'flip', kicker: 'Harmony', title: 'A sequencer that writes its own harmony', link: 'generate', more: 'Generate',
+    hue: H.chord, layout: 'flip', kicker: 'Harmony', title: 'A sequencer that writes its own harmony', link: 'chord-presets', more: 'Presets',
     text: [
-      'Generate writes chord progressions from music theory: 74 in seven families from Diatonic to Cinematic, each in six colors and ten variations, which makes 4,440 progressions in each of the 12 keys, 53,280 in all.',
-      'It loops a progression so you hear it before you keep it, and a song can chain several.',
+      'CHORD\'s Presets write chord progressions from music theory: 74 in seven families from Diatonic to Cinematic, each in six colors and ten versions, which makes 4,440 progressions in each of the 12 keys, 53,280 in all.',
+      'Its buttons loop a progression so you hear it before you keep it, and a song can chain several.',
       'Every note then fits the chords through each channel\'s Quantizer, and a channel on Harmony follows the other channel\'s melody, walks its chords or plays against it.',
     ],
-    shots: [[shot('chord-generate-pages'), 'Generate, a Jazz progression over seven pages'], [land('harmony'), 'Harmony following channel I over the chords']],
+    shots: [[shot('chord-generate-pages'), 'Presets, with progressions over seven sections'], [land('harmony'), 'Harmony following channel I over the chords']],
   },
 ];
 
 // The smaller features: one screen each.
 const small = [
-  { hue: H.rhythm, title: 'Rhythm with feel', link: 'rhythm', img: 'feel-late', text: 'Picus spreads hits over beats in four stages a page, and Feel pushes each step late, gives it a chance to play and sets its velocity.' },
-  { hue: H.song, title: 'A song in sections', link: 'song', img: 'song', text: 'SONG chains up to 16 sections, each a page of chords with its repeats and transpose, and each can hand the channels a new melody.' },
+  { hue: H.rhythm, title: 'Rhythm with feel', link: 'rhythm', img: 'rhythm-score', text: 'Picus writes hits over beats out as a score, its presets grow from two hits to eight, and CLOCK swings every part of the song together.' },
+  { hue: H.song, title: 'A song in sections', link: 'song', img: 'song', text: 'A song has up to 16 sections, each with chords, melodies and rhythms of its own, and SONG plays them in any order, with repeats and a transpose.' },
   { hue: H.view, title: 'Six visualizers', link: 'view', img: 'view-ridges', text: 'VIEW fills the screen with the sound as rings, a spectrum waterfall, a scope for every signal, stacked ridges or a flower for each note.' },
   { hue: H.env, title: 'Modulation on every slider', link: 'model', img: 'model-modulators', text: 'Each channel has two envelopes and an LFO built from five drifting harmonics, and any instrument slider takes one at a press.' },
   { hue: H.mixer, title: 'A mixer you can see', link: 'mixer', img: 'mixer', text: 'MIXER draws each channel\'s level, ducking, wet and filter as pictures of what you hear, with a live meter beside each fader, and either channel can duck under a kick in EXT or the other channel.' },
@@ -142,7 +142,7 @@ const small = [
   <section class="cx-begin">
     <h2>Where to begin</h2>
     <div class="cx-begin-row">
-      <a href={page('quick-start')}><b>Quick start</b><span>Patch it, play it and save it in six steps.</span></a>
+      <a href={page('quick-start')}><b>Quick start</b><span>From nothing to a saved song, in eight steps.</span></a>
       <a href={page('the-panel')}><b>The panel</b><span>Every control on the panel, on a map you can point at.</span></a>
       <a href={page('page-map')}><b>The page map</b><span>Every page and view, reached a button at a time from the panel.</span></a>
     </div>
