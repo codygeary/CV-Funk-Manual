@@ -19952,6 +19952,21 @@
    "about": ""
   },
   {
+   "id": 6,
+   "tip": "Chords: Minor Home",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Color: Triads",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Version: As written",
+   "about": ""
+  },
+  {
    "id": 9,
    "tip": "Auto key: Eb / Cm",
    "about": ""
@@ -20621,12 +20636,12 @@
  "chord-long-edit": [
   {
    "id": 5,
-   "tip": "Family: Jazz",
+   "tip": "Family: Classical",
    "about": ""
   },
   {
    "id": 6,
-   "tip": "Chords: Tritone Sub",
+   "tip": "Chords: Deceptive",
    "about": ""
   },
   {
@@ -21122,7 +21137,7 @@
  "chord-generate-delete": [
   {
    "id": 5,
-   "tip": "Family: Circle",
+   "tip": "Family: Manual",
    "about": ""
   },
   {
@@ -41967,12 +41982,12 @@
   },
   {
    "id": 22,
-   "tip": "A's notes: copy (on)",
+   "tip": "A's notes: copy",
    "about": ""
   },
   {
    "id": 23,
-   "tip": "Nothing copied: paste",
+   "tip": "Nothing copied",
    "about": ""
   },
   {
@@ -44526,6 +44541,173 @@
    "about": ""
   }
  ],
+ "chord-fresh": [
+  {
+   "id": 5,
+   "tip": "Family: Vamps",
+   "about": ""
+  },
+  {
+   "id": 6,
+   "tip": "Chords: Minor Home",
+   "about": ""
+  },
+  {
+   "id": 7,
+   "tip": "Color: Triads",
+   "about": ""
+  },
+  {
+   "id": 8,
+   "tip": "Version: As written",
+   "about": ""
+  },
+  {
+   "id": 9,
+   "tip": "Auto key: Eb / Cm",
+   "about": ""
+  },
+  {
+   "id": 10,
+   "tip": "Beats: 4",
+   "about": ""
+  },
+  {
+   "id": 11,
+   "tip": "All of A: Copy",
+   "about": ""
+  },
+  {
+   "id": 12,
+   "tip": "Nothing copied: Paste",
+   "about": ""
+  },
+  {
+   "id": 16,
+   "tip": "Play loop: off",
+   "about": ""
+  },
+  {
+   "id": 17,
+   "tip": "Pad loop: off",
+   "about": ""
+  },
+  {
+   "id": 18,
+   "tip": "Arp loop: off",
+   "about": ""
+  },
+  {
+   "id": 19,
+   "tip": "Bass loop: off",
+   "about": ""
+  },
+  {
+   "id": 22,
+   "tip": "All of A: copy",
+   "about": ""
+  },
+  {
+   "id": 23,
+   "tip": "Nothing copied",
+   "about": ""
+  },
+  {
+   "id": 26,
+   "tip": "Run / stop",
+   "about": ""
+  },
+  {
+   "id": 29,
+   "tip": "Channel I / II",
+   "about": ""
+  },
+  {
+   "id": 49,
+   "tip": "MEMORY: save and load",
+   "about": ""
+  },
+  {
+   "id": 51,
+   "tip": "Section: A",
+   "about": ""
+  },
+  {
+   "id": 70,
+   "tip": "VOICES: the instruments",
+   "about": ""
+  },
+  {
+   "id": 71,
+   "tip": "MODEL: the instrument",
+   "about": "Hold: instrument defaults"
+  },
+  {
+   "id": 72,
+   "tip": "ENV: envelopes",
+   "about": ""
+  },
+  {
+   "id": 73,
+   "tip": "LFO",
+   "about": ""
+  },
+  {
+   "id": 74,
+   "tip": "SOURCE: what plays",
+   "about": ""
+  },
+  {
+   "id": 75,
+   "tip": "QUANT: quantizer",
+   "about": ""
+  },
+  {
+   "id": 76,
+   "tip": "FX: effects",
+   "about": ""
+  },
+  {
+   "id": 77,
+   "tip": "MIXER",
+   "about": ""
+  },
+  {
+   "id": 87,
+   "tip": "MOD: EXT, FM and MOD in",
+   "about": ""
+  },
+  {
+   "id": 88,
+   "tip": "CLOCK",
+   "about": ""
+  },
+  {
+   "id": 89,
+   "tip": "MELODY",
+   "about": ""
+  },
+  {
+   "id": 90,
+   "tip": "CHORD: the chords",
+   "about": ""
+  },
+  {
+   "id": 91,
+   "tip": "RHYTHM",
+   "about": ""
+  },
+  {
+   "id": 93,
+   "tip": "VIEW: visualizer",
+   "about": ""
+  },
+  {
+   "id": 94,
+   "tip": "SONG",
+   "about": ""
+  }
+ ],
  "quick-chords": [
   {
    "id": 5,
@@ -44726,12 +44908,12 @@
   },
   {
    "id": 22,
-   "tip": "A's notes: copy (on)",
+   "tip": "A's notes: copy",
    "about": ""
   },
   {
    "id": 23,
-   "tip": "Nothing copied: paste",
+   "tip": "Nothing copied",
    "about": ""
   },
   {

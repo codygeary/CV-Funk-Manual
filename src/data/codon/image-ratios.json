@@ -4,6 +4,11 @@
   "h": 640,
   "w": 1920
  },
+ "chord-fresh": {
+  "file": "chord-fresh.webp",
+  "h": 640,
+  "w": 1920
+ },
  "chord-generate-clip": {
   "file": "chord-generate-clip.webp",
   "h": 640,

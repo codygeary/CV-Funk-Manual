@@ -866,7 +866,7 @@
    "name": "chord",
    "page": "chord",
    "section": "Presets",
-   "caption": "Presets on Manual, where the family writes nothing and the chords are set by hand.",
+   "caption": "Presets on Manual, over chords set by hand: the columns beside Family are dimmed and stand on what they would start.",
    "file": "chord.png"
   },
   {
@@ -889,6 +889,13 @@
    "section": "Lengths",
    "caption": "Four chords of 7 beats each while the song plays, on the third beat of the second bar.",
    "file": "chord-lengths-playing.png"
+  },
+  {
+   "name": "chord-fresh",
+   "page": "chord-presets",
+   "section": "The columns",
+   "caption": "Presets as a fresh Codon opens it: the four Cm that play, which are Minor Home from the family Vamps.",
+   "file": "chord-fresh.png"
   },
   {
    "name": "chord-generate-pages",
