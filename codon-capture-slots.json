@@ -68,7 +68,7 @@
    "name": "voices-melody",
    "page": "voices",
    "section": "VOICES",
-   "caption": "Channel I playing a tune on Notes inside its 2-octave window, from C3 to C5.",
+   "caption": "Channel I playing a tune on Notes over its 2-octave Range, from C3 to C5.",
    "file": "voices-melody.png"
   },
   {
@@ -656,7 +656,7 @@
    "name": "melody-interval",
    "page": "melody",
    "section": "Penta",
-   "caption": "Penta's phrase about its middle, Ab3, which the shift has walked four semitones under Center, with the copper trace showing what plays.",
+   "caption": "Penta's phrase after its shift has walked it four semitones under Center, so that a step on the root's line plays G3, with the copper trace showing what each step plays.",
    "file": "melody-interval.png"
   },
   {
@@ -957,7 +957,7 @@
    "name": "song",
    "page": "song",
    "section": "The timeline",
-   "caption": "Blocks, the song playing: B on the second of its two rounds, each channel's lanes under the blocks beside its badge, and the chords of the block under the cursor on CODER's card.",
+   "caption": "Blocks, the song playing: B on the second of its two rounds, C moved up by 5 semitones, channel I resting through D's four rounds, and the last A at twice the speed with channel II an octave up.",
    "file": "song.png"
   },
   {

@@ -28,7 +28,7 @@ CODER sets **Snap to** for the selected channel, the first of that channel's col
 |---|---|
 | **Snap to** | what the notes land on, from the tightest to the freest |
 | **Held notes** | what a held note does when the chord changes: Stay keeps the chord the note began on, Follow moves it with the chord, and On beat moves it on the next beat |
-| **Range** | on Notes, how many octaves a slider's travel spans, and on Penta, how wide the window its notes fold into, each from 1 to 4, and on Orca, Harmony, the jack or Loop, Off or the octaves its notes fold into, from 1 to 4 |
+| **Range** | on Notes and Penta, how many octaves a step's slider covers, from 1 to 4, and on Orca, Harmony, the jack or Loop, Off or the octaves its notes fold into, from 1 to 4 |
 | **Extra notes** | how many notes of the chord play under each note of the melody, Off or 1 to 3 |
 
 The octave a channel's notes sit in is its **Octave** on [VOICES](../voices/).
@@ -49,14 +49,27 @@ A scale whose **Root** is Chord is the exception: it moves with the chord too.
 
 ## Range
 
-A Notes melody keeps its shape as its range changes, stretching or narrowing with it.
-A fresh channel I spans 2 octaves, and a fresh channel II, Vega's Bass preset, spans 1.
-Because each channel has its own Notes and Penta, they play in that channel's range.
-Every note stays inside the window: a note that the chord's placing or [SOURCE](../source/#delay)'s **Delay** carries past an edge is folded back by an octave, so it keeps its name.
-Notes' window sits around C4 and Penta's around its **Center**, and both move with the jack's and the song's transposes.
+On Notes and Penta, **Range** is what a step's slider covers, from a root at its foot to a root at its top, so one octave has both its low and its high C.
+A step plays where its slider stands, and nothing wraps.
+
+| Range | Foot | Top | The root itself |
+|---|---|---|---|
+| **1 oct** | C4 | C5 | at the foot |
+| **2 oct** | C3 | C5 | in the middle |
+| **3 oct** | C3 | C6 | a third of the way up |
+| **4 oct** | C2 | C6 | in the middle |
+
+The table's notes are over a chord on C, with the channel's **Octave** at 0 and Penta's **Center** in the middle.
+While **Snap to** follows the chord, a tune keeps its shape on every chord and moves with the chord's root, by half an octave at most.
+A fresh channel I covers 2 octaves, and a fresh channel II, Vega's Bass preset, covers 1, both with their steps on the root.
+
+The sliders stay where they are when you change the Range, so a melody that you set by hand stretches or narrows and comes back when the Range does.
+A page whose steps all stand on the root stays on it, and a tune from MELODY's [Presets](../melody/#presets) is written again for the new Range.
+Notes that you paste on to a channel with another Range keep their names, moved by octaves where that Range is too small for them.
+
 On Harmony, the jack or Loop, **Range** works differently: it folds the notes by octaves into a window that many octaves wide, and on Off they play as they come.
 The window sits around C4, or on Harmony around Harmony's own **Octave**.
-VOICES draws each channel's window as a band over its last notes.
+VOICES draws where each channel's notes can land as a band behind its last notes.
 
 ## Extra notes
 

@@ -2,11 +2,11 @@
 title: SONG
 group: Sequence
 order: 560
-summary: "The arrangement: the song as a timeline of sections, each block's repeats, transpose, speed and channels, and each channel's melody and rhythm patterns under it."
+summary: "The arrangement: the song as a timeline of sections, with each block's repeats, transpose, speed and resting channels in plain sight, and each channel's melody and rhythm patterns under it."
 hue: song
 figures:
   - name: song
-    caption: "Blocks, the song playing: B on the second of its two rounds, each channel's lanes under the blocks beside its badge, and the chords of the block under the cursor on CODER's card."
+    caption: "Blocks, the song playing: B on the second of its two rounds, C moved up by 5 semitones, channel I resting through D's four rounds, and the last A at twice the speed with channel II an octave up."
   - name: song-2
     caption: "Channel I's Notes patterns, named I Notes in the info box, the cursor a ring round the lane's cell under the block: the lane follows the song, so its first slider reads follows."
   - name: song-next
@@ -14,8 +14,8 @@ figures:
 ---
 
 **SONG** sets the arrangement: the [sections](../sections/) in the order they play, and the patterns each channel plays under them.
-Its screen is a timeline read from left to right: a row of blocks, each a section with its repeats, and under it a lane for each channel's melody and rhythm in use.
-Pressing **SONG** opens **Blocks**, and pressing it again steps through the [patterns](#patterns) of each lane in use and then back to Blocks.
+Its screen is a timeline read from left to right: a row of blocks, each a section with its repeats, and under it a lane for each channel's melody and one for its rhythm.
+Pressing **SONG** opens **Blocks**, and pressing it again steps through the lanes that have [patterns](#patterns) and then back to Blocks.
 The info box names each of those views by its lane, such as II Picus.
 
 ## The timeline
@@ -23,12 +23,22 @@ The info box names each of those views by its lane, such as II Picus.
 The top row, **Chords**, holds the song's blocks, up to 64 of them, and because each stands for a section's four chords, the row is drawn in CHORD's color.
 A block reads as the letter of its section and its repeats, such as D x4.
 A block is as wide as one round of its section: a section of 16 beats is as wide as one of CHORD's cards, a section twice as long is twice as wide, and the repeats never widen it.
+A short section's block is a little wider than that where its words need the room.
 So that you can count a section's chords and see why its block is as wide as it is, its chords show in two shades by turns, each as wide as it plays.
 The block playing is lit, and the counter along a block's foot has a segment for each repeat: the rounds played are full, and the one playing fills as it plays.
 A block whose section has all its chords off is drawn hollow, because the song passes it by.
 
 **End** follows the last block and says what the song does when it gets there: it loops back to a block, holds the last, or stops.
 Blocks past End stay on the timeline, dimmed, and come back when End moves past them again.
+
+So that you can read the whole song without moving the cursor, each block shows what it sets, and a setting left as usual shows nothing:
+
+| On the timeline | In that block |
+|---|---|
+| **+5** or **-2** under the section's letter | the chords and melodies are moved up or down by that many semitones |
+| **fast** or **slow** under the letter | the song plays at twice or half its tempo |
+| an arrow in a channel's melody lane, up or down | the channel plays an octave higher or lower, and two arrows stand for two octaves |
+| a hollow box reading **rests** over a channel's lanes | the channel rests |
 
 On every view, CODER moves a cursor along the song, block by block and then onto End, and the timeline slides to keep the cursor in view.
 The section of the block under the cursor is then [in hand](../sections/#one-section-in-hand) on CHORD, MELODY and RHYTHM, and SONG opens on a block that plays the section you were working on.
@@ -91,9 +101,11 @@ A Rack patch remembers which slot it was in when you saved it, so opened again i
 
 ## The lanes
 
-Under the song, each channel has up to two lanes, grouped beside a badge in the channel's color: its melody, on Notes, Penta or Orca, and its rhythm, on Picus or Pulse, each named for what plays it.
+Under the song, each channel has up to two lanes, grouped beside a badge in the channel's color: its melody and its rhythm, each named for what plays it.
 Orca's rhythm goes with its melody, so it has one lane for both.
-A channel that plays the other channel's notes or rhythm, a jack or Harmony has no lane for that part.
+So that you can always see where a channel rests, its melody has a lane whatever plays it.
+Notes, Penta and Orca play patterns, so their lanes carry the patterns' letters, whereas a lane that Harmony, a jack, a loop or the other channel plays has none.
+A rhythm has a lane when it is the channel's own Picus or Pulse.
 With all four lanes in use, the song's blocks grow shorter to make room for them.
 Because each channel's lanes are its own patterns, the two channels can play different patterns in different orders.
 A channel keeps its patterns when it moves from Notes to Penta or from Picus to Pulse.
